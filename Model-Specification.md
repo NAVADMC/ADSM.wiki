@@ -74,7 +74,7 @@ These steps are also illustrated as a flowchart in Figure NNN, and examples are 
 
 In its regular operation, the model chooses the number of shipments each day stochastically. For example, if the mean movement rate parameter is 1, a unit may send out no shipments on some days, and 2 shipments on others, but the mean number of shipments over the long run will be 1 per day. The “fixed movement” option, by contrast, provides a predictable, deterministic number of shipments each day. For example, if the movement rate is 1, fixed movement will produce exactly 1 shipment each day. If the movement rate is 0.5, there will be a shipment every second day. Both the regular and “fixed movement” options will produce the same mean shipment rate over the long run.
 
-Direct contact between units is forbidden if either the source unit or receiving unit is quarantined (see section NNN Quarantine). Direct and indirect contact between units can also be forbidden if the source unit and receiving unit are in physically separated foci of the same zone, or if the source unit is in a zone of a higher surveillance level than the receiving unit (figures NNN to NNN; see also section NNN Zones).
+Direct contact between units is forbidden if either the source unit or receiving unit is quarantined (see section [Quarantine](#quarantine)). Direct and indirect contact between units can also be forbidden if the source unit and receiving unit are in physically separated foci of the same zone, or if the source unit is in a zone of a higher surveillance level than the receiving unit (figures NNN to NNN; see also section [Zones](#zones)).
 
 The progress of the disease in the receiving unit starts at Latent, with the duration of each stage of the disease chosen stochastically, regardless of whether the shipping unit was Latent, Infectious Subclinical, or Infectious Clinical. A unit that receives Infectious Clinical animals could technically be regarded as immediately Infectious Clinical (able to infect other units by airborne spread and indirect contact, and detectable by a farmer or attending veterinarian) but starting the receiving herd at Latent reflects the fact that _most_ of the animals in the receiving unit have to progress through the earlier disease-stages. The disease-state is an attribute of the unit as a whole rather than a direct reflection of the state of a particular animal in the unit.
 
@@ -274,11 +274,11 @@ A report is immediately known to the authorities.
 
 * multiplier for probability of observing clinical signs
 
-The parameters are given separately for each production type, to account for the possibility that clinical signs of disease may be more obvious in animals of certain production-types, _e.g._, clinical signs may be reported more rapidly in intensive swine production systems versus cow-calf operations on pastures. The multiplier for the probability of observing clinical signs in units inside a zone focus allows for the simulation of greater vigilance in higher-level zones (see section NNN Zones).
+The parameters are given separately for each production type, to account for the possibility that clinical signs of disease may be more obvious in animals of certain production-types, _e.g._, clinical signs may be reported more rapidly in intensive swine production systems versus cow-calf operations on pastures. The multiplier for the probability of observing clinical signs in units inside a zone focus allows for the simulation of greater vigilance in higher-level zones (see section [Zones](#zones)).
 
 # Surveillance
 
-Surveillance in the model refers to the process of identifying units at high risk for disease based upon exposure or (potentially) proximity to infected, detected units. Units identified by surveillance will be quarantined and thus can no longer spread disease by direct contact (see section NNN Quarantine).
+Surveillance in the model refers to the process of identifying units at high risk for disease based upon exposure or (potentially) proximity to infected, detected units. Units identified by surveillance will be quarantined and thus can no longer spread disease by direct contact (see section [Quarantine](#quarantine)).
 
 Surveillance does not affect disease detection: that is, units subject to surveillance which become infected are no more likely to be detected than other units of the same production type.
 
@@ -290,7 +290,7 @@ Trace investigations may be immediate or there may be a delay for results. Traci
 
 When a unit in which disease has not been previously detected is identified by a trace investigation, it will be quarantined. Units showing clinical signs of disease can be detected with a specified probability (see below). Optionally, the unit may also be:
 
-* preemptively destroyed (see Section NNN)
+* preemptively destroyed (see section [Destruction](#destruction))
 * tested for disease
 * tested for disease and preemptively destroyed
 
@@ -320,7 +320,7 @@ Unit is Destroyed
 
 * No testing can occur: the effect is functionally equivalent to a test-negative result.
 
-If the test result is positive, the unit is considered to have been “detected” as diseased (see Section NNN). Detection either by clinical signs or diagnostic testing may trigger subsequent control actions, including further traces.
+If the test result is positive, the unit is considered to have been “detected” as diseased (see section [Detection](#detection)). Detection either by clinical signs or diagnostic testing may trigger subsequent control actions, including further traces.
 
 Optionally, units to be preemptively destroyed may be subject to detection based on clinical signs and diagnostic testing. Detection of disease (either based on clinical signs or diagnostic testing) in units to be preemptively destroyed may trigger further control actions as described above.
 
@@ -382,13 +382,13 @@ _Preemptive destruction:_
 
 ## Quarantine
 
-A diseased unit is quarantined on the day immediately following its detection. Units are also quarantined when they are placed on the prioritized waiting list for destruction (see section NNN Destruction priorities). Quarantined units cannot be involved in direct contact, but indirect contact and airborne spread may still occur to or from a quarantined unit.
+A diseased unit is quarantined on the day immediately following its detection. Units are also quarantined when they are placed on the prioritized waiting list for destruction (see section [Destruction priorities](#destruction-priorities)). Quarantined units cannot be involved in direct contact, but indirect contact and airborne spread may still occur to or from a quarantined unit.
 
 ## Destruction
 
 When the first detection occurs in the study population, the authorities may initiate a destruction program. It may take several days before the authorities are ready to begin destroying.
 
-Detected units may be marked for destruction. Units that have had contact with diseased units within a given number of days prior to detection of the diseased unit (found through trace investigations: see section NNN Trace surveillance) and units within a given distance of diseased units may also be marked for destruction. The destruction of these units associated by trace or distance has been called pre-emptive or dangerous-contact slaughter.
+Detected units may be marked for destruction. Units that have had contact with diseased units within a given number of days prior to detection of the diseased unit (found through trace investigations: see section [Trace surveillance](#trace-surveillance)) and units within a given distance of diseased units may also be marked for destruction. The destruction of these units associated by trace or distance has been called pre-emptive or dangerous-contact slaughter.
 
 A production-type-specific parameter determines whether detection of an infected unit of a particular production type will trigger the formation of a destruction ring or not: for example, detection of an infected swine unit might lead to the destruction of surrounding units of various production types, while detection of an infected sheep unit might not trigger destruction of surrounding units.
 
@@ -398,8 +398,8 @@ A production-type-specific parameter also governs whether units of a particular 
 **_Global parameters (applied to all production types):_**
 
 * delay to begin a destruction program (days)
-* destruction capacity vs. days since the first detection (units per day) (see section NNN Destruction capacity)
-* destruction priorities (see section NNN Destruction priorities)
+* destruction capacity vs. days since the first detection (units per day) (see section [Destruction capacity](#destruction-capacity))
+* destruction priorities (see section [Destruction priorities](#destruction-priorities))
 
 **_Parameters specified separately for every production type:_**
 
@@ -411,7 +411,7 @@ A production-type-specific parameter also governs whether units of a particular 
 
 ### Destruction capacity
 
-There is a limit (called destruction capacity) on how many units can be destroyed per day. Destruction capacity does not consider unit size (_i.e._ the number of animals in each unit). Destruction capacity is specified as a relational chart of the number of units which can be destroyed per day versus the number of days since the first detection of disease. A single destruction capacity applies to units of all production types: for example, if the destruction capacity on a given day is 10 units, then 10 beef units may be destroyed on that day, or 10 swine units, or six units of one and four of the other, depending on the assigned destruction priorities (see section NNN Destruction priorities).
+There is a limit (called destruction capacity) on how many units can be destroyed per day. Destruction capacity does not consider unit size (_i.e._ the number of animals in each unit). Destruction capacity is specified as a relational chart of the number of units which can be destroyed per day versus the number of days since the first detection of disease. A single destruction capacity applies to units of all production types: for example, if the destruction capacity on a given day is 10 units, then 10 beef units may be destroyed on that day, or 10 swine units, or six units of one and four of the other, depending on the assigned destruction priorities (see section [Destruction priorities](#destruction-priorities)).
 
 ### Destruction priorities
 
@@ -473,18 +473,18 @@ A detected infected unit may or may not be vaccinated, depending on its producti
 * Its production type must be vaccinated in response to detection of nearby units
 * Its production type must be set to allow vaccination of detected units
 
-The initiation of a vaccination program may be delayed until a certain trigger point is reached in terms of numbers of detected units (see section NNN Initiation of a vaccination program)
+The initiation of a vaccination program may be delayed until a certain trigger point is reached in terms of numbers of detected units (see section [Initiation of a vaccination program](#initiation-of-a-vaccination-program))
 
-If a unit is marked for vaccination but cannot be vaccinated immediately, it goes onto a prioritized waiting list (see sections NNN Vaccination capacity and NNN Vaccination priorities).
+If a unit is marked for vaccination but cannot be vaccinated immediately, it goes onto a prioritized waiting list (see sections [Vaccination capacity](#vaccination-capacity) and [Vaccination priorities](#vaccination-priorities)).
 
-For a unit to receive multiple vaccinations, vaccination of that individual unit must be triggered multiple times (see section NNN Minimum time between vaccinations). It is not currently possible to schedule revaccination of units without an additional trigger.
+For a unit to receive multiple vaccinations, vaccination of that individual unit must be triggered multiple times (see section [Minimum time between vaccinations](#minimum-time-between-vaccinations)). It is not currently possible to schedule revaccination of units without an additional trigger.
 
 **Vaccination program parameters**  
 **_Global parameters (applied to all production types):_**
 
-* number of detected units before vaccination begins (see section NNN Initiation of a vaccination program)
-* vaccination capacity vs. days since the first detection (units per day) (see section NNN Vaccination capacity)
-* vaccination priorities (see section NNN Vaccination priorities)
+* number of detected units before vaccination begins (see section [Initiation of a vaccination program](#initiation-of-a-vaccination-program))
+* vaccination capacity vs. days since the first detection (units per day) (see section [Vaccination capacity](#vaccination-capacity))
+* vaccination priorities (see section [Vaccination priorities](#vaccination-priorities))
 
 **_Parameters set individually for each production type:_**
 
@@ -492,7 +492,7 @@ For a unit to receive multiple vaccinations, vaccination of that individual unit
 * radius of vaccination ring (km), if units of the production type will trigger a vaccination ring
 * indication of whether units of the production type will be vaccinated in response to detection of nearby units (yes/no)
 * indication of whether detected infected units of the production type will be vaccinated (yes/no)
-* minimum time between vaccinations (days), if units of the production type will be vaccinated (see section NNN Minimum time between vaccinations)
+* minimum time between vaccinations (days), if units of the production type will be vaccinated (see section [Minimum time between vaccinations](#minimum-time-between-vaccinations))
 
 ### Initiation of a vaccination program
 
@@ -500,7 +500,7 @@ A vaccination program is initiated when the user-specified number of infected un
 
 ### Vaccination capacity
 
-Vaccination capacity (the number of units which can be vaccinated per day) is handled in the same way as destruction capacity (see section NNN Destruction capacity), and is specified as a relational chart of the number of units which can be vaccinated per day versus the number of days since the first detection of disease. Vaccination capacity does not consider unit size (_i.e._ the number of animals in each unit). A single vaccination capacity applies to units of all production types.
+Vaccination capacity (the number of units which can be vaccinated per day) is handled in the same way as destruction capacity (see section [Destruction capacity](#destruction-capacity)), and is specified as a relational chart of the number of units which can be vaccinated per day versus the number of days since the first detection of disease. Vaccination capacity does not consider unit size (_i.e._ the number of animals in each unit). A single vaccination capacity applies to units of all production types.
 
 Personnel for destruction cannot be temporarily loaned to vaccination teams, or _vice versa_, during a simulation run. In other words, the daily limits for destruction and vaccination operate independently of one another.
 
@@ -508,7 +508,7 @@ Personnel for destruction cannot be temporarily loaned to vaccination teams, or 
 
 If a unit is marked for vaccination but cannot be vaccinated immediately, it goes onto a prioritized waiting list.
 
-Vaccination priorities are set in fashion similar to destruction priorities (see section NNN Destruction priorities). There are two criteria which may be used to set vaccination priorities for units which fall within a vaccination circle. These criteria are the production type of the unit and the number of days that a unit has been in the vaccination queue. Within the production type criterion, the production types present in a scenario are further prioritized.
+Vaccination priorities are set in fashion similar to destruction priorities (see section [Destruction priorities](#destruction-priorities)). There are two criteria which may be used to set vaccination priorities for units which fall within a vaccination circle. These criteria are the production type of the unit and the number of days that a unit has been in the vaccination queue. Within the production type criterion, the production types present in a scenario are further prioritized.
 
 The order in which these two criteria are applied must be specified in each scenario. For example, the number of days a unit has been in the vaccination queue may be the overriding priority, so that units of any production type that have been holding for the longest period of time are vaccinated before any others. The criterion with the highest priority is applied first. In the event that two units are encountered that have the same priority based on the top criterion, the next criterion is applied.
 
@@ -524,11 +524,11 @@ If vaccination capacity has been reached, unit _B_ will receive two vaccinations
 
 ## Zones
 
-Zones are areas of differing surveillance and control policies. This section describes how zones are established; see also sections NNN Disease spread and NNN Detection for a discussion of how zones affect movement and detection, respectively.
+Zones are areas of differing surveillance and control policies. This section describes how zones are established; see also sections [Disease spread](#disease-spread) and [Detection](#detection) for a discussion of how zones affect movement and detection, respectively.
 
 There can be an arbitrary number of zones, each with a unique name. The basic form of a zone is a circle around a unit. Higher levels of surveillance correspond to smaller circles. Areas outside the circle also constitute a zone, with the lowest surveillance level (figure NNN).
 
-A “focus” of a zone can be established around any unit that is detected as diseased. A focus can also be established around any “dangerous contact” unit that has been discovered through tracing (see section NNN Trace surveillance). The number and size of zone rings established is always the same and does not depend on the production type of the unit that caused the zone focus (figure NNN).
+A “focus” of a zone can be established around any unit that is detected as diseased. A focus can also be established around any “dangerous contact” unit that has been discovered through tracing (see section [Trace surveillance](#trace-surveillance)). The number and size of zone rings established is always the same and does not depend on the production type of the unit that caused the zone focus (figure NNN).
 
 Overlapping foci of the same zone merge (figure NNN). Zones with lower surveillance levels are absorbed when enclosed by a zone of a higher surveillance level (the “no donuts” rule, figure NNN).
 
@@ -567,15 +567,15 @@ A unit can be infected by two or more mechanisms on the same day, for example, b
 
 A unit can also be infected by the same mechanism multiple times on the same day, for example, by direct contacts from two different sources. In this case, the model will count two exposures by direct contact, but only one new infection.
 
-A simulation proceeds by daily time steps (Section NNN) so the state of each unit must be consistent throughout a day. A unit cannot change state part way through a day, nor can it become quarantined or change from being in one zone to another part way through a day. Changes to the units’ states and to the zones’ shapes can be considered to happen in an instant _between_ simulation days.
+A simulation proceeds by daily time steps (section [Basics](#basics)) so the state of each unit must be consistent throughout a day. A unit cannot change state part way through a day, nor can it become quarantined or change from being in one zone to another part way through a day. Changes to the units’ states and to the zones’ shapes can be considered to happen in an instant _between_ simulation days.
 
 One consequence of this is that if a unit is detected as diseased on day _d_, it will not become quarantined until day _d_+1. Similarly, if there is a rule to establish zones around detected units, the zones will not be updated until day _d_+1. The detected unit and its neighbors can still be the source and recipient of contacts on day _d_. This can be thought of as contacts happening “before” detection (really, it is simply a consequence of the rule against state changes mid-day). The model user should be aware that this behavior can result in larger outbreaks than if the opposite assumption were applied, that is, if detection happened “before” contacts.
 
-Tracing (Section NNN) also happens “after” contacts, so that it will not miss contacts that occur on the same day as the trace.
+Tracing (section [Trace surveillance](#trace-surveillance)) also happens “after” contacts, so that it will not miss contacts that occur on the same day as the trace.
 
-There can be a conflict between infection and vaccination. If the delay to immunity (see Section NNN) is set to zero days, and a unit is both infected and vaccinated on day _d_, does the unit change to Latent or to Vaccine Immune on day _d_+1? In this situation, there is a 50-50 chance of either outcome happening. A vaccination is recorded in the simulation output either way. A new infection is recorded only if the infection happens.
+There can be a conflict between infection and vaccination. If the delay to immunity (see section [Biological effects of vaccination](#biological-effects-of-vaccination)) is set to zero days, and a unit is both infected and vaccinated on day _d_, does the unit change to Latent or to Vaccine Immune on day _d_+1? In this situation, there is a 50-50 chance of either outcome happening. A vaccination is recorded in the simulation output either way. A new infection is recorded only if the infection happens.
 
-There can be a conflict between vaccination and destruction. Because of the resource limits and priority system (Section NNN) it may be impossible to tell exactly when a unit will be destroyed. Therefore the model will accept requests to vaccinate a unit (as part of ring vaccination) _even if_ that unit is slated to be eventually destroyed. However, if the unit gets to the head of both the vaccination and destruction queues on the same day, the vaccination will be canceled and will not count toward use of vaccination resources.
+There can be a conflict between vaccination and destruction. Because of the resource limits and priority system (section [Destruction](#destruction)) it may be impossible to tell exactly when a unit will be destroyed. Therefore the model will accept requests to vaccinate a unit (as part of ring vaccination) _even if_ that unit is slated to be eventually destroyed. However, if the unit gets to the head of both the vaccination and destruction queues on the same day, the vaccination will be canceled and will not count toward use of vaccination resources.
 
 # Costs
 
@@ -626,7 +626,7 @@ _If the threshold is reached:_
 
 ## Costs associated with zone surveillance
 
-For each animal within a particular zone (see section NNN Zones), there is a daily cost associated with enhanced surveillance, diagnostic testing, and any other special activity that might occur within that zone.
+For each animal within a particular zone (see section [Zones](#zones)), there is a daily cost associated with enhanced surveillance, diagnostic testing, and any other special activity that might occur within that zone.
 
 The length of time that an individual unit – and animals within that unit – spends in a zone is the number of days from the time that the zone focus is established, until the time that at least one of the following three conditions is met: 1) the zone that the unit is in changes, _e.g._, as a result of merging of zones or the creation of a new zone focus; 2) the unit is destroyed; or 3) the outbreak ends and all disease control measures are complete.
 
