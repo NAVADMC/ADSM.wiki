@@ -97,3 +97,25 @@ Type the commands
 make
 make install
 ```
+
+Download the [Shapefile C Library](http://download.osgeo.org/shapelib/). In this example installation, the downloaded file was named `shapelib-1.3.0.zip`. Unpack that file and cd into the directory that contains the `Makefile`.
+
+Type the commands
+
+```
+make
+make install
+```
+
+Download the [General Polygon Clipper library](http://www.cs.man.ac.uk/~toby/gpc/#Download). In this example installation, the downloaded file was named `gpc232-release.zip`. Unpack that file and cd into the directory that contains the `gpc.c` file.
+
+Type the commands
+
+```
+cc -c -o gpc.o gpc.c
+ar r libgpcl.a gpc.o
+cp libgpcl.a /usr/local/lib/
+cp gpc.h /usr/local/include/
+mkdir /usr/local/include/gpcl/
+cp gpc.h /usr/local/include/gpcl/
+```
