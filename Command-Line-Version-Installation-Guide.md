@@ -50,3 +50,40 @@ Check whether the directory `/mingw` exists. If it does not, type the command
 ```
 mount C:/MinGW /mingw
 ```
+
+Type the command
+
+```
+mingw-get install msys-zlib
+```
+
+This package will be needed to compile GLib.
+
+Make sure that the environment variables CPPFLAGS and CFLAGS contain `-I/usr/include` and that LDFLAGS contains `-L/usr/lib`. These can be set directly from the command line:
+
+```
+export CPPFLAGS=-I/usr/include
+export CFLAGS=-I/usr/include
+export LIBS=-L/usr/lib
+```
+
+Download the [GNU Scientific Library for Windows](http://gnuwin32.sourceforge.net/packages/gsl.htm). In this example installation, the downloaded file was named `gsl-1.8-src.zip`. Unpack that file and cd into the directory that contains the `configure` script.
+
+Type the commands
+
+```
+./configure
+make
+make install
+cp gsl.m4 /share/aclocal
+```
+
+Download GLib from the [GTK+ Project Download for Windows page](http://www.gtk.org/download/win32.php). Look for the heading “GTK+ 2.x” and click the “Sources” link for the individual package GLib. In this example installation, the downloaded file was named `glib-2.28.8.tar.bz2`. Unpack that file and cd into the directory that contains the `configure` script.
+
+Type the commands
+
+```
+./configure
+make
+make install
+```
