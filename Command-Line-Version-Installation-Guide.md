@@ -119,3 +119,30 @@ cp gpc.h /usr/local/include/
 mkdir /usr/local/include/gpcl/
 cp gpc.h /usr/local/include/gpcl/
 ```
+
+Download the [PROJ.4 library](http://trac.osgeo.org/proj/). In this example installation, the downloaded file was named `proj-4.8.0.zip`. Unpack that file and cd into the directory that contains the `configure` script.
+
+Type the commands
+
+```
+./configure
+make
+make install
+```
+
+Download [SCEW](http://www.nongnu.org/scew/). In this example installation, the downloaded file was named `scew-1.1.7.tar.gz`. Unpack that file and cd into the directory that contains the `configure` script.
+
+Type the command
+
+```
+./configure --disable-threads
+```
+
+Open the file `scew/Makefile` for editing. Find the line that contains `-Werror` and delete `-Werror` (just that one flag) from that line.
+
+Type the commands
+
+```
+make
+make install
+```
