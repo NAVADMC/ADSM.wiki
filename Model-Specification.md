@@ -19,11 +19,19 @@ The simulation proceeds in time steps of one day. Each day units may be affected
 
 # Disease
 
-When a Susceptible unit is infected, it becomes Latent. The infection progresses in the unit from Latent to Infectious Subclinical (shedding agent without visible signs of disease), to Infectious Clinical (shedding agent with visible signs of disease), to Natural Immune, and back to the Susceptible state. Probability functions characterize the length of the periods and this length is determined stochastically for each new infection. The disease is never fatal: that is, all infected units will eventually return to Susceptible unless destroyed. If time-frames for simulations are long, a particular unit may progress through the infected states more than once. Disease states and possible transitions are shown in Figure NNN.
+When a Susceptible unit is infected, it becomes Latent. The infection progresses in the unit from Latent to Infectious Subclinical (shedding agent without visible signs of disease), to Infectious Clinical (shedding agent with visible signs of disease), to Natural Immune, and back to the Susceptible state. Probability functions characterize the length of the periods and this length is determined stochastically for each new infection. The disease is never fatal: that is, all infected units will eventually return to Susceptible unless destroyed. If time-frames for simulations are long, a particular unit may progress through the infected states more than once. Disease states and possible transitions are shown in [Figure 1](#figure1).
+
+| <a name="figure1"/><img src="http://s3.amazonaws.com/NAVADMC/state-transition.svg" width="60%"> |
+| :-----: |
+| Figure 1. States and transitions. The vaccine immune and destroyed states are discussed in section [Control measures](#control-measures). |
 
 A unit can spend zero time in a state. For example, the parameter for time spent as Infectious Subclinical can be zero. In that case, units will change directly from Latent to Infectious Clinical. A unit undergoes its first transition state change on the day immediately following its infection.
 
-While in the Latent, Infectious Subclinical, and Infectious Clinical states, a chart may be used to determine the prevalence, or proportion of animals infected, on a given day. The chart is stretched to cover the total number of days spent in these states, and the prevalence value for a particular day is obtained by interpolating at the middle of that day (Figure NNN). The use of prevalence charts is optional.
+While in the Latent, Infectious Subclinical, and Infectious Clinical states, a chart may be used to determine the prevalence, or proportion of animals infected, on a given day. The chart is stretched to cover the total number of days spent in these states, and the prevalence value for a particular day is obtained by interpolating at the middle of that day ([Figure 2](#figure2)). The use of prevalence charts is optional.
+
+| <a name="figure2"/><img src="http://s3.amazonaws.com/NAVADMC/prevalence_curve_0-1.svg" width="45%"> &nbsp;&nbsp; <img src="http://s3.amazonaws.com/NAVADMC/prevalence_curve_stretched.svg" width="45%"> |
+| :-----: |
+| Figure 2. Example of a prevalence chart (left) stretched to fit 6 days in diseased states (right). The values for day 3 and day 4 are interpolated as shown. |
 
 Attempting to infect a unit that is not Susceptible has no effect.
 
@@ -32,11 +40,11 @@ If two units are at the same location, infecting one does not automatically infe
 **Disease parameters**  
 **_Parameters specified for each production type:_**
 
-* latent period (days)
-* infectious subclinical period (days)
-* infectious clinical period (days)
-* natural immune period (days)
-* prevalence (0-1) vs. time (optional)
+* latent period (days) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
+* infectious subclinical period (days) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
+* infectious clinical period (days) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
+* natural immune period (days) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
+* prevalence (0-1) vs. time (optional) <img src="http://s3.amazonaws.com/NAVADMC/REL_icon.svg" width="24">
 
 The parameters are given separately for each production type. That is, the duration of the
 disease stages can be different for cattle, pigs, _etc._
