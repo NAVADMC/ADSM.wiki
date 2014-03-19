@@ -146,3 +146,34 @@ Type the commands
 make
 make install
 ```
+
+Now all of the required packages for SpreadModel are installed. cd into the `CEngine` directory in the SpreadModel source.
+
+Open the file `bootstrap` for editing. Find the line that calls `aclocal` and change that line to:
+
+```
+aclocal -I /share/aclocal/ -I .
+```
+
+Type the command
+
+```
+sh bootstrap
+```
+
+to create the `configure` script.
+
+Because pkg-config is not present on this system, the configure script will need help to find all of the GLib header files. Type the command
+
+```
+export GLIB_CFLAGS='-I/usr/local/include/glib-2.0 -I/usr/local/lib/glib-2.0/include'
+```
+
+Type the commands
+
+```
+configure
+make
+```
+
+The make command will build the SpreadModel executables but then stop on an error when it reaches the `doc/diagrams` directory. (The free diagramming tool Dia is not available as a precompiled MinGW package. Compiling Dia just to build the diagrams is outside the scope of these instructions.)
