@@ -13,23 +13,23 @@ herd-level stochastic spatial state-transition simulation
 
 # Basics
 
-A collection of one or more animals, called a “unit,” is the basis of the simulation. A unit has a production type, size, location, and disease state. The production type may be a single kind of livestock (_e.g._, “dairy cattle”) or a mixed type (_e.g._, “cattle and sheep”). Figure NNN shows the states a unit may be in and possible transitions among them.
+A collection of one or more animals, called a “unit,” is the basis of the simulation. A unit has a production type, size, location, and disease state. The production type may be a single kind of livestock (_e.g._, “dairy cattle”) or a mixed type (_e.g._, “cattle and sheep”). [Figure 1](#figure-1) shows the states a unit may be in and possible transitions among them.
 
 The simulation proceeds in time steps of one day. Each day units may be affected by biological processes happening in the animals (_e.g._, the natural progress of the disease), processes happening in the environment (_e.g._, airborne spread), and/or human actions (_e.g._, detection, vaccination, and destruction). The “model” is the sum of these processes and actions.
 
 # Disease
 
-When a Susceptible unit is infected, it becomes Latent. The infection progresses in the unit from Latent to Infectious Subclinical (shedding agent without visible signs of disease), to Infectious Clinical (shedding agent with visible signs of disease), to Natural Immune, and back to the Susceptible state. Probability functions characterize the length of the periods and this length is determined stochastically for each new infection. The disease is never fatal: that is, all infected units will eventually return to Susceptible unless destroyed. If time-frames for simulations are long, a particular unit may progress through the infected states more than once. Disease states and possible transitions are shown in [Figure 1](#figure1).
+When a Susceptible unit is infected, it becomes Latent. The infection progresses in the unit from Latent to Infectious Subclinical (shedding agent without visible signs of disease), to Infectious Clinical (shedding agent with visible signs of disease), to Natural Immune, and back to the Susceptible state. Probability functions characterize the length of the periods and this length is determined stochastically for each new infection. The disease is never fatal: that is, all infected units will eventually return to Susceptible unless destroyed. If time-frames for simulations are long, a particular unit may progress through the infected states more than once. Disease states and possible transitions are shown in [Figure 1](#figure-1).
 
-| <a name="figure1"/><img src="http://s3.amazonaws.com/NAVADMC/state-transition.svg" width="60%"> |
+| <a name="figure-1"/><img src="http://s3.amazonaws.com/NAVADMC/state-transition.svg" width="60%"> |
 | :-----: |
 | Figure 1. States and transitions. The vaccine immune and destroyed states are discussed in section [Control measures](#control-measures). |
 
 A unit can spend zero time in a state. For example, the parameter for time spent as Infectious Subclinical can be zero. In that case, units will change directly from Latent to Infectious Clinical. A unit undergoes its first transition state change on the day immediately following its infection.
 
-While in the Latent, Infectious Subclinical, and Infectious Clinical states, a chart may be used to determine the prevalence, or proportion of animals infected, on a given day. The chart is stretched to cover the total number of days spent in these states, and the prevalence value for a particular day is obtained by interpolating at the middle of that day ([Figure 2](#figure2)). The use of prevalence charts is optional.
+While in the Latent, Infectious Subclinical, and Infectious Clinical states, a chart may be used to determine the prevalence, or proportion of animals infected, on a given day. The chart is stretched to cover the total number of days spent in these states, and the prevalence value for a particular day is obtained by interpolating at the middle of that day ([Figure 2](#figure-2)). The use of prevalence charts is optional.
 
-| <a name="figure2"/><img src="http://s3.amazonaws.com/NAVADMC/prevalence_curve_0-1.svg" width="45%"> &nbsp;&nbsp; <img src="http://s3.amazonaws.com/NAVADMC/prevalence_curve_stretched.svg" width="45%"> |
+| <a name="figure-2"/><img src="http://s3.amazonaws.com/NAVADMC/prevalence_curve_0-1.svg" width="45%"> &nbsp;&nbsp; <img src="http://s3.amazonaws.com/NAVADMC/prevalence_curve_stretched.svg" width="45%"> |
 | :-----: |
 | Figure 2. Example of a prevalence chart (left) stretched to fit 6 days in diseased states (right). The values for day 3 and day 4 are interpolated as shown. |
 
@@ -78,11 +78,31 @@ On each day,
    1. Generate a random number _r_ in [0,1), that is, from 0 up to but not including 1.
    1. If _r_ < _P_, turn _B_ Latent after a shipping delay.
 
-These steps are also illustrated as a flowchart in Figure NNN, and examples are shown below.
+These steps are also illustrated as a flowchart in [Figure 3](#figure-3), and examples are shown below.
+
+| <a name="figure-3"/><img src="http://s3.amazonaws.com/NAVADMC/direct_flowchart_1.svg" width="55%"> |
+| :-----: |
+| Figure 3. Generating direct contacts. The number in the circle links to the continued flowchart on the next page. |
+
+| <img src="http://s3.amazonaws.com/NAVADMC/direct_flowchart_2.svg" width="95%"> |
+| :-----: |
+| Figure 3 (cont’d). Generating direct contacts. The number in the circle continues the flowchart on the previous page. |
 
 In its regular operation, the model chooses the number of shipments each day stochastically. For example, if the mean movement rate parameter is 1, a unit may send out no shipments on some days, and 2 shipments on others, but the mean number of shipments over the long run will be 1 per day. The “fixed movement” option, by contrast, provides a predictable, deterministic number of shipments each day. For example, if the movement rate is 1, fixed movement will produce exactly 1 shipment each day. If the movement rate is 0.5, there will be a shipment every second day. Both the regular and “fixed movement” options will produce the same mean shipment rate over the long run.
 
-Direct contact between units is forbidden if either the source unit or receiving unit is quarantined (see section [Quarantine](#quarantine)). Direct and indirect contact between units can also be forbidden if the source unit and receiving unit are in physically separated foci of the same zone, or if the source unit is in a zone of a higher surveillance level than the receiving unit (figures NNN to NNN; see also section [Zones](#zones)).
+Direct contact between units is forbidden if either the source unit or receiving unit is quarantined (see section [Quarantine](#quarantine)). Direct and indirect contact between units can also be forbidden if the source unit and receiving unit are in physically separated foci of the same zone, or if the source unit is in a zone of a higher surveillance level than the receiving unit (figures [4](#figure-4), [5](#figure-5), and [6](#figure-6); see also section [Zones](#zones)).
+
+| <a name="figure-4"/><img src="http://s3.amazonaws.com/NAVADMC/movement_inside.svg" width="60%"> |
+| :-----: |
+| Figure 4. Movement inside a zone may be allowed, but movement between physically separated foci of the same zone is not. |
+
+| <a name="figure-5"/><img src="http://s3.amazonaws.com/NAVADMC/lower_to_higher.svg" width="60%"> |
+| :-----: |
+| Figure 5. Movement from a zone to an adjacent zone of a higher surveillance level is allowed, but not vice-versa. |
+
+| <a name="figure-6"/><img src="http://s3.amazonaws.com/NAVADMC/detour.svg" width="60%"> |
+| :-----: |
+| Figure 6. Movement that would cross a zone of a higher surveillance level “as the crow flies” but where a “detour” exists, is allowed. |
 
 The progress of the disease in the receiving unit starts at Latent, with the duration of each stage of the disease chosen stochastically, regardless of whether the shipping unit was Latent, Infectious Subclinical, or Infectious Clinical. A unit that receives Infectious Clinical animals could technically be regarded as immediately Infectious Clinical (able to infect other units by airborne spread and indirect contact, and detectable by a farmer or attending veterinarian) but starting the receiving herd at Latent reflects the fact that _most_ of the animals in the receiving unit have to progress through the earlier disease-stages. The disease-state is an attribute of the unit as a whole rather than a direct reflection of the state of a particular animal in the unit.
 
@@ -98,14 +118,14 @@ production type:_**
 
 * Mean rate of movement (recipient-units for shipments per source-unit per day)
 * use fixed movement (yes/no)
-* movement distance (km)
-* shipping delay (days)
+* movement distance (km) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
+* shipping delay (days) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
 * probability of infection given exposure
-* movement rate multiplier vs. days since the first detection (for units not inside a zone focus)
+* movement rate multiplier vs. days since the first detection (for units not inside a zone focus) <img src="http://s3.amazonaws.com/NAVADMC/REL_icon.svg" width="24">
 
 **_Parameters for each combination of source production type and zone:_**
 
-* movement rate multiplier vs. days since the first detection (for units inside a zone focus)
+* movement rate multiplier vs. days since the first detection (for units inside a zone focus) <img src="http://s3.amazonaws.com/NAVADMC/REL_icon.svg" width="24">
 
 When more than one production type is considered, the above parameters are specified for each pairing of one production type with another. Consider the production types “Beef” and “Dairy”, referring to herds of beef cattle and dairy cattle. You specify the most important pairings of these production types with regard to direct-contact parameters. For example: “Beef” to “Beef”, “Beef” to “Dairy”, “Dairy” to “Beef”, and “Dairy” to “Dairy” are the possible pairings of these production types. Separate parameters are specified for each of these pairs since the direct contact among different production type may vary.
 
