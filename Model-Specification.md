@@ -1,3 +1,34 @@
+# Table of contents
+
+* [Document history](#document-history)
+* [Introduction](#introduction)
+* [Basics](#basics)
+* [Disease](#disease)
+* [Disease spread](#disease-spread)
+  * [Direct contact spread](#direct-contact-spread)
+  * [Indirect contact spread](#indirect-contact-spread)
+  * [Airborne spread](#airborne-spread)
+* [Detection](#detection)
+* [Surveillance](#surveillance)
+  * [Trace surveillance](#trace-surveillance)
+* [Control measures](#control-measures)
+  * [Quarantine](#quarantine)
+  * [Destruction](#destruction)
+    * [Destruction capacity](#destruction-capacity)
+    * [Destruction priorities](#destruction-priorities)
+  * [Vaccination](#vaccination)
+    * [Initiation of a vaccination program](#initiation-of-a-vaccination-program)
+    * [Vaccination capacity](#vaccination-capacity)
+    * [Vaccination priorities](#vaccination-priorities)
+    * [Minimum time between vaccinations](#minimum-time-between-vaccinations)
+  * [Zones](#zones)
+* [Biological effects of vaccination](#biological-effects-of-vaccination)
+* [Priorities of action](#priorities-of-action)
+* [Costs](#costs)
+  * [Costs associated with destruction](#costs-associated-with-destruction)
+  * [Costs associated with vaccination](#costs-associated-with-vaccination)
+  * [Costs associated with zone surveillance](#costs-associated-with-zone-surveillance)
+
 # Document history
 
 **Specification version 1.0**
