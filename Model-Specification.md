@@ -219,14 +219,14 @@ production type:_**
 
 * Mean rate of movement (recipient-units for shipments per source-unit per day)
 * use fixed movement (yes/no)
-* movement distance (km)
-* shipping delay (days)
+* movement distance (km) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
+* shipping delay (days) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
 * probability of infection given exposure
-* movement rate multiplier vs. days since the first detection (for units not inside a zone focus)
+* movement rate multiplier vs. days since the first detection (for units not inside a zone focus) <img src="http://s3.amazonaws.com/NAVADMC/REL_icon.svg" width="24">
 
 **_Parameters for each combination of source production type and zone:_**
 
-* movement rate multiplier vs. days since the first detection (for units inside a zone focus)
+* movement rate multiplier vs. days since the first detection (for units inside a zone focus) <img src="http://s3.amazonaws.com/NAVADMC/REL_icon.svg" width="24">
 
 ## Airborne spread
 
@@ -263,11 +263,19 @@ Airborne spread can occur from and to quarantined units. Airborne exposures cann
 
 * probability of infection at 1 km from source (Infectious Subclinical or Infectious Clinical unit)
 * dropoff (linear or exponential)
-* wind direction, given as a range (_start_ and _end_) in degrees
+* area at risk of exposure, given as a range (_start_ and _end_) in degrees
 * maximum distance of spread (applies only to linear dropoff) (km)
-* airborne transport delay (days)
+* airborne transport delay (days) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
 
 The parameters are given separately for spread in each direction between each pair of production types. That is, the parameters for spread from pig herds to cattle herds can be different from the parameters for spread from cattle herds to pig herds, to account for potential differences in amount of virus produced and/or different minimum infective doses for animals in different production types.
+
+| <a name="figure-7"/><img src="http://s3.amazonaws.com/NAVADMC/directions.svg" width="60%"> |
+| :-----: |
+| Figure 7. Example parameters for north winds (left) and south winds (right). |
+
+| <a name="figure-8"/><img src="http://s3.amazonaws.com/NAVADMC/linear_vs_exponential.svg" width="75%"> |
+| :-----: |
+| Figure 8. Examples of linear and exponential dropoff. |
 
 # Detection
 
