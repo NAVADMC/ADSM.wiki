@@ -422,7 +422,7 @@ _Conducting tracing:_
 * conduct trace-in for indirect contacts (yes/no)
 * probability of a trace-out investigation succeeding when indirect contact has occurred
 * period of interest for trace-out investigations of indirect contacts
-* delay for carrying out trace investigation result (days)
+* delay for carrying out trace investigation result (days) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
 
 _Detection of traced units by clinical signs:_
 
@@ -443,7 +443,7 @@ _Diagnostic testing of traced units:_
 * test for disease in units identified by trace-in of indirect contacts (yes/no)
 * test sensitivity (0-1)
 * test specificity (0-1)
-* delay for test result (days)
+* delay for test result (days) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
 
 _Preemptive destruction:_
 
@@ -451,6 +451,18 @@ _Preemptive destruction:_
 * destroy units identified by trace-in of direct contact (yes/no)
 * destroy units identified by trace-out of indirect contact (yes/no)
 * destroy units identified by trace-in of indirect contact (yes/no)
+
+| <a name="figure-10"/><img src="http://s3.amazonaws.com/NAVADMC/tree_trace_out.svg" width="33%"> |
+| :-----: |
+| Figure 10. Trace out (trace forward) with preemptive destruction. When unit B is detected (1), units to which B has shipped animals or sent people or equipment are destroyed (2). Such units may be assessed clinically and may have samples collected for laboratory testing immediately prior to preemptive destruction. |
+
+| <a name="figure-11"/><img src="http://s3.amazonaws.com/NAVADMC/tree_trace_in.svg" width="33%"> |
+| :-----: |
+| Figure 11. Trace in (trace back) with preemptive destruction. When unit B is detected (1), units which have shipped animals or sent people or equipment to B are found by trace in (2). |
+
+| <a name="figure-12"/><img src="http://s3.amazonaws.com/NAVADMC/tree_trace_in_and_out.svg" width="33%"> |
+| :-----: |
+| Figure 12. Trace out and in with testing and preemptive destruction. When unit B is detected (1), unit A is found by trace in and units D and E are found by trace out (2). Assuming that unit A tests positive, further traces are triggered and unit C is found by trace out (3). In this example we assume that C does not test positive, so the trace does not continue to units F and G. |
 
 # Control measures
 
