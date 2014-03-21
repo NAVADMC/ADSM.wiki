@@ -331,11 +331,18 @@ There are no false-positive detections.
 
 A report is immediately known to the authorities.
 
+| <a name="figure-9"/><img src="http://s3.amazonaws.com/NAVADMC/detection_1.svg" width="45%"> &nbsp;&nbsp; <img src="http://s3.amazonaws.com/NAVADMC/detection_2.svg" width="45%"> |
+| :-----: |
+| Figure 9. Probability of observing clinical signs and reporting units with observed clinical signs is found by two charts. In this example, |
+| <img src="http://s3.amazonaws.com/NAVADMC/blue_dot.svg" width="16"> before 1<sup>st</sup> detection, 2<sup>nd</sup> day of clinical signs, overall probability of detection = 0.4 × 0.1 = 0.04 |
+| <img src="http://s3.amazonaws.com/NAVADMC/green_dot.svg" width="16"> 5 days since 1<sup>st</sup> detection, 6<sup>th</sup> day of clinical signs, overall probability of detection = 1 × 0.1 = 0.1 |
+| <img src="http://s3.amazonaws.com/NAVADMC/pink_dot.svg" width="16"> 15 days since 1<sup>st</sup> detection, 3<sup>rd</sup> day of clinical signs, overall probability of detection = 0.6 × 0.5 = 0.3 |
+
 **Detection parameters**  
 **_Parameters for each production type:_**
 
-* probability of observing clinical signs of disease vs. days the unit has been Infectious Clinical
-* probability of reporting a unit with observed clinical signs of disease vs. days since the first detection of disease in any unit in the population
+* probability of observing clinical signs of disease vs. days the unit has been Infectious Clinical <img src="http://s3.amazonaws.com/NAVADMC/REL_icon.svg" width="24">
+* probability of reporting a unit with observed clinical signs of disease vs. days since the first detection of disease in any unit in the population <img src="http://s3.amazonaws.com/NAVADMC/REL_icon.svg" width="24">
 
 **_Parameters for each combination of production type and zone:_**
 
