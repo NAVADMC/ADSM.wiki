@@ -484,7 +484,7 @@ A production-type-specific parameter also governs whether units of a particular 
 **_Global parameters (applied to all production types):_**
 
 * delay to begin a destruction program (days)
-* destruction capacity vs. days since the first detection (units per day) (see section [Destruction capacity](#destruction-capacity))
+* destruction capacity vs. days since the first detection (units per day) <img src="http://s3.amazonaws.com/NAVADMC/REL_icon.svg" width="24"> (see section [Destruction capacity](#destruction-capacity))
 * destruction priorities (see section [Destruction priorities](#destruction-priorities))
 
 **_Parameters specified separately for every production type:_**
@@ -569,7 +569,7 @@ For a unit to receive multiple vaccinations, vaccination of that individual unit
 **_Global parameters (applied to all production types):_**
 
 * number of detected units before vaccination begins (see section [Initiation of a vaccination program](#initiation-of-a-vaccination-program))
-* vaccination capacity vs. days since the first detection (units per day) (see section [Vaccination capacity](#vaccination-capacity))
+* vaccination capacity vs. days since the first detection (units per day) <img src="http://s3.amazonaws.com/NAVADMC/REL_icon.svg" width="24"> (see section [Vaccination capacity](#vaccination-capacity))
 * vaccination priorities (see section [Vaccination priorities](#vaccination-priorities))
 
 **_Parameters set individually for each production type:_**
@@ -602,21 +602,42 @@ The order in which these two criteria are applied must be specified in each scen
 
 The minimum time between vaccinations is the number of days which must pass before a unit may be revaccinated. Once the specified number of days has passed, a unit may be revaccinated if vaccination of that unit is triggered again.
 
-Consider the simple situation involving units _A_, _B_, and _C_ as shown Figure NNN. Disease is detected in unit _A_ ten days before disease is detected in unit _C_. Both detections trigger vaccination circles as shown.
+Consider the simple situation involving units _A_, _B_, and _C_ as shown [Figure 13](#figure-13). Disease is detected in unit _A_ ten days before disease is detected in unit _C_. Both detections trigger vaccination circles as shown.
 
 Unit _B_ is within vaccination circles triggered by detection of units _A_ and _C_, and will be added twice to the queue of units to be vaccinated. If there is no waiting period for vaccination (_i.e._ vaccination capacity is not reached), unit _B_ will receive only one vaccination: its minimum time between vaccinations will not have been reached before it comes to the head of the queue the second time.
 
 If vaccination capacity has been reached, unit _B_ will receive two vaccinations only if the elapsed time between the first and second scheduled vaccinations exceeds the unit’s minimum time between vaccinations. This subsequent vaccination resets the vaccine immune period for unit _B_. If the elapsed time is less than the unit’s maximum vaccination frequency, unit _B_ will not be revaccinated.
 
+| <a name="figure-13"/><img src="http://s3.amazonaws.com/NAVADMC/revaccination.svg" width="60%"> |
+| :-----: |
+| Figure 13. Overlapping vaccination rings. See text for description of timing of vaccinations. |
+
 ## Zones
 
 Zones are areas of differing surveillance and control policies. This section describes how zones are established; see also sections [Disease spread](#disease-spread) and [Detection](#detection) for a discussion of how zones affect movement and detection, respectively.
 
-There can be an arbitrary number of zones, each with a unique name. The basic form of a zone is a circle around a unit. Higher levels of surveillance correspond to smaller circles. Areas outside the circle also constitute a zone, with the lowest surveillance level (figure NNN).
+There can be an arbitrary number of zones, each with a unique name. The basic form of a zone is a circle around a unit. Higher levels of surveillance correspond to smaller circles. Areas outside the circle also constitute a zone, with the lowest surveillance level ([Figure 14](#figure-14)).
 
-A “focus” of a zone can be established around any unit that is detected as diseased. A focus can also be established around any “dangerous contact” unit that has been discovered through tracing (see section [Trace surveillance](#trace-surveillance)). The number and size of zone rings established is always the same and does not depend on the production type of the unit that caused the zone focus (figure NNN).
+| <a name="figure-14"/><img src="http://s3.amazonaws.com/NAVADMC/ordered_circles.svg" width="50%"> |
+| :-----: |
+| Figure 14. A focus with 2 zones established around it. |
 
-Overlapping foci of the same zone merge (figure NNN). Zones with lower surveillance levels are absorbed when enclosed by a zone of a higher surveillance level (the “no donuts” rule, figure NNN).
+A “focus” of a zone can be established around any unit that is detected as diseased. A focus can also be established around any “dangerous contact” unit that has been discovered through tracing (see section [Trace surveillance](#trace-surveillance)). The number and size of zone rings established is always the same and does not depend on the production type of the unit that caused the zone focus ([Figure 15](#figure-15)).
+
+| <a name="figure-15"/><img src="http://s3.amazonaws.com/NAVADMC/same_zones.svg" width="50%"> |
+| :-----: |
+| Figure 15. Zones are triggered uniformly, regardless of the production types which triggered the zone focus (a). It is not possible to trigger only selected zones (b) or zones of different sizes (c) around different production types. |
+
+Overlapping foci of the same zone merge ([Figure 16](#figure-16)). Zones with lower surveillance levels are absorbed when enclosed by a zone of a higher surveillance level (the “no donuts” rule, [Figure 17](#figure-17)).
+
+| <a name="figure-16"/><img src="http://s3.amazonaws.com/NAVADMC/adjacent_zones.svg" width="75%"> |
+| :-----: |
+| Figure 16. Overlapping foci of the same zone merge. |
+
+| <a name="figure-17"/><img src="http://s3.amazonaws.com/NAVADMC/enclosure.svg" width="75%"> |
+| :-----: |
+| <a name="figure-17"/><img src="http://s3.amazonaws.com/NAVADMC/enclosure2.svg" width="75%"> |
+| Figure 17. Enclosed areas of a lower surveillance level are absorbed. Note that adding a new focus (G) can create more than one enclosed area that must be absorbed. |
 
 **Zone parameters**  
 **_Parameters set individually for each zone:_**
@@ -641,7 +662,7 @@ Vaccinating a unit that is not Susceptible has no effect on its disease state.
 **_Parameters specified for each production type:_**
 
 * delay to produce immunity (days)
-* immunity period (days)
+* immunity period (days) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
 
 The parameters are given separately for each production type.
 
@@ -673,11 +694,13 @@ There is a fixed cost associated with appraisal of each destroyed unit, regardle
 
 Beyond these fixed per-unit costs, the per-animal costs for euthanasia, carcass disposal, and indemnification apply.
 
-The total cost of destruction _for each unit_ of a particular production type is calculated as follows:  
-(Appraisal cost + Cleaning and disinfection cost) + [(Number of animals in the unit) × (Cost of euthanasia + Cost of indemnification + Cost of disposal)]
+The total cost of destruction _for each unit_ of a particular production type is calculated as follows:
 
-The total cost of destruction _for each production type_ is calculated as:  
-(Number of units destroyed) × (Appraisal cost + Cleaning and disinfection cost) + [(Total number of animals destroyed) × (Cost of euthanasia + Cost of indemnification + Cost of disposal)]
+> (Appraisal cost + Cleaning and disinfection cost) + [(Number of animals in the unit) × (Cost of euthanasia + Cost of indemnification + Cost of disposal)]
+
+The total cost of destruction _for each production type_ is calculated as:
+
+> (Number of units destroyed) × (Appraisal cost + Cleaning and disinfection cost) + [(Total number of animals destroyed) × (Cost of euthanasia + Cost of indemnification + Cost of disposal)]
 
 **Parameters for destruction costs**  
 **_Parameters specified for each production type:_**
@@ -696,11 +719,13 @@ The cost of vaccination of each animal will depend on the total number of animal
 
 The total cost of vaccination _for each production type_ is calculated as fo
 
-_If the threshold is not reached:_  
-[(Number of units vaccinated) × (Cost of site setup)] + [(Total number of animals vaccinated) × (Baseline cost per animal)]
+_If the threshold is not reached:_
 
-_If the threshold is reached:_  
-[(Number of units vaccinated) × (Cost of site setup)] + [(Threshold level) × (Baseline cost per animal)] + [(Total number of animals vaccinated – Threshold level) × (Baseline cost per animal + Additional cost per animal)]
+> [(Number of units vaccinated) × (Cost of site setup)] + [(Total number of animals vaccinated) × (Baseline cost per animal)]
+
+_If the threshold is reached:_
+
+> [(Number of units vaccinated) × (Cost of site setup)] + [(Threshold level) × (Baseline cost per animal)] + [(Total number of animals vaccinated – Threshold level) × (Baseline cost per animal + Additional cost per animal)]
 
 **Parameters for vaccination costs**
 **_Parameters specified for each production type:_**
@@ -718,16 +743,16 @@ The length of time that an individual unit – and animals within that unit – 
 
 For each unit of a particular production type in a particular zone, the number of “animal days” spent in the zone is calculated as follows:
 
-(Animal days for a unit in a zone) = [(Number of days that the unit is in the zone) × (Number of animals in that unit)]
+> (Animal days for a unit in a zone) = [(Number of days that the unit is in the zone) × (Number of animals in that unit)]
 
 For the production type, the number of animal days spent in the zone is the sum of the number of animal days for each unit of that type in the zone:
 
-(Animal days for a production type for a zone) = ∑(_i_=1 to _n_) (Animal days for unit<sub>_i_</sub> in a zone)  
+> (Animal days for a production type for a zone) = ∑(_i_=1 to _n_) (Animal days for unit<sub>_i_</sub> in a zone)  
 Where _n_ is the number of units of the production type in the zone
 
 The total cost of zone surveillance for the production type in the zone is calculated as shown below:
 
-(Cost of surveillance of a production type in a zone) = [(Animal days for a production type for a zone) × (Cost of surveillance in the zone, per animal of the production type, per day)]
+> (Cost of surveillance of a production type in a zone) = [(Animal days for a production type for a zone) × (Cost of surveillance in the zone, per animal of the production type, per day)]
 
 From the costs of surveillance for each production type for each zone, other totals (_e.g._, the cost of surveillance of a particular production type across all zones) can be calculated.
 
