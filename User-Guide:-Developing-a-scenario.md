@@ -48,22 +48,22 @@ As mentioned above, production types must be created prior to attempting to impo
 Initial disease state is usually indicated by a single upper case character, as shown in Table 2.
 
 Table 2  Character codes used for disease transition states.
-Transition state	Single character code
-Susceptible	S
-Latent	L
-Subclinical infectious	B
-Clinical infectious	C
-Naturally immune	N
-Vaccine immune	V
-Destroyed	D
+* Transition state	Single character code
+* Susceptible	S
+* Latent	L
+* Subclinical infectious	B
+* Clinical infectious	C
+* Naturally immune	N
+* Vaccine immune	V
+* Destroyed	D
 
 Table 3  Sample of a csv population file properly formatted for importation.  DaysInState and DaysLeftInState are not specified.
 
-UnitID,ProductionType,UnitSize,Lat,Lon,Status,DaysInState,DaysLeftInState
-1,"Swine",534,35.740688,-33.945477,S
-2,"Swine",89,33.418079,-35.252598,S
-3,"Cattle",141,36.781723,-36.365536,S
-4,"Cattle",341,32.938984,-35.345634,S,-1,-1
+* UnitID,ProductionType,UnitSize,Lat,Lon,Status,DaysInState,DaysLeftInState
+* 1,"Swine",534,35.740688,-33.945477,S
+* 2,"Swine",89,33.418079,-35.252598,S
+* 3,"Cattle",141,36.781723,-36.365536,S
+* 4,"Cattle",341,32.938984,-35.345634,S,-1,-1
 
 Once the file has been successfully imported, the unit information will appear on the screen (screen shot). You can then export or edit the file as needed. 
 
@@ -89,38 +89,42 @@ To save changes after editing or deleting a record, you can select File - save c
 
 # Disease
 
-NAADSM is a herd-based State transition model.  Each unit (herd) in a simulated outbreak exists in one of the disease or disease-like states described in Table xx.
+NAADSM is a herd-based State transition model.  Each unit (herd) in a simulated outbreak exists in one disease or disease-like state. 
 
-NAADSM allows you to choose whether to specify within herd prevalence or not.  This will be important for disease spread.  
+xx screen shot of Neil's disease state diagram.
 
 Table xx.  Disease and disease-like transition states used in NAADSM.
-Transition state	Description
-Susceptible	Susceptible to infection, i.e., lacking immunity
-Latent	Infected, but not yet capable of transmitting infection, and not yet showing clinical signs of disease
-Subclinical	Infected and capable of transmitting infection, but not yet showing clinical signs of disease
-Clinical	Infected, capable of transmitting infection, and showing clinical signs of disease
-Naturally immune	Immune from infection as a result of previous infection
-Vaccine immune	Immune from infection as a result of vaccination
-Destroyed	Removed from the population by destruction/depopulation
+* Transition state	Description
+* Susceptible	Susceptible to infection, i.e., lacking immunity
+* Latent	Infected, but not yet capable of transmitting infection, and not yet showing clinical signs of disease
+* Subclinical	Infected and capable of transmitting infection, but not yet showing clinical signs of disease
+* Clinical	Infected, capable of transmitting infection, and showing clinical signs of disease
+* Naturally immune	Immune from infection as a result of previous infection
+* Vaccine immune	Immune from infection as a result of vaccination
+* Destroyed	Removed from the population by destruction/depopulation
+
+NAADSM requires that you choose whether to specify within herd prevalence or not.  This is done in the disease module, and will be important for disease spread. 
 
 The way that you choose to define disease states will influence subsequent decisions about model parameters. There is no rule to define you should do that.  A common way, based on one developed by the authors of a recent modeling study of highly pathogenic avian influenza (Patyk et al., xx submitted for publication), accounts for the fact that an infected flock will have birds in different stages of infection, but still treats the entire flock as the unit of disease control. 
 
 Table xx. Herd-level disease state interpretations that account for differences in state among individual animals.
-Transition state	Description
-Susceptible	Herds that contain no infected animals and lack effective herd immunity to disease.
-Latent	Herds that contain at least one latent animal (i.e., at least one animal is infected but is not yet capable of transmitting infection and is not yet showing clinical signs of disease), but have no subclinical or clinical animals.
-Subclinical	Herds that contain at least one subclinical animal (i.e., at least one animal is infected and capable of transmitting infection, but is not yet showing clinical signs), but have no clinical animals.
-Clinical	Herd contains at least one animal in the clinical stage (i.e., at least one animal is infected, infectious, and showing clinical signs of disease).
-Naturally immune	Herds that contain no infected animals, and have effective herd immunity as a result of previous infection.  (Note that not every individual must be immune for herd immunity to exist.)
-Vaccine immune	Herds that contain no infected animals, and have effective herd immunity as a result of vaccination.  (Note that not every individual must be immune for herd immunity to exist.)
-Destroyed	Herds in which every animal has been destroyed.
+* Transition state	Description
+* Susceptible	Herds that contain no infected animals and lack effective herd immunity to disease.
+* Latent	Herds that contain at least one latent animal (i.e., at least one animal is infected but is not yet capable of transmitting infection and is not yet showing clinical signs of disease), but have no subclinical or clinical animals.
+* Subclinical	Herds that contain at least one subclinical animal (i.e., at least one animal is infected and capable of transmitting infection, but is not yet showing clinical signs), but have no clinical animals.
+* Clinical	Herd contains at least one animal in the clinical stage (i.e., at least one animal is infected, infectious, and showing clinical signs of disease).
+* Naturally immune	Herds that contain no infected animals, and have effective herd immunity as a result of previous infection.  (Note that not every individual must be immune for herd immunity to exist.)
+* Vaccine immune	Herds that contain no infected animals, and have effective herd immunity as a result of vaccination.  (Note that not every individual must be immune for herd immunity to exist.)
+* Destroyed	Herds in which every animal has been destroyed.
 
 [Detection specs(https://github.com/NAVADMC/SpreadModel/wiki/Model-Specification#disease)]
 
+# Disease spread
 
-Disease spread
 
-Detection
+
+
+# Detection
 
 Tracing
 
