@@ -25,7 +25,7 @@ This screen is used to import, export, and/or edit your herd population data.
 
 Generally, population files are created using other software, and imported into NAADSM.  NAADSM will import herd data from properly formatted plain text comma-delimited (.csv) files and export herd data to the same format. 
 
-For a new scenario, you will select Import and replace existing unit list.  When changing a scenario, you might choose to Import and append to existing unit list.  (Note: If you append new units to an existing unit list, the herd ID numbers in your file cannot be preserved. The new herds will automatically be given new ID numbers which do not conflict with ID numbers that already exist in the scenario file.
+For a new scenario, you will select Import and replace existing unit list, either from the edit menu or from the icons on the tool bar.  When changing a scenario, you might choose to Import and append to existing unit list.  (Note: If you append new units to an existing unit list, the herd ID numbers in your file cannot be preserved. The new herds will automatically be given new ID numbers which do not conflict with ID numbers that already exist in the scenario file.
 
 To be successfully imported into NAADSM, your data file must include a unique herd ID number, a production type (usually indicated by name), the herd size, the initial disease state, and the latitude and longitude for each herd.  Files without all of these fields cannot be imported.  Column headers must be included in your csv file for import, as shown in Table 8 1.  Columns may be given in any order.
 
@@ -69,22 +69,68 @@ Once the file has been successfully imported, the unit information will appear o
 
 NAADSM will add a column labelled "order". This column may be used for sorting and filtering if desired, but otherwise is not significant.  The Order column shows the order in which herds are actually stored in the database, which always starts at 1 and is always sequential.
 
+To save changes after editing or deleting a record, you can select File - Save changes and finish, or press the Back, Next, or Finish buttons at the bottom of the screen
+
 ## Exporting population data
 
-To Export, use the export command. Specify whether you want production type and disease state to be exported as names or numbers, and name the new file.  
+To Export, use the export command or the icon on the toolbar. Specify whether you want production type and disease state to be exported as names or numbers, and name the new file.  
 
 ## Editing population data
 
-Click inside the cell that you want to change, and enter a new value.  Production type and disease status are changed by selecting a different option from the dropdown menu that appears when you click on a cell in columns labeled Production type or Status (Figure 8 6).  For latitude, longitude, or herd size, simply type a number in the cell.
+Click inside the cell that you want to change, and enter a new value.  Production type and disease status are changed by selecting a different option from the dropdown menu that appears when you click on a cell in columns labeled Production type or Status.  For latitude, longitude, or herd size, type the new value in the cell. 
+
+To facilitate editing, the list of herds may be sorted or filtered to display only herds that match a particular criterion. Herds may be sorted in ascending or descending order by any column.  Use the Sort by dropdown menu to select the column to use for sorting, and select a sort direction.  Or click inside a column header to sort by the selected column.  Click on the column header again to reverse the sort direction. 
+
+Filtering is done using the drop down menu. In addition to filtering based on the fields displayed, NAADSM allows filtering by a Geographic Range.  
+
+To delete a unit, click on the Order or ID column in the row that contains the herd you wish to delete. You can delete the herd by right-clicking and selecting Remove selected unit from the context menu, by using Edit Remove selected unit(s), or by clicking on the icon in the toolbar.  These options are available only when one or more herds are selected. To select multiple units at once, hold the SHIFT key while clicking in the Order or ID column.
+
+To save changes after editing or deleting a record, you can select File - save changes and finish, or press the Back, Next, or Finish buttons at the bottom of the screen
+
+# Disease
+
+NAADSM is a herd-based State transition model.  Each unit (herd) in a simulated outbreak exists in one of the disease or disease-like states described in Table xx.
+
+NAADSM allows you to choose whether to specify within herd prevalence or not.  This will be important for disease spread.  
+
+Table xx.  Disease and disease-like transition states used in NAADSM.
+Transition state	Description
+Susceptible	Susceptible to infection, i.e., lacking immunity
+Latent	Infected, but not yet capable of transmitting infection, and not yet showing clinical signs of disease
+Subclinical	Infected and capable of transmitting infection, but not yet showing clinical signs of disease
+Clinical	Infected, capable of transmitting infection, and showing clinical signs of disease
+Naturally immune	Immune from infection as a result of previous infection
+Vaccine immune	Immune from infection as a result of vaccination
+Destroyed	Removed from the population by destruction/depopulation
+
+The way that you choose to define disease states will influence subsequent decisions about model parameters. There is no rule to define you should do that.  A common way, based on one developed by the authors of a recent modeling study of highly pathogenic avian influenza (Patyk et al., xx submitted for publication), accounts for the fact that an infected flock will have birds in different stages of infection, but still treats the entire flock as the unit of disease control. 
+
+Table xx. Herd-level disease state interpretations that account for differences in state among individual animals.
+Transition state	Description
+Susceptible	Herds that contain no infected animals and lack effective herd immunity to disease.
+Latent	Herds that contain at least one latent animal (i.e., at least one animal is infected but is not yet capable of transmitting infection and is not yet showing clinical signs of disease), but have no subclinical or clinical animals.
+Subclinical	Herds that contain at least one subclinical animal (i.e., at least one animal is infected and capable of transmitting infection, but is not yet showing clinical signs), but have no clinical animals.
+Clinical	Herd contains at least one animal in the clinical stage (i.e., at least one animal is infected, infectious, and showing clinical signs of disease).
+Naturally immune	Herds that contain no infected animals, and have effective herd immunity as a result of previous infection.  (Note that not every individual must be immune for herd immunity to exist.)
+Vaccine immune	Herds that contain no infected animals, and have effective herd immunity as a result of vaccination.  (Note that not every individual must be immune for herd immunity to exist.)
+Destroyed	Herds in which every animal has been destroyed.
 
 
 
-Disease
+
 Disease spread
+
 Detection
+
 Tracing
+
 Zones
+
 Destruction
+
 Vaccination
+
 Cost accounting
+
 Output Options
+
