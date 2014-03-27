@@ -130,13 +130,13 @@ Labeled steps indicate possible mechanisms for the indicated transitions between
 
 The five user-defined stages of disease are associated with a time period determined from a user-defined probability density function.  The length of time each unit spends in each stage is based on the probability density functions for these stages for the unit’s given production type, as shown below.
 
-Latent period: this variable is a probability density function (pdf) defining the duration of the latent period for herds of this production type.  Select or create a function with the pdf selection box.[pdfs(https://github.com/NAVADMC/SpreadModel/wiki/Creating-and-Editing-Probability-density-functions-(PDFs))]
+Latent period: this variable is a probability density function (pdf) defining the duration of the latent period for herds of this production type.  Select or create a function with the pdf selection box. [pdfs(https://github.com/NAVADMC/SpreadModel/wiki/Probability-density-functions#Navigating-the-pdf-windows)]
 
-Infectious subclinical period: this variable is a probability density function (pdf) defining the duration of the period when herds of this production type are infectious, yet not showing clinical signs of disease.  Select or create a function with the pdf selection box.[pdfs(https://github.com/NAVADMC/SpreadModel/wiki/Creating-and-Editing-Probability-density-functions-(PDFs))]
+Infectious subclinical period: this variable is a probability density function (pdf) defining the duration of the period when herds of this production type are infectious, yet not showing clinical signs of disease.  Select or create a function with the pdf selection box. [pdfs(https://github.com/NAVADMC/SpreadModel/wiki/Probability-density-functions#Navigating-the-pdf-windows)]
 
-Infectious clinical period: this variable is a probability density function (pdf) defining the duration of the period when herds of this production type are showing clinical signs of disease.  Select or create a function with the pdf selection box.[pdfs(https://github.com/NAVADMC/SpreadModel/wiki/Creating-and-Editing-Probability-density-functions-(PDFs))]
+Infectious clinical period: this variable is a probability density function (pdf) defining the duration of the period when herds of this production type are showing clinical signs of disease.  Select or create a function with the pdf selection box. [pdfs(https://github.com/NAVADMC/SpreadModel/wiki/Probability-density-functions#Navigating-the-pdf-windows)]
 
-Immune period after infection: this variable is a probability density function (pdf) defining the duration of immunity following natural infection.  Select or create a function with the pdf selection box.[pdfs(https://github.com/NAVADMC/SpreadModel/wiki/Creating-and-Editing-Probability-density-functions-(PDFs))]
+Immune period after infection: this variable is a probability density function (pdf) defining the duration of immunity following natural infection.  Select or create a function with the pdf selection box. [pdfs(https://github.com/NAVADMC/SpreadModel/wiki/Probability-density-functions#Navigating-the-pdf-windows)]
 
 Within-unit Prevalence: if the option to use within-unit prevalence is selected from the Disease options window, this variable appears in the Disease window.  See Section xxx for a description of this optional parameter.
 
