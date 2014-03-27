@@ -115,7 +115,7 @@ Naturally immune	Herds that contain no infected animals, and have effective herd
 Vaccine immune	Herds that contain no infected animals, and have effective herd immunity as a result of vaccination.  (Note that not every individual must be immune for herd immunity to exist.)
 Destroyed	Herds in which every animal has been destroyed.
 
-
+[Detection specs(https://github.com/NAVADMC/SpreadModel/wiki/Model-Specification#disease)]
 
 
 Disease spread
