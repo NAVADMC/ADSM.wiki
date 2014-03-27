@@ -16,7 +16,7 @@ Launching the simulation
 
 To start the simulation, go to the Run menu, and select one of the options. As the simulation runs, the dots representing herds will change colors to indicate their disease states. Clicking on the Status button on the map will change the legend to show official disease status.  At the bottom of your screen, a counter tracks the iteration number and the day of the outbreak.  To stop the iteration prematurely, click on the Stop button in the lower right corner of your screen.  NAADSM will finish the current simulation “day” and then stop.
 
-Figure 5  Map showing herds and their disease states for an iteration in progress.
+Figure 3  Map showing herds and their disease states for an iteration in progress.
 
 Viewing simulation output
 
