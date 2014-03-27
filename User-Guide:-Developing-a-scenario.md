@@ -1,15 +1,15 @@
 To develop a scenario using NAADSM, we suggest you first create an empty scenario file, and then follow the sequence on the Scenario parameters menu.  
 
-(Insert screen shots showing how to create empty file and the scenario parameters menu, as soon as I figure out how to do that)
+(xx screen shots showing how to create empty file and the scenario parameters menu)
 
 # Start setup
-(Screen shot)
+(xx Screen shot)
 Scenario description is not required, but allows documentation of important aspects of a scenario.
 Number of iterations is required and determines the number of times this scenario will run.  
 Random number generator seed is used to specify a particular seed value for the random number generator, if desired.  With a specified seed value, a particular scenario will produce the same results time after time, regardless of the stochastic inputs. When the seed is generated automatically, each run will produce a different result, using the stochastic inputs. For analytical purposes, automatic seed generation is typically used. A specified seed can be useful for testing the model or scenario.  
 
 # Production types
-(screen shot)
+(xx screen shot)
 
 Generally, an population file is generated outside of NAADSM, and then imported into the model as part of "Set up staring units". All production types present in your population file must be entered using the Production types entry screen before the population file is imported into NAADSM. If the list in NAADSM is not complete, an error will result and the population file will not be imported.  
 
@@ -25,7 +25,7 @@ This screen is used to import, export, and/or edit your herd population data.
 
 Generally, population files are created using other software, and imported into NAADSM.  NAADSM will import herd data from properly formatted plain text comma-delimited (.csv) files and export herd data to the same format. 
 
-For a new scenario, you will select Import and replace existing unit list, either from the edit menu or from the icons on the tool bar.  When changing a scenario, you might choose to Import and append to existing unit list.  (Note: If you append new units to an existing unit list, the herd ID numbers in your file cannot be preserved. The new herds will automatically be given new ID numbers which do not conflict with ID numbers that already exist in the scenario file.
+For a new scenario, you will select Import and replace existing unit list, either from the edit menu or from the icons on the tool bar.  When changing a scenario, you might choose to Import and append to existing unit list.  Note: If you append new units to an existing unit list, the herd ID numbers in your file cannot be preserved. The new herds will automatically be given new ID numbers which do not conflict with ID numbers that already exist in the scenario file.
 
 To be successfully imported into NAADSM, your data file must include a unique herd ID number, a production type (usually indicated by name), the herd size, the initial disease state, and the latitude and longitude for each herd.  Files without all of these fields cannot be imported.  Column headers must be included in your csv file for import, as shown in Table 8 1.  Columns may be given in any order.
 
