@@ -1,6 +1,5 @@
-# Creating and Editing Probability density functions (PDFs)
-## Navigating the pdf windows
-### The pdf selection box
+# Navigating the pdf windows
+## The pdf selection box
 Each pdf parameter in NAADSM is associated with a selection box like the one shown in Figure 6 3.  The selection box shows a list of pdfs defined in each scenario, and provides buttons for creating, editing, and removing pdfs.
 
  
@@ -9,18 +8,18 @@ Figure 6 3.  Selection box for probability density functions.
 
 Use the drop-down box to select a pdf that has already been defined.  Click Edit… to alter an existing pdf, or New… to define a new pdf.  Note that a description of the selected pdf is displayed below the drop-down box.
 
-### The pdf editor window
+## The pdf editor window
 The pdf parameter is used throughout the model.  To navigate to the example shown in Figure 6-3, pull down the list of Scenario parameters.  Select Disease, Disease Options. Select either option for Within-Unit prevalence. The Disease form will open.
 Clicking on either the Edit… or New… button will bring up a pdf editor window, similar to the one shown in 
 Figure 6 4.  
 
-### Naming the pdf
+## Naming the pdf
 Every new pdf must be assigned a unique name.  Enter the name in the Function name text box in the upper right corner of the pdf editor window (Figure 6 4).  If you are editing an existing pdf, you may rename it by changing the name entered in the Function name text box.
 
-### Saving the pdf
+## Saving the pdf
 Once you have created or edited a pdf, you need to save to apply the xx.  Use the Save command in the lower right corner of the pdf editor window, or click on the    xx    button in the toolbar. If you wish to exit the pdf editor window without applying the changes you have made, use the Cancel button in the lower right corner of the pdf editor window, or click on the   xx     button in the toolbar.
  
-### Saving, copying, or printing pdf images
+## Saving, copying, or printing pdf images
 The graphical image of any pdf may be saved to a file, copied to the clipboard, or printed.
 Images are saved in the Windows metafile (*.wmf) format.  To save a pdf image, use the menu command File  Save chart image… in the pdf editor window and enter a valid file name.  Alternatively, you may use the        button.
 To copy a pdf image to the clipboard, use the menu command Edit  Copy chart image to clipboard or use the        button.  The copied image is suitable for pasting into Microsoft Word, PowerPoint, and other applications.
@@ -29,7 +28,7 @@ To print a pdf image, use the menu command File  Print chart image… and sel
 
 Figure 6 4.  The pdf editor window.
 
-### Copying and pasting pdfs between applications
+## Copying and pasting pdfs between applications
 
 If you are creating or modifying several NAADSM parameters, you may find yourself re-entering the same values to create identical pdfs in several places.  This manual process is not only time-consuming, but error-prone.  It is more convenient to copy and paste pdfs from one  function to another.
 To copy a pdf for use elsewhere, use the Edit  Copy menu command from the pdf editor window.  To paste a pdf from the clipboard into the pdf editor window, use the Edit  Paste menu command.
@@ -45,13 +44,13 @@ The values of the pdf on the clipboard will not be changed, but the units will b
 It is the user’s responsibility to ensure that the values are provided in the proper units.  NAADSM does not, for example, automatically convert from miles to kilometers, and cannot possibly convert from kilometers to days.
 
 
-### Using pdfs across multiple applications
+## Using pdfs across multiple applications
 
 Pdfs can be copied and pasted not only from one parameter to another within NAADSM, but can also be copied and pasted between different applications.  If you have several instances of NAADSM running at the same time, you can copy and paste pdfs from one scenario to another.
 
 You can also copy and paste pdfs between different programs that support NAADSM-style pdf functions.  The NAADSM Development Team has created and released several other models, utilities, and other related applications that are compatible with NAADSM.  Several of these programs can be found on the NAADSM website at <http://www.naadsm.org/otherapps>.
 
-## Creating and editing pdfs based on theoretical distributions
+# Creating and editing pdfs based on theoretical distributions
 
 The drop-down on the left side of the window (Function type) shows the pdf distributions available for use (triangular, normal, uniform, etc.). Once a distribution is selected, the parameters required to define it are displayed and can be entered in the parameters box.  The right side of the window graphically depicts the selected pdf once the parameters have been entered and a green check button pushed.  If inappropriate values are entered, an error message is displayed (Figure 6 6).  The user must address the error in order to save the changes to the pdf.  A name must be assigned to each pdf, shown in the upper right corner.  save the pdf using the File... Save option or the Save button at the bottom right.
 
@@ -65,7 +64,7 @@ In order to edit a previously created pdf, highlight the pdf and select edit.  C
 Figure 6 6.  Message displayed in the pdf editor when input parameters are not valid.
 When there is an error in the specified parameters the source of the error is shown instead of the graphical preview.
 
-## Creating and editing piecewise pdfs
+# Creating and editing piecewise pdfs
 Piecewise pdfs can reflect nearly any shape that the user wishes.  Piecewise distributions are assembled from a series of x,y points as shown in Figure 6 7.  Specifying a few points will produce a rather coarse piecewise pdf, while specifying many points can produce a piecewise pdf that is nearly smooth and can closely approximate a pdf based on a theoretical distribution.  The only restrictions for these points are that each x value must be greater than the previous x value, and that the start and end points have y values of 0.
  
 
@@ -161,7 +160,7 @@ Exporting a piecewise pdf
 You can export the points of a piecewise pdf to a file, or to the clipboard for pasting into another application. Exporting coordinates may be useful if you want to re-create the pdf in other software such as  a statistical package, or if you want to import the pdf for use in another variable . Ffor example, you may want to use the same pdf for both latent and infectious subclinical periods.  
 To export, use the FileExport points to file… menu command, and enter the name of a comma-delimited (*.csv) file to save.  To export (copy) points to the clipboard, use the Edit  Copy points to clipboard menu command.
 
-## Creating and editing histogram pdfs
+# Creating and editing histogram pdfs
 
 A histogram pdf is a second type of commonly used empirical pdf.  As the name implies, a histogram of the data values of interest is used to define a probability density function.  The left panel of Figure 6 12 shows a simple histogram generated from a hypothetical dataset of 
 35 values.  Each histogram bin is defined by its starting and ending cut-off points, and the number of values that fall between those cut-off points.  The histogram shows that two data points were between the cut-off values of 0 and 1 (i.e., in the first histogram bin), three data points were between the cut-off 1 and 2 (in the second bin), six data points were between the cut-off values 2 and 3 (the third histogram bin), and so on.
@@ -219,7 +218,7 @@ These two sets of values will produce identical histogram pdfs: although the y v
 You may want to export the bin ranges and proportions of a histogram pdf for use in a spreadsheet or statistical package.  To export to a file, use the FileExport points to file… menu command, and enter the name of a comma-delimited (*.csv) file to save.  To export (copy) points to the clipboard, simply use the Edit  Copy points to clipboard menu command.
 
 
-## For advanced users: Manipulating pdf parameters in plain text
+# For advanced users: Manipulating pdf parameters in plain text
 Pdfs are copied to the Microsoft Windows clipboard in plain-text format.  You can see this if you copy a pdf from NAADSM and paste it into a plain-text editor like the Notepad utility included with Microsoft Windows.  If you carefully edit this plain-text representation, you can copy and paste it back into NAADSM.  This feature may be particularly useful if you use another script or application to produce your pdfs: writing a script or program that produces pdfs for NAADSM can be accomplished just by following the format of the plain-text representation of NAADSM pdfs.
 
 
