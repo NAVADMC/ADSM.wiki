@@ -1,7 +1,7 @@
 NAADSM is supplied with a sample scenario, which includes an artificial herd population and parameters for a fictitious disease.  To view and run this sample scenario, start the NAADSM  application, go to the File menu, choose New scenario…, select Sample scenario, and select a folder in which to save the new scenario when prompted.
 
 The starting population
-Once you have created and saved the scenario, you will see a map of herds, with latitude and longitude coordinates, on your screen (Figure 5 1).  Each dot represents the location of a particular herd.  Note that nearly all dots on the map are black: these indicate herds that are susceptible to disease.  In the center of the map you will see a single yellow dot.  This represents a latent infected herd, which will be the source of infection for the simulated outbreak.
+Once you have created and saved the scenario, you will see a map of the population. Each dot represents the location of a particular herd.  Note that nearly all dots on the map are black: these indicate herds that are susceptible to disease.  In the center of the map you will see a single yellow dot.  This represents a latent infected herd, which will be the source of infection for the simulated outbreak.
 setting up and viewing an initial population
  
  
