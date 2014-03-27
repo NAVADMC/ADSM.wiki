@@ -93,9 +93,9 @@ To save changes after editing or deleting a record, you can select File - save c
 
 NAADSM is a herd-based State transition model.  Each herd in a simulated outbreak exists in one disease related transition state. In the Disease module you will define the disease progression in herds of different production types.  
 
-xx screen shot of Neil's disease state diagram.
+NAADSM includes a number of disease states Table xx.  In the Disease module, you will define how long herds will remain in the latent, subclinical, clinical and naturally immune states. 
 
-NAADSM includes a number of disease states.  In the Disease module, you will define how long herds will remain in the latent, subclinical, clinical and naturally immune states. Note: The vaccine immune state is defined in the vaccination module.  The destroyed state is assigned by NAADSM to a herd that has been removed as part of a response plan, and stays in effect until the end of the simulation.  All herds that are not in any other state are susceptible. 
+Vaccine Immune, destroyed and susceptible states are not defined in this module.  The vaccine immune state is defined in the vaccination module.  The destroyed state is assigned by NAADSM to a herd that has been removed as part of a response plan, and stays in effect until the end of the iteration.  It is never “repopulated” during that iteration.  All herds that are not in any other state are susceptible and remain that way until they become infected, are destroyed, or are vaccinated and become immune.  
 
 Table xx.  Disease and disease-like transition states used in NAADSM.
 * Transition state	Description
@@ -121,12 +121,35 @@ Table xx. Herd-level disease state interpretations that account for differences 
 * Vaccine immune	Herds that contain no infected animals, and have effective herd immunity as a result of vaccination.  (Note that not every individual must be immune for herd immunity to exist.)
 * Destroyed	Herds in which every animal has been destroyed.
 
-[Detection specs(https://github.com/NAVADMC/SpreadModel/wiki/Model-Specification#disease)]
+[Disease specs(https://github.com/NAVADMC/SpreadModel/wiki/Model-Specification#disease)]
 
-(xx screen shot disease) 
+Without intervention, a newly infected herd will progress from the latent stage through the subclinical, clinical, and naturally immune stages before again becoming susceptible to infection.  If susceptible units are vaccinated, they can become vaccine immune for a certain period of time.  Herds in any stage may be subject to destruction (depopulation).  Figure 8 15 shows all of the disease states in NAADSM and all possible transitions from one state to another.
 
+xx screen shot of Neil's disease state diagram.  The disease cycle in NAADSM.
+Labeled steps indicate possible mechanisms for the indicated transitions between states, adapted from Harvey et al. (2007).
+
+The five user-defined stages of disease are associated with a time period determined from a user-defined probability density function.  The length of time each unit spends in each stage is based on the probability density functions for these stages for the unit’s given production type, as shown below.
+
+Latent period: this variable is a probability density function (pdf) defining the duration of the latent period for herds of this production type.  Select or create a function with the pdf selection box.[pdfs(https://github.com/NAVADMC/SpreadModel/wiki/Creating-and-Editing-Probability-density-functions-(PDFs))]
+
+Infectious subclinical period: this variable is a probability density function (pdf) defining the duration of the period when herds of this production type are infectious, yet not showing clinical signs of disease.  Select or create a function with the pdf selection box.[pdfs(https://github.com/NAVADMC/SpreadModel/wiki/Creating-and-Editing-Probability-density-functions-(PDFs))]
+
+Infectious clinical period: this variable is a probability density function (pdf) defining the duration of the period when herds of this production type are showing clinical signs of disease.  Select or create a function with the pdf selection box.[pdfs(https://github.com/NAVADMC/SpreadModel/wiki/Creating-and-Editing-Probability-density-functions-(PDFs))]
+
+Immune period after infection: this variable is a probability density function (pdf) defining the duration of immunity following natural infection.  Select or create a function with the pdf selection box.[pdfs(https://github.com/NAVADMC/SpreadModel/wiki/Creating-and-Editing-Probability-density-functions-(PDFs))]
+
+Within-unit Prevalence: if the option to use within-unit prevalence is selected from the Disease options window, this variable appears in the Disease window.  See Section xxx for a description of this optional parameter.
+
+After describing disease stage durations for a specific production type, move on to the next production type until all production types have been covered appropriately.  Note that not all stages are required for all production types.  
+
+Two additional buttons are present along the bottom of the screen, labeled Apply to all and Copy....  
+In some cases, you may wish to use the same parameter values for several or even all production types or combinations included in your model.  Click the Apply to all button to apply the currently displayed parameter values to every production type or combination in your model.  A confirmation dialog will be displayed before the new parameters are applied to every production type or combination.
+
+If you want to apply the current set of parameters to only some production types or combinations, click the Copy... button.  You will then be presented with a list of production types or combinations to choose those to which the current parameter values should be applied.
 
 # Disease spread
+
+
 
 
 
