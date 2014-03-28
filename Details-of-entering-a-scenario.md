@@ -1,18 +1,27 @@
-# Create an empty scenario file
-First create an empty scenario file using the File menu.  Then follow the sequence on the Scenario parameters menu to input parameters.  
+# Starting setup
+
+##Create an empty scenario file
+First create an empty scenario file using the File menu (shown in xxssfirst).  Then follow the sequence on the Scenario parameters menu to input parameters as shown in xxss1.
+ 
 
 ![](test_screenshot.png)
 
-# Start setup
-(xx Screen shot)
+(xx Screen shot 1)
+
+## Start setup
+The Start setup entry form allows you to document the scenario for future reference, and to set up some basic parameters that are important because of the stochastic elements of NAADSM. 
+
+Xxss2 start setup page
+
 Scenario description is not required, but allows documentation of important aspects of a scenario.
 
 Number of iterations is required and determines the number of times this scenario will run.  
 
 Random number generator seed is used to specify a particular seed value for the random number generator, if desired.  With a specified seed value, a particular scenario will produce the same results time after time, regardless of the stochastic inputs. When the seed is generated automatically, each run will produce a different result, using the stochastic inputs. For analytical purposes, automatic seed generation is typically used. A specified seed can be useful for testing the model or scenario.  
 
-# Production types
-(xx screen shot)
+#Setting up your population
+## Production types
+(xx screen shot 3)
 
 It is easiest to generate a population file outside of NAADSM, and then import it into the model as part of "Set up staring units". All production types present in your population file must be entered using the Production types entry screen before the population file is imported into NAADSM. If the list in NAADSM is not complete, an error will result and the population file will not be imported.  
 
@@ -20,19 +29,23 @@ Production type names are not case sensitive, but otherwise they must appear in 
 
 When a production type is added to a scenario file, it is automatically assigned an ID number.  For convenience, the Production type(s) window displays these ID numbers.  It is not possible to manually enter ID numbers. 
 
-# Set up starting units
+## Set up starting units
 
 This screen is used to import, export, and/or edit your herd population data.
 
-## Importing population data
+### Importing population data
 
 Generally, population files are created using other software, and imported into NAADSM.  NAADSM will import herd data from properly formatted plain text comma-delimited (.csv) files and export herd data to the same format. 
 
 For a new scenario, you will select Import and replace existing unit list, either from the edit menu or from the icons on the tool bar.  When changing a scenario, you might choose to Import and append to existing unit list.  Note: If you append new units to an existing unit list, the herd ID numbers in your file cannot be preserved. The new herds will automatically be given new ID numbers which do not conflict with ID numbers that already exist in the scenario file.
 
+Xxss4
+
 To be successfully imported into NAADSM, your data file must include a unique herd ID number, a production type (usually indicated by name), the herd size, the initial disease state, and the latitude and longitude for each herd.  Files without these fields cannot be imported.  Column headers must be included in your .csv file for import, as shown in Table xx.  Columns may be in any order.
 
-Two optional fields may also be included in the file, DaysInState and DaysLeftInState. For simulations of actual outbreaks, or test cases where a specific disease transition pattern is important, you may want to specify the values in these fields for non-susceptible herds. If left blank, the NNADSM will assign values.   
+Two optional fields may also be included in the file, DaysInState and DaysLeftInState. These fields allow you to control the number of days a herd is in a specific state.  For simulations of actual outbreaks, or test cases where a specific disease transition pattern is important, you may want to specify the values in these fields for non-susceptible herds. For example, you may specify the number of days that a herd has been in its initial disease state in order to influence disease detection, or how many additional days a herd will remain in its initial state before transitioning to the next disease state.  The former can be accomplished by setting the value of Days in state to something other than Unspecified.  Likewise, change the value of Days left in state to specify the latter.  Enter a positive whole number in either field to change the initial setting.  A value of -1 for either Days in state or Days left in state is equivalent to Unspecified.
+Note that setting either value to something other than Unspecified for a herd which is initially susceptible will have no effect: herds remain susceptible indefinitely, unless they become infected, are vaccinated, or are destroyed during the simulation.
+If left blank, the NAADSM will assign values.   
 
 Table xx
 * Field name	Field description
@@ -43,8 +56,7 @@ Table xx
 * Lon	Real (floating point) number indicating the longitude of the unit.  Values must be between -180 and 180, inclusive.
 * Status	Code indicating the unit’s disease transition state at the beginning of the simulation (see Table xx).
 * DaysInState	(Optional) Integer indicating the number of days the unit has been in its initial state (xxlink to somewhere.
-* DaysLeftInState	(Optional) Integer indicating the number of days the unit has remaining in its initial state.
-* (xxlink to something)
+* DaysLeftInState	(Optional) Integer indicating the number of days the unit has remaining in its initial state.  (xxlink to something)
 
 As mentioned in the production type(s) section, all production types present in the population dataset must be created prior to attempting to import herds.  Production type names are usually used in the import file but the NAADSM - assigned numbers may be used.  
 
@@ -66,19 +78,20 @@ Table xx  Sample of a csv population file properly formatted for importation.  D
 * 1,"Swine",534,35.740688,-33.945477,S
 * 2,"Swine",89,33.418079,-35.252598,S
 * 3,"Cattle",141,36.781723,-36.365536,S
-* 4,"Cattle",341,32.938984,-35.345634,S,-1,-1
+* 4,"Cattle",341,32.938984,-35.345634,S
 
-Once the file has been successfully imported, the unit information will appear on the screen (xxscreen shot). You can then export or edit the file as needed. 
+Once the file has been successfully imported, the unit information will appear on the screen (xxscreen shot5). You can then export or edit the file as needed. 
+Xxss5
 
 NAADSM will add a column labelled "order". This column may be used for sorting and filtering if desired, but otherwise is not significant.  The Order column shows the order in which herds are actually stored in the database, which always starts at 1 and is always sequential.
 
-To save changes after editing or deleting a record, select File - Save changes and finish, or press the Back, Next, or Finish buttons at the bottom of the screen
+To save changes after editing or deleting a record, select **File**   **Save changes and finish**, or press the **Back**, **Next**, or **Finish** buttons at the bottom of the screen
 
-## Exporting population data
+### Exporting population data
 
 To Export, use the export command or the icon on the toolbar. Specify whether you want production type and disease state to be exported as names or numbers, and name the new file.  
 
-## Editing population data
+### Editing population data
 
 Click inside the cell that you want to change, and enter a new value.  Production type and disease status are changed by selecting a different option from the dropdown menu that appears when you click on a cell in columns labeled Production type or Status.  For latitude, longitude, or herd size, type the new value in the cell. 
 
@@ -90,7 +103,8 @@ To delete a unit, click on the Order or ID column in the row that contains the h
 
 To save changes after editing or deleting a record, you can select File - save changes and finish, or press the Back, Next, or Finish buttons at the bottom of the screen
 
-# Disease
+# Setting up disease progression within herds
+##Disease
 
 NAADSM is a herd-based State transition model.  Each herd in a simulated outbreak exists in one disease related transition state. In the Disease module you will define the disease progression in herds of different production types.  
 
@@ -124,12 +138,14 @@ Table xx. Herd-level disease state interpretations that account for differences 
 
 [Disease specs(https://github.com/NAVADMC/SpreadModel/wiki/Model-Specification#disease)]
 
-Without intervention, a newly infected herd will progress from the latent stage through the subclinical, clinical, and naturally immune stages before again becoming susceptible to infection.  If susceptible units are vaccinated, they can become vaccine immune for a certain period of time.  Herds in any stage may be subject to destruction (depopulation).  Figure 8 15 shows all of the disease states in NAADSM and all possible transitions from one state to another.
+Without intervention, a newly infected herd will progress from the latent stage through the subclinical, clinical, and naturally immune stages before again becoming susceptible to infection.  If susceptible units are vaccinated, they can become vaccine immune for a certain period of time.  Herds in any stage may be subject to destruction (depopulation).  Figure xxss6 shows all of the disease states in NAADSM and all possible transitions from one state to another.
 
-xx screen shot of Neil's disease state diagram.  The disease cycle in NAADSM.
+xx ss 6 Neil's disease state diagram.  The disease cycle in NAADSM.
 Labeled steps indicate possible mechanisms for the indicated transitions between states, adapted from Harvey et al. (2007).
 
-The five user-defined stages of disease are associated with a time period determined from a user-defined probability density function.  The length of time each unit spends in each stage is based on the probability density functions for these stages for the unit’s given production type, as shown below.
+Each of the five user-defined stages of disease is associated with a time period determined from a user-defined probability density function.  The length of time each unit spends in each stage is based on the probability density functions for these stages for the unit’s given production type, as shown below (xxss7).
+
+Xxss7  Disease window when a probability of infection is selected
 
 Latent period: this variable is a probability density function (pdf) defining the duration of the latent period for herds of this production type.  Select or create a function with the pdf selection box. [pdfs(https://github.com/NAVADMC/SpreadModel/wiki/Probability-density-functions#Navigating-the-pdf-windows)]
 
@@ -141,32 +157,44 @@ Immune period after infection: this variable is a probability density function (
 
 Within-unit Prevalence: if the option to use within-unit prevalence is selected from the Disease options window, this variable appears in the Disease window.  See Section xxx for a description of this optional parameter.
 
+Xxss9 Disease window when within herd prevalence has been selected
+
 After describing disease stage durations for a specific production type, move on to the next production type until all production types have been covered appropriately.  Note that not all stages are required for all production types.  
 
-Two additional buttons are present along the bottom of the screen, labeled Apply to all and Copy....  
-In some cases, you may wish to use the same parameter values for several or even all production types or combinations included in your model.  Click the Apply to all button to apply the currently displayed parameter values to every production type or combination in your model.  A confirmation dialog will be displayed before the new parameters are applied to every production type or combination.
+In some cases, you may wish to use the same parameter values for several or even all production types or combinations included in your model.  Click **Apply to all** (at the bottom of the screen) to apply the currently displayed parameter values to every production type or combination in your model.  A confirmation dialog will be displayed before the new parameters are applied to every production type or combination.
 
-If you want to apply the current set of parameters to only some production types or combinations, click the Copy... button.  You will then be presented with a list of production types or combinations to choose those to which the current parameter values should be applied.
+If you want to apply the current set of parameters to only some production types or combinations, click **Copy**...  You will then be presented with a list of production types or combinations to choose those to which the current parameter values should be applied.
 
-# Disease spread
+##WITHIN HERD prevalence – somewhere else, insert
 
+# Setting up disease spread between herds
 
-
-
-
+##Disease spread
 
 
-# Detection
 
-Tracing
 
-Zones
 
-Destruction
 
-Vaccination
+#Setting up response activities
 
-Cost accounting
+You can choose which response options to include in your scenario.  None are required.
 
-Output Options
+## Detection
+
+
+
+##Tracing
+
+##Zones
+
+##Destruction
+
+##Vaccination
+
+##Cost accounting
+
+#Setting up reports
+
+##Output Options
 
