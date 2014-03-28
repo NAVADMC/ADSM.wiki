@@ -34,9 +34,33 @@ Each unit has the following attributes, which must be specified by the user:
 * Production type 
 * Initial disease state
 
+There are five disease states, as well as two more possible unit states that act somewhat like disease states.  
+
+Disease states
+* Susceptible to infection
+* Latently infected
+* Infectious but not showing clinical signs of disease
+* Infectious and showing clinical signs
+* Naturally immune to infection
+	
+Additional states
+* Vaccine immune to infection
+* Destroyed
+
+If a unit is not specifically assigned an initial disease state, it is assumed to be susceptible to disease.
+At least one unit in a scenario must be infected, with have an initial disease state of latent, subclinical, or clinical.  If there is be no potential source of infection, and  the simulation will not run.
+
 ### Production types
 
 Every unit in a simulation has a production type.  A production type defines a group of herds with similar disease transmission probabilities, disease manifestation, disease detection probabilities, and control strategies.  Production types are typically based on animal species and/or management practices applied to particular types of livestock operations. 
+
+Production types form the basis for many parameters in a NAADSM scenario.  Each production type has the following attributes:
+
+* Duration of the latent, subclinical, clinical, and naturally immune disease stages (probability density functions)
+* Duration of the vaccine immune stage (a probability density function)
+* Detection and tracing parameters,(some of which are relational functions)
+* Control measures, such as vaccination and destruction (some of which are relational functions)
+* Direct costs associated with control measures
 
 ### Production type pairs
 
