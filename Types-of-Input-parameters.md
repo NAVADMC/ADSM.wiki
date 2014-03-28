@@ -21,7 +21,7 @@ Quite a few model parameters are specified as probabilities, or floating point v
 Probability density functions (pdfs) are distributions of values representative of the natural range of possible values for some parameter. Values are drawn stochastically from these distributions as a simulation runs.
 
 ### Relational functions
-Relationships or relational functions (rels) are used in situations where one variable is a function of another.  
+Relationships or relational functions (rels) are used in situations where one variable is a function of another. Values are drawn stochastically from these distributions as a simulation runs.
 
 ## Specific types
 
