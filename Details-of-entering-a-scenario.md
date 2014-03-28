@@ -1,7 +1,7 @@
 # Create an empty scenario file
 First create an empty scenario file using the File menu.  Then follow the sequence on the Scenario parameters menu to input parameters.  
 
-(xx screen shots showing how to create empty file, scenario parameters menu)
+![](test_screenshot.png)
 
 # Start setup
 (xx Screen shot)
