@@ -4,9 +4,9 @@ Probability density functions (pdfs) are distributions of values representative 
 
 # Navigating the pdf windows
 ## The pdf selection box
-The pdf parameter is used throughout the model and is associated with a selection box like the one shown in ss1.  The selection box shows a list of pdfs defined for that parameter in the scenario, and provides buttons for creating, editing, and removing pdfs.
+The pdf parameter is used throughout the model and is associated with a selection box like the one shown in xxss1.  The selection box shows a list of pdfs defined for that parameter in the scenario, and provides buttons for creating, editing, and removing pdfs.
 
-To navigate to the example shown in ss1, select the Sample Scenario and pull down the list of Scenario parameters.  Select **Disease**, **Disease Options**. Select either option for Within-Unit prevalence. The Disease form will open, with a number of pdf selection boxes on display.
+To navigate to the example shown in xxss1, select the Sample Scenario and pull down the list of Scenario parameters.  Select **Disease**, **Disease Options**. Select either option for Within-Unit prevalence. The Disease form will open, with a number of pdf selection boxes on display.
  
 xxss1.  Selection box for probability density functions. Use the drop-down box to select a pdf that has already been defined.  Click **Edit** to alter an existing pdf, or **New** to define a new pdf.  
 
