@@ -1,6 +1,7 @@
-To develop a scenario using NAADSM, we suggest you first create an empty scenario file, and then follow the sequence on the Scenario parameters menu.  
+# Create an empty scenario file
+First create an empty scenario file using the File menu.  Then follow the sequence on the Scenario parameters menu to input parameters.  
 
-(xx screen shots showing how to create empty file and the scenario parameters menu)
+(xx screen shots showing how to create empty file, scenario parameters menu)
 
 # Start setup
 (xx Screen shot)
