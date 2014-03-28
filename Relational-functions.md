@@ -1,12 +1,12 @@
-# _Rels _in NAADSM
+# _Rels_ in NAADSM
 
-Relationships or relational functions (_rels_) are used in situations where one variable is a function of another.  For example, the probability of detecting an infectious herd is a function of time since that herd itself was infected.  New _rels _may be entered in NAADSM by using the data entry screens to create your own shapes or by importing data.
+Relationships or relational functions (_rels_) are used in situations where one variable is a function of another.  For example, the probability of detecting an infectious herd is a function of time since that herd itself was infected.  New _rels_ may be entered in NAADSM by using the data entry screens to create your own shapes or by importing data.
 
 # Navigating the _rel_ windows
-## The **rel **selection box
-The **rel **parameter is used throughout the model and is associated with a selection box like the one shown in ss1.  The selection box shows a list of pdfs defined for that parameter in the scenario, and provides buttons for creating, editing, and removing pdfs.
+## The _rel_ selection box
+The _rel_ parameter is used throughout the model and is associated with a selection box like the one shown in xxss1.  The selection box shows a list of pdfs defined for that parameter in the scenario, and provides buttons for creating, editing, and removing pdfs.
 
-To navigate to the example shown in ss1, select the Sample Scenario and pull down the list of Scenario parameters.  Select **Disease**, **Disease Options**. Select either option for Within-Unit prevalence. The Disease form will open, with a number of pdf selection boxes on display.
+To navigate to the example shown in xxss1, select the Sample Scenario and pull down the list of Scenario parameters.  Select **Disease**, **Disease Options**. Select either option for Within-Unit prevalence. The Disease form will open, with a number of pdf selection boxes on display.
  
 xxss1.  Selection box for probability density functions. Use the drop-down box to select a pdf that has already been defined.  Click **Edit** to alter an existing pdf, or **New** to define a new pdf.  
 
