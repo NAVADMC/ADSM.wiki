@@ -8,12 +8,12 @@ The pdf parameter is used throughout the model and is associated with a selectio
 
 To navigate to the example shown in ss1, select the Sample Scenario and pull down the list of Scenario parameters.  Select **Disease**, **Disease Options**. Select either option for Within-Unit prevalence. The Disease form will open, with a number of pdf selection boxes on display.
  
-xxss1.  Selection box for probability density functions. Use the drop-down box to select a pdf that has already been defined.  Click Edit… to alter an existing pdf, or New… to define a new pdf.  
+xxss1.  Selection box for probability density functions. Use the drop-down box to select a pdf that has already been defined.  Click **Edit** to alter an existing pdf, or **New** to define a new pdf.  
 
-Use the drop-down box to select a pdf that has already been defined.  Click **Edit**… to alter an existing pdf, or **New**… to define a new pdf.  Note that a description of the selected pdf is displayed below the drop-down box.
+Use the drop-down box to select a pdf that has already been defined.  Click **Edit**… to alter an existing pdf, or **New** to define a new pdf.  Note that a description of the selected pdf is displayed below the drop-down box.
 
 ## The pdf editor window
- Clicking on either the **Edit**… or **New**… button in the pdf selection box will bring up a pdf editor window. 
+ Clicking on either the **Edit** or **New** button in the pdf selection box will bring up a pdf editor window. 
 
 xxss2 The pdf editor window.  The type and parameters for the selected pdf are shown on the left.  A graphical preview of the pdf is shown on the right.  The name of the pdf is shown in the upper right corner.
 
@@ -21,19 +21,19 @@ xxss2 The pdf editor window.  The type and parameters for the selected pdf are s
 Every new pdf must be assigned a unique name.  Enter the name in the Function name text box in the upper right corner of the pdf editor window (xxss2).  If you are editing an existing pdf, you may rename it by changing the name entered in the Function name text box.
 
 ### Saving the pdf
-Once you have created or edited a pdf, you need to save it.  Use the **Save **command in the lower right corner of the pdf editor window, or click the xxss3save button in the toolbar. If you wish to exit the pdf editor window without applying the changes you have made, use the **Cancel **button in the lower right corner of the pdf editor window, or click the xxss4cancel button in the toolbar.
+Once you have created or edited a pdf, you need to save it.  Use the **Save** command in the lower right corner of the pdf editor window, or click the xxss3save button in the toolbar. If you wish to exit the pdf editor window without applying the changes you have made, use the **Cancel** button in the lower right corner of the pdf editor window, or click the xxss4cancel button in the toolbar.
  
 ### Saving, copying, or printing pdf images
 The graphical image of any pdf may be saved to a file, copied to the clipboard, or printed.
-Images are saved in the Windows metafile (*.wmf) format.  To save a pdf image, use the menu command **File  Save chart image**… in the pdf editor window and enter a valid file name.  Alternatively, you may use the   xxss5savetofile  button.
+Images are saved in the Windows metafile (*.wmf) format.  To save a pdf image, use the menu command **File** **Save chart image** in the pdf editor window and enter a valid file name.  Alternatively, you may use the   xxss5savetofile  button.
 
-To copy a pdf image to the clipboard, use the menu command **Edit  Copy chart image to clipboard **or use the   xxss6copytoclipboard   button.  The copied image is suitable for pasting into Microsoft Word, PowerPoint, and other applications.
+To copy a pdf image to the clipboard, use the menu command **Edit**  **Copy chart image to clipboard** or use the xxss6copytoclipboard button.  The copied image is suitable for pasting into Microsoft Word, PowerPoint, and other applications.
 
-To print a pdf image, use the menu command File  Print chart image… and select a printer.  Alternatively, you may use the xxss7print button to print the image directly to the currently selected system printer.
+To print a pdf image, use the menu command **File** **Print chart image** and select a printer.  Alternatively, you may use the xxss7print button to print the image directly to the currently selected system printer.
  
 ### Copying and pasting pdfs between applications
 
-If you are creating or modifying several NAADSM parameters, you may find yourself re-entering the same values to create identical pdfs in several places.  It is more convenient to copy and paste pdfs from one function to another. To copy a pdf for use elsewhere, use the **Edit  Copy **menu command from the pdf editor window.  To paste a pdf from the clipboard into the pdf editor window, use the **Edit  Paste **menu command.
+If you are creating or modifying several NAADSM parameters, you may find yourself re-entering the same values to create identical pdfs in several places.  It is more convenient to copy and paste pdfs from one function to another. To copy a pdf for use elsewhere, use the **Edit** **Copy** menu command from the pdf editor window.  To paste a pdf from the clipboard into the pdf editor window, use the **Edit** **Paste** menu command.
 
 NAADSM uses pdfs to represent many parameters, which often have different units.  For example, disease state durations are given in units of days, while distances over which contacts occur are given in units of kilometers.
 
@@ -41,7 +41,7 @@ If you attempt to copy a pdf from a parameter that uses one unit and paste it to
 
 xxss8warningcopy.  Warning: Mismatched units
 
-The values of the pdf on the clipboard will not be changed, but the units will be changed to those expected by the parameter to which you are pasting the pdf.  It is up to you to ensure that the values are provided in the proper units.  NAADSM does not, for example, automatically convert from miles to kilometers, and cannot possibly convert from kilometers to days.
+The values of the pdf on the clipboard will not be changed, but the units will be changed to those expected by the parameter to which you are pasting the pdf. It is up to you to ensure that the values are provided in the proper units.  NAADSM does not, for example, automatically convert from miles to kilometers, and cannot possibly convert from kilometers to days.
 
 ### Using pdfs across multiple applications
 
@@ -49,11 +49,11 @@ Pdfs can be copied and pasted not only from one parameter to another within NAAD
 
 # Creating and editing pdfs based on theoretical distributions
 
-The drop-down on the left side of the Function type window shows the pdf distributions available for use. Once a distribution is selected, the parameters required to define it are displayed and can be entered in the parameters box.  The right side of the window graphically depicts the selected pdf once the parameters have been entered and a green check button pushed.  If inappropriate values are entered, an error message is displayed.  The user must address the error in order to save the changes to the pdf.  A name must be assigned to each pdf, shown in the upper right corner.  Save the pdf using the **File... Save **option or the ss3Save button at the bottom right.
+The drop-down on the left side of the Function type window shows the pdf distributions available for use. Once a distribution is selected, the parameters required to define it are displayed and can be entered in the parameters box.  The right side of the window graphically depicts the selected pdf once the parameters have been entered and a green check button pushed.  If inappropriate values are entered, an error message is displayed.  The user must address the error in order to save the changes to the pdf.  A name must be assigned to each pdf, shown in the upper right corner.  Save the pdf using the **File** **Save** option or the ss3Save button at the bottom right.
 
 xxss2 again
 
-In order to edit a previously created pdf, highlight the pdf in the pdf selection box (ss1) and select **edit**.  Change values in fields on the left and save the results.  The graphical display will change once the green checkmark has been. Save the changes using the **File... Save **option or the ss3Save button at the bottom right.
+In order to edit a previously created pdf, highlight the pdf in the pdf selection box (ss1) and select **edit**.  Change values in fields on the left and save the results.  The graphical display will change once the green checkmark has been. Save the changes using the **File** **Save** option or the ss3Save button at the bottom right.
 
 xxss1 again
 
@@ -119,11 +119,11 @@ If you have defined values for your piecewise pdf in another application such as
 
 Figure 6 11.  A properly formatted *.csv file for importing a piecewise pdf. Note that the first row is a header row, which identifies the x and y columns.  (Columns shown here are evenly spaced to make them easier to read: uniform spacing is not required for the file to be imported.)
 
-To import points from a file, use the menu command **File ** **Import from file**…  **Import piecewise pdf **in the pdf editor window.  To import points from the clipboard, use the menu command **Edit  Import from clipboard  Import piecewise pdf**.  Assign a name to your new pdf in the Function name text box in upper right corner of the pdf editor window.  Save the new pdf using either the Save button in the lower right corner of the pdf editor window or use the **save **button on the tool bar.
+To import points from a file, use the menu command **File** **Import from file**…  **Import piecewise pdf** in the pdf editor window.  To import points from the clipboard, use the menu command **Edit** **Import from clipboard** **Import piecewise pdf**.  Assign a name to your new pdf in the Function name text box in upper right corner of the pdf editor window.  Save the new pdf using either the Save button in the lower right corner of the pdf editor window or use the **save **button on the tool bar.
 
 ## Exporting a piecewise pdf
 
-You can export the points of a piecewise pdf to a file or to the clipboard for pasting into another application. To export, use the **File..Export points to file**… menu command, and enter the name of a comma-delimited (*.csv) file to save.  To export (copy) points to the clipboard, use the **Edit  Copy points to clipboard ** menu command.
+You can export the points of a piecewise pdf to a file or to the clipboard for pasting into another application. To export, use the **File** **Export points to file**… menu command, and enter the name of a comma-delimited (*.csv) file to save.  To export (copy) points to the clipboard, use the **Edit** **Copy points to clipboard** menu command.
 
 # Creating and editing histogram pdfs
 
@@ -145,7 +145,7 @@ From the information shown in the table in xxss14histo, which includes the start
 
 ## Creating and editing histogram pdfs
 
-To create a histogram pdf, select Histogram from the list of function types.  A histogram with two bins is created by default.  You can alter the number of bins by right-clicking on the table, and selecting either **Insert row **or **Delete row **from the context menu (xxss11editmenu).  Edit the bin ranges (by changing values in the Bin column) and counts by changing values in the Count column), and click **OK** to view the pdf.  If you are editing an existing histogram pdf, Histogram will already be selected, and the values will be displayed.
+To create a histogram pdf, select Histogram from the list of function types.  A histogram with two bins is created by default.  You can alter the number of bins by right-clicking on the table, and selecting either **Insert row** or **Delete row** from the context menu (xxss11editmenu).  Edit the bin ranges (by changing values in the Bin column) and counts by changing values in the Count column), and click **OK** to view the pdf.  If you are editing an existing histogram pdf, Histogram will already be selected, and the values will be displayed.
 
 xxss11editmenu
 
@@ -153,7 +153,7 @@ xxss11editmenu
 
 If you have defined bin ranges and counts for your histograms pdf in another application (for example, in a spreadsheet or a statistical package), you  can import the point values directly into the pdf editor window.  Data should consist of two columns, labeled x (for the bin cut-off values) and y (for bin counts), and should be in a comma-separated (*.csv) file.  Values along the x axis should be in units appropriate for the pdf (for example, the x axis should be in days for a pdf describing the length of the latent period).  Counts (y values) may be in any appropriate scale, for example, whole-number counts or proportions.  NAADSM will calculate the histogram pdf so that the area under the curve equals 1.  Data can be imported from a file or from the clipboard.  
 
-Two properly formatted *.csv files for importing histogram pdfs are shown below.  These two sets of values will produce identical histogram pdfs. Although the y values differ, each set has the same relative scale.  The first row is always a header row, which identifies the x and y columns.  Columns shown here are evenly spaced to make them easier to read: uniform spacing is not required for the file to be imported.More details about the proper file format for this and other files used by NAADSM are given in xxAppendix B.
+Two properly formatted *.csv files for importing histogram pdfs are shown below.  These two sets of values will produce identical histogram pdfs. Although the y values differ, each set has the same relative scale.  The first row is always a header row, which identifies the x and y columns.  Columns shown here are evenly spaced to make them easier to read: uniform spacing is not required for the file to be imported. More details about the proper file format for this and other files used by NAADSM are given in xxAppendix B.
 
 
             x,   y
