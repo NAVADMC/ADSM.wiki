@@ -1,3 +1,7 @@
+# pdfs in NAADSM
+
+Probability density functions (pdfs) are distributions of values representative of the natural range of possible values for some parameter.  Values are drawn stochastically from these distributions as a simulation runs.  New pdfs may be entered in NAADSM by providing parameters for known theoretical distributions, by importing data, or by using the provided tools to create your own shapes.
+
 # Navigating the pdf windows
 ## The pdf selection box
 Each pdf parameter in NAADSM is associated with a selection box like the one shown in Figure 6 3.  The selection box shows a list of pdfs defined in each scenario, and provides buttons for creating, editing, and removing pdfs.
