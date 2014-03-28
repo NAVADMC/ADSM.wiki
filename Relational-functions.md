@@ -1,6 +1,6 @@
 # _Rels_ in NAADSM
 
-Relationships or relational functions (_rels_) are used in situations where one variable is a function of another.  For example, the probability of observing clinical signs in an infected herd is a function of the time since the herd was infected.  New _rels_ may be entered in NAADSM by using the data entry screens to create your own shapes or by importing data.
+Relationships or relational functions (_rels_) are used in situations where one variable is a function of another.  For example, the probability of observing clinical signs in an infected herd is a function of the time since the herd was infected.  New _rels_ may be entered in NAADSM by using the data entry screens to create a shape or by importing data.
 
 # Navigating the _rel_ windows
 ## The _rel_ selection box
