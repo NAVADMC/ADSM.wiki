@@ -17,13 +17,13 @@ Use the drop-down box to select a pdf that has already been defined.  Click **Ed
 
 xxss2 The pdf editor window.  The type and parameters for the selected pdf are shown on the left.  A graphical preview of the pdf is shown on the right.  The name of the pdf is shown in the upper right corner.
 
-## Naming the pdf
+### Naming the pdf
 Every new pdf must be assigned a unique name.  Enter the name in the Function name text box in the upper right corner of the pdf editor window (xxss2).  If you are editing an existing pdf, you may rename it by changing the name entered in the Function name text box.
 
-## Saving the pdf
+### Saving the pdf
 Once you have created or edited a pdf, you need to save it.  Use the **Save **command in the lower right corner of the pdf editor window, or click the xxss3save button in the toolbar. If you wish to exit the pdf editor window without applying the changes you have made, use the **Cancel **button in the lower right corner of the pdf editor window, or click the xxss4cancel button in the toolbar.
  
-## Saving, copying, or printing pdf images
+### Saving, copying, or printing pdf images
 The graphical image of any pdf may be saved to a file, copied to the clipboard, or printed.
 Images are saved in the Windows metafile (*.wmf) format.  To save a pdf image, use the menu command **File  Save chart image**… in the pdf editor window and enter a valid file name.  Alternatively, you may use the   xxss5savetofile  button.
 
@@ -31,7 +31,7 @@ To copy a pdf image to the clipboard, use the menu command **Edit  Copy chart
 
 To print a pdf image, use the menu command File  Print chart image… and select a printer.  Alternatively, you may use the xxss7print button to print the image directly to the currently selected system printer.
  
-## Copying and pasting pdfs between applications
+### Copying and pasting pdfs between applications
 
 If you are creating or modifying several NAADSM parameters, you may find yourself re-entering the same values to create identical pdfs in several places.  It is more convenient to copy and paste pdfs from one function to another. To copy a pdf for use elsewhere, use the **Edit  Copy **menu command from the pdf editor window.  To paste a pdf from the clipboard into the pdf editor window, use the **Edit  Paste **menu command.
 
@@ -43,7 +43,7 @@ xxss8warningcopy.  Warning: Mismatched units
 
 The values of the pdf on the clipboard will not be changed, but the units will be changed to those expected by the parameter to which you are pasting the pdf.  It is up to you to ensure that the values are provided in the proper units.  NAADSM does not, for example, automatically convert from miles to kilometers, and cannot possibly convert from kilometers to days.
 
-## Using pdfs across multiple applications
+### Using pdfs across multiple applications
 
 Pdfs can be copied and pasted not only from one parameter to another within NAADSM, but also to different applications.  If you have several instances of NAADSM running at the same time, you can copy and paste pdfs from one scenario to another. You can also copy and paste pdfs between different programs that support NAADSM-style pdf functions. 
 
