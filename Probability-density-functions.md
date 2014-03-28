@@ -4,7 +4,7 @@ Probability density functions (pdfs) are distributions of values representative 
 
 # Navigating the pdf windows
 ## The pdf selection box
-Each pdf parameter in NAADSM is associated with a selection box like the one shown in Figure 6 3.  The selection box shows a list of pdfs defined in each scenario, and provides buttons for creating, editing, and removing pdfs.
+Each pdf parameter in NAADSM is associated with a selection box like the one shown in Figure 6 3.  The selection box shows a list of pdfs defined for that parameter in the scenario, and provides buttons for creating, editing, and removing pdfs.
 
  
 
