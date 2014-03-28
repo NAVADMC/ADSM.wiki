@@ -4,24 +4,25 @@ Probability density functions (pdfs) are distributions of values representative 
 
 # Navigating the pdf windows
 ## The pdf selection box
-Each pdf parameter in NAADSM is associated with a selection box like the one shown in Figure 6 3.  The selection box shows a list of pdfs defined for that parameter in the scenario, and provides buttons for creating, editing, and removing pdfs.
+The pdf parameter is used throughout the model and is associated with a selection box like the one shown in ss1.  The selection box shows a list of pdfs defined for that parameter in the scenario, and provides buttons for creating, editing, and removing pdfs.
 
+To navigate to the example shown in ss1, select the Sample Scenario and pull down the list of Scenario parameters.  Select **Disease**, **Disease Options**. Select either option for Within-Unit prevalence. The Disease form will open, with a number of pdf selection boxes on display.
  
 
-Figure 6 3.  Selection box for probability density functions.
+ss1.  Selection box for probability density functions.
 
-Use the drop-down box to select a pdf that has already been defined.  Click Edit… to alter an existing pdf, or New… to define a new pdf.  Note that a description of the selected pdf is displayed below the drop-down box.
+Use the drop-down box to select a pdf that has already been defined.  Click **Edit**… to alter an existing pdf, or **New**… to define a new pdf.  Note that a description of the selected pdf is displayed below the drop-down box.
 
 ## The pdf editor window
-The pdf parameter is used throughout the model.  To navigate to the example shown in Figure 6-3, pull down the list of Scenario parameters.  Select Disease, Disease Options. Select either option for Within-Unit prevalence. The Disease form will open.
-Clicking on either the Edit… or New… button will bring up a pdf editor window, similar to the one shown in 
-Figure 6 4.  
+ Clicking on either the **Edit**… or **New**… button in the pdf selection box will bring up a pdf editor window. 
+
+ss2 pdf editor window
 
 ## Naming the pdf
-Every new pdf must be assigned a unique name.  Enter the name in the Function name text box in the upper right corner of the pdf editor window (Figure 6 4).  If you are editing an existing pdf, you may rename it by changing the name entered in the Function name text box.
+Every new pdf must be assigned a unique name.  Enter the name in the Function name text box in the upper right corner of the pdf editor window (ss2).  If you are editing an existing pdf, you may rename it by changing the name entered in the Function name text box.
 
 ## Saving the pdf
-Once you have created or edited a pdf, you need to save to apply the xx.  Use the Save command in the lower right corner of the pdf editor window, or click on the    xx    button in the toolbar. If you wish to exit the pdf editor window without applying the changes you have made, use the Cancel button in the lower right corner of the pdf editor window, or click on the   xx     button in the toolbar.
+Once you have created or edited a pdf, you need to save it.  Use the **Save **command in the lower right corner of the pdf editor window, or click the ss3-save button in the toolbar. If you wish to exit the pdf editor window without applying the changes you have made, use the **Cancel **button in the lower right corner of the pdf editor window, or click the ss4-cancel button in the toolbar.
  
 ## Saving, copying, or printing pdf images
 The graphical image of any pdf may be saved to a file, copied to the clipboard, or printed.
