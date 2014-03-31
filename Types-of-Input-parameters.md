@@ -18,10 +18,10 @@ Floating point (sometimes called real) numbers are integer or non-integer values
 Quite a few model parameters are specified as probabilities, or floating point values between 0 and 1. The user interface will not allow users to enter values outside of the range between 0 and 1 when a probability is required.
 
 ### Probability density functions
-Probability density functions (pdfs) are distributions of values representative of the natural range of possible values for some parameter. Values are drawn stochastically from these distributions as a simulation runs. See [Probability Density Functions} (https://github.com/NAVADMC/SpreadModel/wiki/Probability-density-functions#Navigating-the-pdf-windows) for information on entering and editing pdfs in NAADSM. 
+Probability density functions (pdfs) are distributions of values representative of the natural range of possible values for some parameter. Values are drawn stochastically from these distributions as a simulation runs. See [Probability Density Functions](https://github.com/NAVADMC/SpreadModel/wiki/Probability-density-functions#pdfs-in-naadsm) for information on entering and editing pdfs in NAADSM. 
 
 ### Relational functions
-Relationships or relational functions (rels) are used in situations where one variable is a function of another.  See Relational Functions (https://github.com/NAVADMC/SpreadModel/wiki/Relational-functions#rels-in-NAADSM)for information on creating and editing relational functions in NAADSM. 
+Relationships or relational functions (rels) are used in situations where one variable is a function of another.  See [Relational Functions](https://github.com/NAVADMC/SpreadModel/wiki/Relational-functions#rels-in-NAADSM) for information on creating and editing relational functions in NAADSM. 
 
 ## Specific types
 
