@@ -147,15 +147,15 @@ Each of the five user-defined stages of disease is associated with a time period
 
 Xxss7  Disease window when a probability of infection is selected
 
-Latent period: this variable is a probability density function (pdf) defining the duration of the latent period for herds of this production type.  Select or create a function using the pdf selection box. See [pdfs in NAADSM](https://github.com/NAVADMC/SpreadModel/wiki/Probability-density-functions#Navigating-the-pdf-windows) for details on how to create and edit pdfs in NAADSM.
+Latent period: this variable is a probability density function (pdf) defining the duration of the latent period for herds of this production type.  Select or create a function using the pdf selection box. See [pdfs in NAADSM](https://github.com/NAVADMC/SpreadModel/wiki/Probability-density-functions#pdfs-win-NAADSM) for details on how to create and edit pdfs in NAADSM.
 
-Infectious subclinical period: this variable is a probability density function (pdf) defining the duration of the period when herds of this production type are infectious, yet not showing clinical signs of disease.  Select or create a function with the pdf selection box. 
-
-Infectious clinical period: this variable is a probability density function (pdf) defining the duration of the period when herds of this production type are showing clinical signs of disease.  Select or create a function with the pdf selection box. 
-
-Immune period after infection: this variable is a probability density function (pdf) defining the duration of immunity following natural infection.  Select or create a function with the pdf selection box. 
+Infectious subclinical period: this variable is a probability density function (pdf) defining the duration of the period when herds of this production type are infectious, yet not showing clinical signs of disease.  Select or create a function with the pdf selection box. See [pdfs in NAADSM](https://github.com/NAVADMC/SpreadModel/wiki/Probability-density-functions#pdfs-win-NAADSM) for details on how to create and edit pdfs in NAADSM. 
 
 
+Infectious clinical period: this variable is a probability density function (pdf) defining the duration of the period when herds of this production type are showing clinical signs of disease.  Select or create a function with the pdf selection box. See [pdfs in NAADSM](https://github.com/NAVADMC/SpreadModel/wiki/Probability-density-functions#pdfs-win-NAADSM) for details on how to create and edit pdfs in NAADSM.
+
+
+Immune period after infection: this variable is a probability density function (pdf) defining the duration of immunity following natural infection.  Select or create a function with the pdf selection box. See [pdfs in NAADSM](https://github.com/NAVADMC/SpreadModel/wiki/Probability-density-functions#pdfs-win-NAADSM) for details on how to create and edit pdfs in NAADSM.
 
 Within-unit Prevalence: if the option to use within-unit prevalence is selected from the Disease options window, this variable appears in the Disease window.  See Section xxx for a description of this optional parameter.
 
