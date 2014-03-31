@@ -34,9 +34,11 @@ Setting vaccination priorities allows you to direct vaccination to begin at the 
 Xxss5
 
 
-Production type settings allow you to describe the vaccination immune period for each production type.  When a unit is vaccinated, it remains Susceptible for a time while immunity develops, then becomes Vaccine Immune.  In the current version of NAADSM, vaccination is always 100% effective and conveys complete immunity to the vaccinated herd. After the immune period, the unit reverts to a susceptible state.  If a unit is infected after being vaccinated but before turning Vaccine Immune, the effects of the vaccination are cancelled. Vaccinating a unit that is not Susceptible has no effect on its disease state.
+Production type settings allow you to describe the vaccination immune period for each production type.  When a unit is vaccinated, it remains Susceptible for a time while immunity develops, then becomes Vaccine Immune.  In the current version of NAADSM, vaccination is always 100 percent effective and conveys complete immunity to the vaccinated herd. After the immune period, the unit reverts to a susceptible state.  If a unit is infected after being vaccinated but before turning Vaccine Immune, the effects of the vaccination are cancelled. Vaccinating a unit that is not Susceptible has no effect on its disease state.
 
-Vaccine immune period is a pdf, like those used to describe the Disease states.  Delay in immunity is a single value.
+Vaccine immune period is a pdf, like those used to describe the Disease states.  See ([Probability Density Functions] (https://github.com/NAVADMC/SpreadModel/wiki/Probability-density-functions#Navigating-the-pdf-windows)) for details on how to enter and edit pdf functions.  
+
+Delay in immunity specifies how long the unit will remain susceptible before becoming completely immune.
 
 Minimum time between vaccinations is used when a previously vaccinated unit falls into an area designated for vaccination.  This will happen when another neighbor is detected and a new circle or ring is created.  If the minimum time is zero days, all units in the new circle would be vaccinated, regardless of previous vaccinations. Entering  a number of days here allows you to adjust the time to prevent wasted effort and vaccine.  
 
@@ -52,6 +54,7 @@ Xxss7
 
 If a vaccination stop is designated, vaccination restart triggers may be added.  Options available to restart vaccination are the same as the initial start triggers.  As with initial start of the vaccine program, multiple triggers may be selected. 
 
-A new vaccination capacity relational function is required.  This allows the user to allow for a possible increased capacity for a vaccine restart.  
+A new vaccination capacity relational function is required.  This allows the user to allow for a possible increased capacity for a vaccine restart.  See ([Relational functions in NAADSM] (https://github.com/NAVADMC/SpreadModel/wiki/Relational-functions#rels-in-NAADSM)) for details on how to enter and edit relational functions.  
+
 Xxss8
  
