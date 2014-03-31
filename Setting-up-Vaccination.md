@@ -17,7 +17,7 @@ Xxss2
 If vaccination will be used, triggers must be selected and vaccination capacity must be set.  
 Multiple triggers are available see [Vaccination concepts - Vaccination triggers]   (https://github.com/NAVADMC/SpreadModel/wiki/Vaccination-program-overview#vaccination-triggers).  Follow the prompts to enter the necessary parameters for different triggers.  Multiple triggers can be set up, allowing both multiple kinds of triggers and different triggers or values for different production types. 
 
-Vaccination capacity is a relational function describing the number of units that can be vaccinated per day. The relational function allows you to  account for changes in capacity over time as the outbreak unfolds. See ([Relational functions in NAADSM] (https://github.com/NAVADMC/SpreadModel/wiki/Relational-functions#rels-in-NAADSM)) for details on how to enter and edit relational functions.  
+Vaccination capacity is a relational function describing the number of units that can be vaccinated per day. The relational function allows you to  account for changes in capacity over time as the outbreak unfolds. See [Relational functions in NAADSM] (https://github.com/NAVADMC/SpreadModel/wiki/Relational-functions#rels-in-NAADSM) for details on how to enter and edit relational functions.  
 
 Xxss3
  
@@ -36,7 +36,7 @@ Xxss5
 
 Production type settings allow you to describe the vaccination immune period for each production type.  When a unit is vaccinated, it remains Susceptible for a time while immunity develops, then becomes Vaccine Immune.  In the current version of NAADSM, vaccination is always 100 percent effective and conveys complete immunity to the vaccinated herd. After the immune period, the unit reverts to a susceptible state.  If a unit is infected after being vaccinated but before turning Vaccine Immune, the effects of the vaccination are cancelled. Vaccinating a unit that is not Susceptible has no effect on its disease state.
 
-Vaccine immune period is a pdf, like those used to describe the Disease states.  See ([Probability Density Functions] (https://github.com/NAVADMC/SpreadModel/wiki/Probability-density-functions#Navigating-the-pdf-windows)) for details on how to enter and edit pdf functions.  
+Vaccine immune period is a pdf, like those used to describe the Disease states.  See [Probability Density Functions] (https://github.com/NAVADMC/SpreadModel/wiki/Probability-density-functions#Navigating-the-pdf-windows) for details on how to enter and edit pdf functions.  
 
 Delay in immunity specifies how long the unit will remain susceptible before becoming completely immune.
 
@@ -54,7 +54,7 @@ Xxss7
 
 If a vaccination stop is designated, vaccination restart triggers may be added.  Options available to restart vaccination are the same as the initial start triggers.  As with initial start of the vaccine program, multiple triggers may be selected. 
 
-A new vaccination capacity relational function is required.  This allows the user to allow for a possible increased capacity for a vaccine restart.  See ([Relational functions in NAADSM] (https://github.com/NAVADMC/SpreadModel/wiki/Relational-functions#rels-in-NAADSM)) for details on how to enter and edit relational functions.  
+A new vaccination capacity relational function is required.  This allows the user to allow for a possible increased capacity for a vaccine restart.  See [Relational functions in NAADSM] (https://github.com/NAVADMC/SpreadModel/wiki/Relational-functions#rels-in-NAADSM) for details on how to enter and edit relational functions.  
 
 Xxss8
  
