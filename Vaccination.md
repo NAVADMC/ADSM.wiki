@@ -9,7 +9,7 @@ A vaccination program can be triggered a number of different ways (see Section [
 
 You must also specify the vaccination capacity, whether vaccination will occur in protective rings or suppressive circles (and to define the area of each), the vaccination priorities (in case the capacity is overwhelmed), and the vaccination setting for each production type (duration of immunity, etc.)
 
-##Vaccination triggers
+#Vaccination triggers
 
 For all vaccination triggers, the user can create any number of triggers of each type, so that different values will apply to different production types.
 
@@ -34,7 +34,7 @@ Retrospective vaccination refers to vaccination around units where disease was d
 
 You can end the vaccination program if a given number of days pass with no more than a given number of new detections, for example, if 10 days pass with no new detections.  When a vaccination program is ended, all units currently on the vaccination waiting list are removed from the list.
 
-When a vaccination program is ended, the various vaccination triggers (see section Vaccination triggers) [##Vaccination-triggers] are reset in the following ways:
+When a vaccination program is ended, the various vaccination triggers (see section Vaccination triggers) [#Vaccination-triggers] are reset in the following ways:
 * The number of detections trigger has its count reset to zero.
 * The rate of detections trigger, which retains detection information over the past ‘n’ days, has its count reset to zero.
 * The Estimated Dissemination Rate trigger, which divides the number of new detections in the last ‘n’ days (the numerator) by the number of new detections in the ‘n’ days before that (the denominator), has its counts reset to zero.
