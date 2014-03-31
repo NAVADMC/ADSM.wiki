@@ -15,7 +15,7 @@ Xxss2
  
 
 If vaccination will be used, triggers must be selected and vaccination capacity must be set.  
-Multiple triggers are available (see [Vaccination concepts - Vaccination triggers]   (https://github.com/NAVADMC/SpreadModel/wiki/Vaccination-program-overview#vaccination-triggers)).  Follow the prompts to enter the necessary parameters for different triggers.  Multiple triggers can be set up, allowing both multiple kinds of triggers and different triggers or values for different production types. 
+Multiple triggers are available see [Vaccination concepts - Vaccination triggers]   (https://github.com/NAVADMC/SpreadModel/wiki/Vaccination-program-overview#vaccination-triggers).  Follow the prompts to enter the necessary parameters for different triggers.  Multiple triggers can be set up, allowing both multiple kinds of triggers and different triggers or values for different production types. 
 
 Vaccination capacity is a relational function describing the number of units that can be vaccinated per day. The relational function allows you to  account for changes in capacity over time as the outbreak unfolds. See ([Relational functions in NAADSM] (https://github.com/NAVADMC/SpreadModel/wiki/Relational-functions#rels-in-NAADSM)) for details on how to enter and edit relational functions.  
 
