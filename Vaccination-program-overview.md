@@ -6,7 +6,7 @@ When a unit is vaccinated, it remains Susceptible for a time while immunity deve
 
 A vaccination program can be triggered a number of different ways (see Section [vaccination triggers] (#Vaccination-triggers)).  Vaccination can be stopped when certain user-specified conditions are met (see section [Ending a Vaccination program](#Ending-a-Vaccination-program)).  And vaccination can be restarted if desired (see section [Vaccination restart] (#Vaccination-restart)).
 
-You must also specify the vaccination capacity, whether vaccination will occur in protective rings or suppressive circles (and to define the area of each), the vaccination priorities (in case the capacity is overwhelmed), and the vaccination setting for each production type (duration of immunity, etc.)
+You must also specify the vaccination capacity, whether vaccination will occur in protective rings or suppressive circles (and to define the area of each), vaccination priorities, and vaccination settings for each production type (duration of immunity, etc.)
 
 #Vaccination triggers
 
