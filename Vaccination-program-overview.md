@@ -1,4 +1,4 @@
-# Vaccination concepts
+# Vaccination program
 
 A vaccination campaign may be modeled as a response to disease.  NAADSM will vaccinate units within a specified distance of detected units, in circles or rings around those detected units. A production-type specific parameter determines whether detection of an infected unit of a particular production type will trigger the formation of a vaccination ring and which production types will be vaccinated.  Options also exist for grouping production type into sectors.  The vaccination program can be set to end if detection slows to a user-defined level, and restart if new conditions are met. These options combine to allow flexibility in setting up the vaccination program, but require careful consideration as well.
 
