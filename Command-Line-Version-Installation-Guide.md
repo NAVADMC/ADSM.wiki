@@ -130,19 +130,12 @@ make
 make install
 ```
 
-Download [SCEW](http://www.nongnu.org/scew/). In this example installation, the downloaded file was named `scew-1.1.7.tar.gz`. Unpack that file and cd into the directory that contains the `configure` script.
-
-Type the command
-
-```
-./configure --disable-threads
-```
-
-Open the file `scew/Makefile` for editing. Find the line that contains `-Werror` and delete `-Werror` (just that one flag) from that line.
+Download [SQLite3](https://sqlite.org/download.html). The code is packaged a number of different ways on that webpage, but in this example installation the downloaded file was named `sqlite-autoconf-3080403.tar.gz` (“A tarball containing the amalgamation for SQLite 3.8.4.3 together with an configure script and makefile for building it”). Unpack that file and cd into the directory that contains the `configure` script.
 
 Type the commands
 
 ```
+./configure
 make
 make install
 ```
