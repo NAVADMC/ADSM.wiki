@@ -37,7 +37,7 @@
 
 # Introduction
 
-This document is intended to be a plain-language description of the simulation model implemented in SpreadModel. Its purpose is to facilitate agreement among current team members on details of the model, to provide a basis for functional testing, and to provide model users and future team members with a complete but accessible description of the model.
+This document is intended to be a plain-language description of the simulation model implemented in ADSM. Its purpose is to facilitate agreement among current team members on details of the model, to provide a basis for functional testing, and to provide model users and future team members with a complete but accessible description of the model.
 
 **Keywords**  
 herd-level stochastic spatial state-transition simulation
