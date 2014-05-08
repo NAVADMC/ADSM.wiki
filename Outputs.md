@@ -32,6 +32,23 @@
 | detcU                |  | x | x | x |   |
 | detnA                |  | x | x | x |   |
 | detcA                |  | x | x | x |   |
+| zoneArea             |  |   |   |   | x |
+| maxZoneArea          |  |   |   |   | x |
+| maxZoneAreaDay       |  |   |   |   | x |
+| zonePerimeter        |  |   |   |   | x |
+| maxZonePerimeter     |  |   |   |   | x |
+| maxZonePerimeterDay  |  |   |   |   | x |
+| unitsInZone          |  |   | x |   | x |
+| unitDaysInZone       |  |   | x |   | x |
+| animalDaysInZone     |  |   | x |   | x |
+| trnUp                |  | x | x | x |   |
+| trnU                 |  | x | x | x |   |
+| trcUp                |  | x | x | x |   |
+| trcU                 |  | x | x | x |   |
+| trnAp                |  | x | x | x |   |
+| trnA                 |  | x | x | x |   |
+| trcAp                |  | x | x | x |   |
+| trcA                 |  | x | x | x |   |
 | exmnU                |  | x | x | x |   |
 | exmcU                |  | x | x | x |   |
 | exmnA                |  | x | x | x |   |
@@ -42,4 +59,47 @@
 | tstcUTrueNeg         |  | x | x |   |   |
 | tstcUFalsePos        |  | x | x |   |   |
 | tstcUFalseNeg        |  | x | x |   |   |
+| costSurveillance     |  | x |   |   |   |
+| vaccOccurred         |  | x |   |   |   |
+| firstVaccination     |  | x | x | x |   |
+| vacwU                |  | x | x |   |   |
+| vacnU                |  | x | x | x |   |
+| vaccU                |  | x | x | x |   |
+| vacwUMax             |  | x |   |   |   |
+| vacwUMaxDay          |  | x |   |   |   |
+| vacwUDaysInQueue     |  | x |   |   |   |
+| vacwUTimeAvg         |  | x |   |   |   |
+| vacwUTimeMax         |  | x |   |   |   |
+| vacwA                |  | x | x |   |   |
+| vacnA                |  | x | x | x |   |
+| vaccA                |  | x | x | x |   |
+| vacwAMax             |  | x |   |   |   |
+| vacwAMaxDay          |  | x |   |   |   |
+| vacwADaysInQueue     |  | x |   |   |   |
+| vaccSetup            |  | x |   |   |   |
+| vaccVaccination      |  | x |   |   |   |
+| vaccSubtotal         |  | x |   |   |   |
+| destrOccurred        |  | x |   |   |   |
+| firstDestruction     |  | x | x | x |   |
+| deswU                |  | x | x |   |   |
+| desnU                |  | x | x | x |   |
+| descU                |  | x | x | x |   |
+| deswUMax             |  | x |   |   |   |
+| deswUMaxDay          |  | x |   |   |   |
+| deswUDaysInQueue     |  | x |   |   |   |
+| deswUTimeAvg         |  | x |   |   |   |
+| deswUTimeMax         |  | x |   |   |   |
+| deswA                |  | x | x |   |   |
+| desnA                |  | x | x | x |   |
+| descA                |  | x | x | x |   |
+| deswAMax             |  | x |   |   |   |
+| deswAMaxDay          |  | x |   |   |   |
+| deswADaysInQueue     |  | x |   |   |   |
+| destrAppraisal       |  | x |   |   |   |
+| destrEuthanasia      |  | x |   |   |   |
+| destrIndemnification |  | x |   |   |   |
+| destrDisposal        |  | x |   |   |   |
+| destrCleaning        |  | x |   |   |   |
+| destrSubtotal        |  | x |   |   |   |
 | outbreakDuration     |  | x |   |   |   |
+| costsTotal           |  | x |   |   |   |
