@@ -60,7 +60,7 @@ A unit can spend zero time in a state. For example, the parameter for time spent
 
 While in the Latent, Infectious Subclinical, and Infectious Clinical states, a chart may be used to determine the prevalence, or proportion of animals infected, on a given day. The chart is stretched to cover the total number of days spent in these states, and the prevalence value for a particular day is obtained by interpolating at the middle of that day ([Figure 2](#figure-2)). The use of prevalence charts is optional.
 
-| <a name="figure-2"/><img src="http://s3.amazonaws.com/NAVADMC/prevalence_curve_0-1.svg" width="45%"> &nbsp;&nbsp; <img src="http://s3.amazonaws.com/NAVADMC/prevalence_curve_stretched.svg" width="45%"> |
+| <a name="figure-2"/><img src="http://navadmc.github.io/SpreadModel/images/prevalence_curve_0-1.svg" width="45%"> &nbsp;&nbsp; <img src="http://navadmc.github.io/SpreadModel/images/prevalence_curve_stretched.svg" width="45%"> |
 | :-----: |
 | Figure 2. Example of a prevalence chart (left) stretched to fit 6 days in diseased states (right). The values for day 3 and day 4 are interpolated as shown. |
 
@@ -71,11 +71,11 @@ If two units are at the same location, infecting one does not automatically infe
 **Disease parameters**  
 **_Parameters specified for each production type:_**
 
-* latent period (days) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
-* infectious subclinical period (days) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
-* infectious clinical period (days) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
-* natural immune period (days) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
-* prevalence (0-1) vs. time (optional) <img src="http://s3.amazonaws.com/NAVADMC/REL_icon.svg" width="24">
+* latent period (days) <img src="http://navadmc.github.io/SpreadModel/images/PDF_icon.svg" width="24">
+* infectious subclinical period (days) <img src="http://navadmc.github.io/SpreadModel/images/PDF_icon.svg" width="24">
+* infectious clinical period (days) <img src="http://navadmc.github.io/SpreadModel/images/PDF_icon.svg" width="24">
+* natural immune period (days) <img src="http://navadmc.github.io/SpreadModel/images/PDF_icon.svg" width="24">
+* prevalence (0-1) vs. time (optional) <img src="http://navadmc.github.io/SpreadModel/images/REL_icon.svg" width="24">
 
 The parameters are given separately for each production type. That is, the duration of the
 disease stages can be different for cattle, pigs, _etc._
@@ -111,11 +111,11 @@ On each day,
 
 These steps are also illustrated as a flowchart in [Figure 3](#figure-3), and examples are shown below.
 
-| <a name="figure-3"/><img src="http://s3.amazonaws.com/NAVADMC/direct_flowchart_1.svg" width="55%"> |
+| <a name="figure-3"/><img src="http://navadmc.github.io/SpreadModel/images/direct_flowchart_1.svg" width="55%"> |
 | :-----: |
 | Figure 3. Generating direct contacts. The number in the circle links to the continued flowchart on the next page. |
 
-| <img src="http://s3.amazonaws.com/NAVADMC/direct_flowchart_2.svg" width="95%"> |
+| <img src="http://navadmc.github.io/SpreadModel/images/direct_flowchart_2.svg" width="95%"> |
 | :-----: |
 | Figure 3 (cont’d). Generating direct contacts. The number in the circle continues the flowchart on the previous page. |
 
@@ -123,15 +123,15 @@ In its regular operation, the model chooses the number of shipments each day sto
 
 Direct contact between units is forbidden if either the source unit or receiving unit is quarantined (see section [Quarantine](#quarantine)). Direct and indirect contact between units can also be forbidden if the source unit and receiving unit are in physically separated foci of the same zone, or if the source unit is in a zone of a higher surveillance level than the receiving unit (figures [4](#figure-4), [5](#figure-5), and [6](#figure-6); see also section [Zones](#zones)).
 
-| <a name="figure-4"/><img src="http://s3.amazonaws.com/NAVADMC/movement_inside.svg" width="60%"> |
+| <a name="figure-4"/><img src="http://navadmc.github.io/SpreadModel/images/movement_inside.svg" width="60%"> |
 | :-----: |
 | Figure 4. Movement inside a zone may be allowed, but movement between physically separated foci of the same zone is not. |
 
-| <a name="figure-5"/><img src="http://s3.amazonaws.com/NAVADMC/lower_to_higher.svg" width="60%"> |
+| <a name="figure-5"/><img src="http://navadmc.github.io/SpreadModel/images/lower_to_higher.svg" width="60%"> |
 | :-----: |
 | Figure 5. Movement from a zone to an adjacent zone of a higher surveillance level is allowed, but not vice-versa. |
 
-| <a name="figure-6"/><img src="http://s3.amazonaws.com/NAVADMC/detour.svg" width="60%"> |
+| <a name="figure-6"/><img src="http://navadmc.github.io/SpreadModel/images/detour.svg" width="60%"> |
 | :-----: |
 | Figure 6. Movement that would cross a zone of a higher surveillance level “as the crow flies” but where a “detour” exists, is allowed. |
 
@@ -149,14 +149,14 @@ production type:_**
 
 * Mean rate of movement (recipient-units for shipments per source-unit per day)
 * use fixed movement (yes/no)
-* movement distance (km) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
-* shipping delay (days) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
+* movement distance (km) <img src="http://navadmc.github.io/SpreadModel/images/PDF_icon.svg" width="24">
+* shipping delay (days) <img src="http://navadmc.github.io/SpreadModel/images/PDF_icon.svg" width="24">
 * probability of infection given exposure
-* movement rate multiplier vs. days since the first detection (for units not inside a zone focus) <img src="http://s3.amazonaws.com/NAVADMC/REL_icon.svg" width="24">
+* movement rate multiplier vs. days since the first detection (for units not inside a zone focus) <img src="http://navadmc.github.io/SpreadModel/images/REL_icon.svg" width="24">
 
 **_Parameters for each combination of source production type and zone:_**
 
-* movement rate multiplier vs. days since the first detection (for units inside a zone focus) <img src="http://s3.amazonaws.com/NAVADMC/REL_icon.svg" width="24">
+* movement rate multiplier vs. days since the first detection (for units inside a zone focus) <img src="http://navadmc.github.io/SpreadModel/images/REL_icon.svg" width="24">
 
 When more than one production type is considered, the above parameters are specified for each pairing of one production type with another. Consider the production types “Beef” and “Dairy”, referring to herds of beef cattle and dairy cattle. You specify the most important pairings of these production types with regard to direct-contact parameters. For example: “Beef” to “Beef”, “Beef” to “Dairy”, “Dairy” to “Beef”, and “Dairy” to “Dairy” are the possible pairings of these production types. Separate parameters are specified for each of these pairs since the direct contact among different production type may vary.
 
@@ -250,14 +250,14 @@ production type:_**
 
 * Mean rate of movement (recipient-units for shipments per source-unit per day)
 * use fixed movement (yes/no)
-* movement distance (km) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
-* shipping delay (days) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
+* movement distance (km) <img src="http://navadmc.github.io/SpreadModel/images/PDF_icon.svg" width="24">
+* shipping delay (days) <img src="http://navadmc.github.io/SpreadModel/images/PDF_icon.svg" width="24">
 * probability of infection given exposure
-* movement rate multiplier vs. days since the first detection (for units not inside a zone focus) <img src="http://s3.amazonaws.com/NAVADMC/REL_icon.svg" width="24">
+* movement rate multiplier vs. days since the first detection (for units not inside a zone focus) <img src="http://navadmc.github.io/SpreadModel/images/REL_icon.svg" width="24">
 
 **_Parameters for each combination of source production type and zone:_**
 
-* movement rate multiplier vs. days since the first detection (for units inside a zone focus) <img src="http://s3.amazonaws.com/NAVADMC/REL_icon.svg" width="24">
+* movement rate multiplier vs. days since the first detection (for units inside a zone focus) <img src="http://navadmc.github.io/SpreadModel/images/REL_icon.svg" width="24">
 
 ## Airborne spread
 
@@ -296,15 +296,15 @@ Airborne spread can occur from and to quarantined units. Airborne exposures cann
 * dropoff (linear or exponential)
 * area at risk of exposure, given as a range (_start_ and _end_) in degrees
 * maximum distance of spread (applies only to linear dropoff) (km)
-* airborne transport delay (days) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
+* airborne transport delay (days) <img src="http://navadmc.github.io/SpreadModel/images/PDF_icon.svg" width="24">
 
 The parameters are given separately for spread in each direction between each pair of production types. That is, the parameters for spread from pig herds to cattle herds can be different from the parameters for spread from cattle herds to pig herds, to account for potential differences in amount of virus produced and/or different minimum infective doses for animals in different production types.
 
-| <a name="figure-7"/><img src="http://s3.amazonaws.com/NAVADMC/directions.svg" width="60%"> |
+| <a name="figure-7"/><img src="http://navadmc.github.io/SpreadModel/images/directions.svg" width="60%"> |
 | :-----: |
 | Figure 7. Example parameters for north winds (left) and south winds (right). |
 
-| <a name="figure-8"/><img src="http://s3.amazonaws.com/NAVADMC/linear_vs_exponential.svg" width="75%"> |
+| <a name="figure-8"/><img src="http://navadmc.github.io/SpreadModel/images/linear_vs_exponential.svg" width="75%"> |
 | :-----: |
 | Figure 8. Examples of linear and exponential dropoff. |
 
@@ -331,18 +331,18 @@ There are no false-positive detections.
 
 A report is immediately known to the authorities.
 
-| <a name="figure-9"/><img src="http://s3.amazonaws.com/NAVADMC/detection_1.svg" width="45%"> &nbsp;&nbsp; <img src="http://s3.amazonaws.com/NAVADMC/detection_2.svg" width="45%"> |
+| <a name="figure-9"/><img src="http://navadmc.github.io/SpreadModel/images/detection_1.svg" width="45%"> &nbsp;&nbsp; <img src="http://navadmc.github.io/SpreadModel/images/detection_2.svg" width="45%"> |
 | :-----: |
 | Figure 9. Probability of observing clinical signs and reporting units with observed clinical signs is found by two charts. In this example, |
-| <img src="http://s3.amazonaws.com/NAVADMC/blue_dot.svg" width="16"> before 1<sup>st</sup> detection, 2<sup>nd</sup> day of clinical signs, overall probability of detection = 0.4 × 0.1 = 0.04 |
-| <img src="http://s3.amazonaws.com/NAVADMC/green_dot.svg" width="16"> 5 days since 1<sup>st</sup> detection, 6<sup>th</sup> day of clinical signs, overall probability of detection = 1 × 0.1 = 0.1 |
-| <img src="http://s3.amazonaws.com/NAVADMC/pink_dot.svg" width="16"> 15 days since 1<sup>st</sup> detection, 3<sup>rd</sup> day of clinical signs, overall probability of detection = 0.6 × 0.5 = 0.3 |
+| <img src="http://navadmc.github.io/SpreadModel/images/blue_dot.svg" width="16"> before 1<sup>st</sup> detection, 2<sup>nd</sup> day of clinical signs, overall probability of detection = 0.4 × 0.1 = 0.04 |
+| <img src="http://navadmc.github.io/SpreadModel/images/green_dot.svg" width="16"> 5 days since 1<sup>st</sup> detection, 6<sup>th</sup> day of clinical signs, overall probability of detection = 1 × 0.1 = 0.1 |
+| <img src="http://navadmc.github.io/SpreadModel/images/pink_dot.svg" width="16"> 15 days since 1<sup>st</sup> detection, 3<sup>rd</sup> day of clinical signs, overall probability of detection = 0.6 × 0.5 = 0.3 |
 
 **Detection parameters**  
 **_Parameters for each production type:_**
 
-* probability of observing clinical signs of disease vs. days the unit has been Infectious Clinical <img src="http://s3.amazonaws.com/NAVADMC/REL_icon.svg" width="24">
-* probability of reporting a unit with observed clinical signs of disease vs. days since the first detection of disease in any unit in the population <img src="http://s3.amazonaws.com/NAVADMC/REL_icon.svg" width="24">
+* probability of observing clinical signs of disease vs. days the unit has been Infectious Clinical <img src="http://navadmc.github.io/SpreadModel/images/REL_icon.svg" width="24">
+* probability of reporting a unit with observed clinical signs of disease vs. days since the first detection of disease in any unit in the population <img src="http://navadmc.github.io/SpreadModel/images/REL_icon.svg" width="24">
 
 **_Parameters for each combination of production type and zone:_**
 
@@ -422,7 +422,7 @@ _Conducting tracing:_
 * conduct trace-in for indirect contacts (yes/no)
 * probability of a trace-out investigation succeeding when indirect contact has occurred
 * period of interest for trace-out investigations of indirect contacts
-* delay for carrying out trace investigation result (days) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
+* delay for carrying out trace investigation result (days) <img src="http://navadmc.github.io/SpreadModel/images/PDF_icon.svg" width="24">
 
 _Detection of traced units by clinical signs:_
 
@@ -443,7 +443,7 @@ _Diagnostic testing of traced units:_
 * test for disease in units identified by trace-in of indirect contacts (yes/no)
 * test sensitivity (0-1)
 * test specificity (0-1)
-* delay for test result (days) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
+* delay for test result (days) <img src="http://navadmc.github.io/SpreadModel/images/PDF_icon.svg" width="24">
 
 _Preemptive destruction:_
 
@@ -452,15 +452,15 @@ _Preemptive destruction:_
 * destroy units identified by trace-out of indirect contact (yes/no)
 * destroy units identified by trace-in of indirect contact (yes/no)
 
-| <a name="figure-10"/><img src="http://s3.amazonaws.com/NAVADMC/tree_trace_out.svg" width="33%"> |
+| <a name="figure-10"/><img src="http://navadmc.github.io/SpreadModel/images/tree_trace_out.svg" width="33%"> |
 | :-----: |
 | Figure 10. Trace out (trace forward) with preemptive destruction. When unit B is detected (1), units to which B has shipped animals or sent people or equipment are destroyed (2). Such units may be assessed clinically and may have samples collected for laboratory testing immediately prior to preemptive destruction. |
 
-| <a name="figure-11"/><img src="http://s3.amazonaws.com/NAVADMC/tree_trace_in.svg" width="33%"> |
+| <a name="figure-11"/><img src="http://navadmc.github.io/SpreadModel/images/tree_trace_in.svg" width="33%"> |
 | :-----: |
 | Figure 11. Trace in (trace back) with preemptive destruction. When unit B is detected (1), units which have shipped animals or sent people or equipment to B are found by trace in (2). |
 
-| <a name="figure-12"/><img src="http://s3.amazonaws.com/NAVADMC/tree_trace_in_and_out.svg" width="33%"> |
+| <a name="figure-12"/><img src="http://navadmc.github.io/SpreadModel/images/tree_trace_in_and_out.svg" width="33%"> |
 | :-----: |
 | Figure 12. Trace out and in with testing and preemptive destruction. When unit B is detected (1), unit A is found by trace in and units D and E are found by trace out (2). Assuming that unit A tests positive, further traces are triggered and unit C is found by trace out (3). In this example we assume that C does not test positive, so the trace does not continue to units F and G. |
 
@@ -484,7 +484,7 @@ A production-type-specific parameter also governs whether units of a particular 
 **_Global parameters (applied to all production types):_**
 
 * delay to begin a destruction program (days)
-* destruction capacity vs. days since the first detection (units per day) <img src="http://s3.amazonaws.com/NAVADMC/REL_icon.svg" width="24"> (see section [Destruction capacity](#destruction-capacity))
+* destruction capacity vs. days since the first detection (units per day) <img src="http://navadmc.github.io/SpreadModel/images/REL_icon.svg" width="24"> (see section [Destruction capacity](#destruction-capacity))
 * destruction priorities (see section [Destruction priorities](#destruction-priorities))
 
 **_Parameters specified separately for every production type:_**
@@ -569,7 +569,7 @@ For a unit to receive multiple vaccinations, vaccination of that individual unit
 **_Global parameters (applied to all production types):_**
 
 * number of detected units before vaccination begins (see section [Initiation of a vaccination program](#initiation-of-a-vaccination-program))
-* vaccination capacity vs. days since the first detection (units per day) <img src="http://s3.amazonaws.com/NAVADMC/REL_icon.svg" width="24"> (see section [Vaccination capacity](#vaccination-capacity))
+* vaccination capacity vs. days since the first detection (units per day) <img src="http://navadmc.github.io/SpreadModel/images/REL_icon.svg" width="24"> (see section [Vaccination capacity](#vaccination-capacity))
 * vaccination priorities (see section [Vaccination priorities](#vaccination-priorities))
 
 **_Parameters set individually for each production type:_**
@@ -608,7 +608,7 @@ Unit _B_ is within vaccination circles triggered by detection of units _A_ and _
 
 If vaccination capacity has been reached, unit _B_ will receive two vaccinations only if the elapsed time between the first and second scheduled vaccinations exceeds the unit’s minimum time between vaccinations. This subsequent vaccination resets the vaccine immune period for unit _B_. If the elapsed time is less than the unit’s maximum vaccination frequency, unit _B_ will not be revaccinated.
 
-| <a name="figure-13"/><img src="http://s3.amazonaws.com/NAVADMC/revaccination.svg" width="60%"> |
+| <a name="figure-13"/><img src="http://navadmc.github.io/SpreadModel/images/revaccination.svg" width="60%"> |
 | :-----: |
 | Figure 13. Overlapping vaccination rings. See text for description of timing of vaccinations. |
 
@@ -618,25 +618,25 @@ Zones are areas of differing surveillance and control policies. This section des
 
 There can be an arbitrary number of zones, each with a unique name. The basic form of a zone is a circle around a unit. Higher levels of surveillance correspond to smaller circles. Areas outside the circle also constitute a zone, with the lowest surveillance level ([Figure 14](#figure-14)).
 
-| <a name="figure-14"/><img src="http://s3.amazonaws.com/NAVADMC/ordered_circles.svg" width="50%"> |
+| <a name="figure-14"/><img src="http://navadmc.github.io/SpreadModel/images/ordered_circles.svg" width="50%"> |
 | :-----: |
 | Figure 14. A focus with 2 zones established around it. |
 
 A “focus” of a zone can be established around any unit that is detected as diseased. A focus can also be established around any “dangerous contact” unit that has been discovered through tracing (see section [Trace surveillance](#trace-surveillance)). The number and size of zone rings established is always the same and does not depend on the production type of the unit that caused the zone focus ([Figure 15](#figure-15)).
 
-| <a name="figure-15"/><img src="http://s3.amazonaws.com/NAVADMC/same_zones.svg" width="50%"> |
+| <a name="figure-15"/><img src="http://navadmc.github.io/SpreadModel/images/same_zones.svg" width="50%"> |
 | :-----: |
 | Figure 15. Zones are triggered uniformly, regardless of the production types which triggered the zone focus (a). It is not possible to trigger only selected zones (b) or zones of different sizes (c) around different production types. |
 
 Overlapping foci of the same zone merge ([Figure 16](#figure-16)). Zones with lower surveillance levels are absorbed when enclosed by a zone of a higher surveillance level (the “no donuts” rule, [Figure 17](#figure-17)).
 
-| <a name="figure-16"/><img src="http://s3.amazonaws.com/NAVADMC/adjacent_zones.svg" width="75%"> |
+| <a name="figure-16"/><img src="http://navadmc.github.io/SpreadModel/images/adjacent_zones.svg" width="75%"> |
 | :-----: |
 | Figure 16. Overlapping foci of the same zone merge. |
 
-| <a name="figure-17"/><img src="http://s3.amazonaws.com/NAVADMC/enclosure.svg" width="75%"> |
+| <a name="figure-17"/><img src="http://navadmc.github.io/SpreadModel/images/enclosure.svg" width="75%"> |
 | :-----: |
-| <a name="figure-17"/><img src="http://s3.amazonaws.com/NAVADMC/enclosure2.svg" width="75%"> |
+| <a name="figure-17"/><img src="http://navadmc.github.io/SpreadModel/images/enclosure2.svg" width="75%"> |
 | Figure 17. Enclosed areas of a lower surveillance level are absorbed. Note that adding a new focus (G) can create more than one enclosed area that must be absorbed. |
 
 **Zone parameters**  
@@ -662,7 +662,7 @@ Vaccinating a unit that is not Susceptible has no effect on its disease state.
 **_Parameters specified for each production type:_**
 
 * delay to produce immunity (days)
-* immunity period (days) <img src="http://s3.amazonaws.com/NAVADMC/PDF_icon.svg" width="24">
+* immunity period (days) <img src="http://navadmc.github.io/SpreadModel/images/PDF_icon.svg" width="24">
 
 The parameters are given separately for each production type.
 
