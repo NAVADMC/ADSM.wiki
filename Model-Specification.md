@@ -52,7 +52,7 @@ The simulation proceeds in time steps of one day. Each day units may be affected
 
 When a Susceptible unit is infected, it becomes Latent. The infection progresses in the unit from Latent to Infectious Subclinical (shedding agent without visible signs of disease), to Infectious Clinical (shedding agent with visible signs of disease), to Natural Immune, and back to the Susceptible state. Probability functions characterize the length of the periods and this length is determined stochastically for each new infection. The disease is never fatal: that is, all infected units will eventually return to Susceptible unless destroyed. If time-frames for simulations are long, a particular unit may progress through the infected states more than once. Disease states and possible transitions are shown in [Figure 1](#figure-1).
 
-| <a name="figure-1"/><img src="http://s3.amazonaws.com/NAVADMC/state-transition.svg" width="60%"> |
+| <a name="figure-1"/><img src="http://navadmc.github.io/SpreadModel/images/state-transition.svg" width="60%"> |
 | :-----: |
 | Figure 1. States and transitions. The vaccine immune and destroyed states are discussed in section [Control measures](#control-measures). |
 
