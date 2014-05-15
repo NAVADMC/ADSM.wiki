@@ -76,3 +76,32 @@ Note that this change does not discuss the change from rings only to rings and d
 > This second chart also applies to any subsequent re-starts, if the vaccination program is ended and re-initiated more than once.
 
 **End of changes**
+
+# Additional notes
+
+## Note 1
+
+The notion of initiating a vaccination program when the _geographical area_ covered by the outbreak reaches a certain extent was discussed.  Several ways to quantify this were suggested:
+
+* Use the number of foci.
+* Take the east-west spread or the north-south spread of the detected units, whichever is largest.  
+  <img src="http://navadmc.github.io/SpreadModel/images/infected_n_s_extent.svg" width="40%">
+* Compute the area of the “convex hull” around the detected units. Note that there will be no area until at least 3 units are detected.  
+  <img src="http://navadmc.github.io/SpreadModel/images/infected_convex_hull.svg" width="40%">  
+  An area-based measure like this could be used in a trigger either as an absolute value, or as a proportion of the entire study area.
+
+The consensus was to defer this idea to a later version.
+
+## Note 2
+
+The notion of initiating a vaccination program when a certain number of _animals_ are known to be infected was discussed.  The consensus was to defer this idea to a later version.  This idea was raised again in a Feb. 13 2013 email from D. Styles to K. Forde-Folle.
+
+The notion of terminating a vaccination program once all depopulation is complete was discussed.  The consensus was to defer this idea to a later version.
+
+## Note 3
+
+There is a potential conflict between retrospective vaccination and the stop trigger rule, as illustrated here:
+
+<img src="http://navadmc.github.io/SpreadModel/images/stop_trigger_retrospective_conflict.svg" width="55%">
+
+In the RFC, we have stated that those units are _not_ re-added to the queue; rather, retrospective vaccination only goes as far back as the day the vaccination program was deliberately stopped.
