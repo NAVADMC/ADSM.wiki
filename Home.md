@@ -1,5 +1,5 @@
 Welcome to the SpreadModel wiki!
 
-Shaun, see if you can edit this page.
+Please put links to the most important top level pages here:
 
-Okay, testing, testing, 1, 2, 3.  Editing away, here.
+[David's Design Proposal](http://navadmc.github.io/SpreadModel/Design%20Brief.pdf)
