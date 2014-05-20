@@ -1,7 +1,6 @@
 | Output Variable Name | Descriptive Name | Total | By Production Type | By Cause/Reason | By Zone |
 | :------------------- |:----------------:|:-----:| :-----------------:| :-------------: | :-----: |
-| tsdUSusc             | TRANSITION_STATE_DAILY_UNIT_SUSCEPTIBLE
- | x | x |   |   |
+| tsdUSusc             |TRANSITION_STATE_DAILY_UNIT_SUSCEPTIBLE| x | x |   |   |
 | tsdULat              |  | x | x |   |   |
 | tsdUSubc             |  | x | x |   |   |
 | tsdUClin             |  | x | x |   |   |
