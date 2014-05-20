@@ -1,19 +1,19 @@
 | Output Variable Name | Descriptive Name | Total | By Production Type | By Cause/Reason | By Zone |
 | :------------------- |:----------------:|:-----:| :-----------------:| :-------------: | :-----: |
 | tsdUSusc             |TRANSITION_STATE_DAILY_UNIT_SUSCEPTIBLE| x | x |   |   |
-| tsdULat              |  | x | x |   |   |
-| tsdUSubc             |  | x | x |   |   |
-| tsdUClin             |  | x | x |   |   |
-| tsdUNImm             |  | x | x |   |   |
-| tsdUVImm             |  | x | x |   |   |
-| tsdUDest             |  | x | x |   |   |
-| tsdASusc             |  | x | x |   |   |
-| tsdALat              |  | x | x |   |   |
-| tsdASubc             |  | x | x |   |   |
-| tsdAClin             |  | x | x |   |   |
-| tsdANImm             |  | x | x |   |   |
-| tsdAVImm             |  | x | x |   |   |
-| tsdADest             |  | x | x |   |   |
+| tsdULat              |TRANSITION_STATE_DAILY_UNIT_LATENT| x | x |   |   |
+| tsdUSubc             |TRANSITION_STATE_DAILY_UNIT_SUBCLINICAL| x | x |   |   |
+| tsdUClin             |TRANSITION_STATE_DAILY_UNIT_CLINICAL| x | x |   |   |
+| tsdUNImm             |TRANSITION_STATE_DAILY_UNIT_NAT_IMMUNE| x | x |   |   |
+| tsdUVImm             |TRANSITION_STATE_DAILY_UNIT_VAC_IMMUNE| x | x |   |   |
+| tsdUDest             |TRANSITION_STATE_DAILY_UNIT_DESTROYED| x | x |   |   |
+| tsdASusc             |TRANSITION_STATE_DAILY_ANIMAL_SUSCEPTIBLE| x | x |   |   |
+| tsdALat              |TRANSITION_STATE_DAILY_ANIMAL_LATENT| x | x |   |   |
+| tsdASubc             |TRANSITION_STATE_DAILY_ANIMAL_SUSCEPTIBLE| x | x |   |   |
+| tsdAClin             |TRANSITION_STATE_DAILY_ANIMAL_CLINICAL| x | x |   |   |
+| tsdANImm             |TRANSITION_STATE_DAILY_ANIMAL_NAT_IMMUNE| x | x |   |   |
+| tsdAVImm             |TRANSITION_STATE_DAILY_ANIMAL_VAC_IMMUNE| x | x |   |   |
+| tsdADest             |TRANSITION_STATE_DAILY_ANIMAL_DESTROYED| x | x |   |   |
 | diseaseDuration      |  | x |   |   |   |
 | expnU                |  | x | x | x |   |
 | expcU                |  | x | x | x |   |
