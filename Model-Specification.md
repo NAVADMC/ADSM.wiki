@@ -92,8 +92,8 @@ On each day,
 1. For each unit _A_,
    1. Check whether _A_ can be the source of an infection. That is, is it Latent, Infectious Subclinical, or Infectious Clinical, and not quarantined? (Infectious Clinical is always a source. Latent and Infectious Subclinical are optionally a source.)
    1. If _A_ cannot be a source, go on to the next unit.
-   1. If using fixed movement, the number of shipments _N_ = [(day+1)×_k_] -
-[day×_k_]. Otherwise, sample _N_ from a Poisson distribution whose mean is _k_.
+   1. If using fixed movement, the number of shipments _N_ = ⌊(day+1)×_k_⌋ -
+⌊day×_k_⌋. Otherwise, sample _N_ from a Poisson distribution whose mean is _k_.
 (_k_ is calculated in step 1 above.)
    1. Create _N_ shipments from _A_.
 1. For each shipment,
