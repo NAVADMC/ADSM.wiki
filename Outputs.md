@@ -15,23 +15,23 @@
 | tsdAVImm             |TRANSITION_STATE_DAILY_ANIMAL_VAC_IMMUNE| x | x |   |   |
 | tsdADest             |TRANSITION_STATE_DAILY_ANIMAL_DESTROYED| x | x |   |   |
 | diseaseDuration      |  | x |   |   |   |
-| expnU                |  | x | x | x |   |
-| expcU                |  | x | x | x |   |
-| expnA                |  | x | x | x |   |
-| expcA                |  | x | x | x |   |
-| adqnU                |  | x |   |   |   |
-| adqcU                |  | x |   |   |   |
-| infnU                |  | x | x | x |   |
-| infcU                |  | x | x | x |   |
-| infnA                |  | x | x | x |   |
-| infcA                |  | x | x | x |   |
-| detOccurred          |  | x |   |   |   |
-| firstDetection       |  | x | x | x |   |
-| lastDetection        |  | x | x | x |   |
-| detnU                |  | x | x | x |   |
-| detcU                |  | x | x | x |   |
-| detnA                |  | x | x | x |   |
-| detcA                |  | x | x | x |   |
+| expnU                |EXPOSED_NEW_UNIT_X  | x | x | x |   |
+| expcU                |EXPOSED_CUM_UNIT_X| x | x | x |   |
+| expnA                |EXPOSED_NEW_ANIMAL_X| x | x | x |   |
+| expcA                |EXPOSED_CUM_ANIMAL_X| x | x | x |   |
+| adqnU                |NOT_IN_ACCESS_IN_THIS_FORM| x |   |   |   |
+| adqcU                |NOT_IN_ACCESS_IN_THIS_FORM| x |   |   |   |
+| infnU                |INFECTION_NEW_UNIT_X| x | x | x |   |
+| infcU                |INFECTION_CUM_UNIT_X| x | x | x |   |
+| infnA                |INFECTION_NEW_UNIT_X| x | x | x |   |
+| infcA                |INFECTION_NEW_UNIT_X| x | x | x |   |
+| detOccurred          |NOT_IN_ACCESS_IN_THIS_FORM| x |   |   |   |
+| firstDetection       |FIRST_DETECTION| x | x | x |   |
+| lastDetection        |LAST_DETECTION| x | x | x |   |
+| detnU                |NOT_IN_ACCESS_IN_THIS_FORM| x | x | x |   |
+| detcU                |DETECT_CUM_UNIT_X| x | x | x |   |
+| detnA                |NOT_IN_ACCESS_IN_THIS_FORM| x | x | x |   |
+| detcA                |DETECT_CUM_ANIMAL_X| x | x | x |   |
 | zoneArea             |  |   |   |   | x |
 | maxZoneArea          |  |   |   |   | x |
 | maxZoneAreaDay       |  |   |   |   | x |
