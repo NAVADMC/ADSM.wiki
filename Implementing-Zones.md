@@ -1,6 +1,6 @@
 This document describes the implementation of zones in ADSM.
 
-This document refers frequently to [Model Specification](Model-Specification#zones).
+This document refers frequently to the [Model Specification](Model-Specification#zones).
 
 # A first look
 
