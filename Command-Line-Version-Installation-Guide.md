@@ -156,6 +156,14 @@ sh bootstrap
 
 to create the `configure` script.
 
+If this step fails with an error message like
+
+```
+’ is already registered with AC_CONFIG_FILES.
+```
+
+it means that DOS/Windows style _line endings_ have been introduced into the file `configure.ac`. Open the file `configure.ac` for editing and change the line endings to Unix style. In [Notepad++](http://notepad-plus-plus.org/), the command to do this is Edit → EOL Conversion → UNIX/OSX Format.
+
 Because pkg-config is not present on this system, the configure script will need help to find all of the GLib header files. Type the command
 
 ```
