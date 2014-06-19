@@ -1,3 +1,18 @@
+# Table of contents
+
+* [Introduction](#introduction)
+* [Who this document is written for](#who-this-document-is-written-for)
+* [Preliminaries](#preliminaries)
+  * [Are you an administrator?](#are-you-an-administrator)
+  * [Where should you put the ADSM software?](#where-should-you-put-the-adsm-software)
+  * [Should you do a single-core or parallel installation?](#should-you-do-a-single-core-or-parallel-installation)
+* [Pre-setup checks](#pre-setup-checks)
+* [Installing the packages ADSM needs](#installing-the-packages-adsm-needs)
+* [Installing ADSM](#installing-adsm)
+* [Testing ADSM](#testing-adsm)
+* [Appendix A: Example installations](#appendix-a-example-installations)
+  * [Installation on MinGW, single-core](#installation-on-mingw-single-core)
+
 # Introduction
 
 This document contains installation instructions for ADSM on supercomputer systems.
