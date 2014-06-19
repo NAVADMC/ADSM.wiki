@@ -1,28 +1,28 @@
 # Introduction
 
-This document contains installation instructions for SpreadModel on supercomputer systems.
+This document contains installation instructions for ADSM on supercomputer systems.
 
-This document will include practical notes from experiences installing SpreadModel on different kinds of systems.
+This document will include practical notes from experiences installing ADSM on different kinds of systems.
 
 # Who this document is written for
 
-This document is written for system administrators who will be installing SpreadModel on Unix-type systems.  It assumes familiarity with using the command line, installing software from source, and installing software via package managers like aptitude and yum.
+This document is written for system administrators who will be installing ADSM on Unix-type systems.  It assumes familiarity with using the command line, installing software from source, and installing software via package managers like aptitude and yum.
 
 # Preliminaries
 
 ## Are you an administrator?
 
-## Where should you put the SpreadModel software?
+## Where should you put the ADSM software?
 
 ## Should you do a single-core or parallel installation?
 
 # Pre-setup checks
 
-# Installing the packages SpreadModel needs
+# Installing the packages ADSM needs
 
-# Installing SpreadModel
+# Installing ADSM
 
-# Testing SpreadModel
+# Testing ADSM
 
 # Appendix A: Example installations
 
@@ -140,7 +140,7 @@ make
 make install
 ```
 
-Now all of the required packages for SpreadModel are installed. cd into the `CEngine` directory in the SpreadModel source.
+Now all of the required packages for ADSM are installed. cd into the `CEngine` directory in the ADSM source.
 
 Open the file `bootstrap` for editing. Find the line that calls `aclocal` and change that line to:
 
@@ -177,4 +177,4 @@ configure
 make
 ```
 
-The make command will build the SpreadModel executables but then stop on an error when it reaches the `doc/diagrams` directory. (The free diagramming tool Dia is not available as a precompiled MinGW package. Compiling Dia just to build the diagrams is outside the scope of these instructions.)
+The make command will build the ADSM executables but then stop on an error when it reaches the `doc/diagrams` directory. (The free diagramming tool Dia is not available as a precompiled MinGW package. Compiling Dia just to build the diagrams is outside the scope of these instructions.)
