@@ -185,10 +185,28 @@ Because pkg-config is not present on this system, the configure script will need
 export GLIB_CFLAGS='-I/usr/local/include/glib-2.0 -I/usr/local/lib/glib-2.0/include'
 ```
 
-Type the commands
+Type the command
 
 ```
 configure
+```
+
+If this step fails with an error message like
+
+```
+as.exe: The program can't start because libintl-8.dll is missing from your computer.
+```
+
+Try removing and re-installing the package mingw32-libintl:
+
+```
+mingw-get remove mingw32-libintl
+mingw-get install mingw32-libintl
+```
+
+Type the command
+
+```
 make
 ```
 
