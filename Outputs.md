@@ -1,105 +1,105 @@
-| Output Variable Name | Descriptive Name | Total | By Production Type | By Cause/Reason | By Zone |
-| :------------------- |:----------------:|:-----:| :-----------------:| :-------------: | :-----: |
-| tsdUSusc             |TRANSITION_STATE_DAILY_UNIT_SUSCEPTIBLE| x | x |   |   |
-| tsdULat              |TRANSITION_STATE_DAILY_UNIT_LATENT| x | x |   |   |
-| tsdUSubc             |TRANSITION_STATE_DAILY_UNIT_SUBCLINICAL| x | x |   |   |
-| tsdUClin             |TRANSITION_STATE_DAILY_UNIT_CLINICAL| x | x |   |   |
-| tsdUNImm             |TRANSITION_STATE_DAILY_UNIT_NAT_IMMUNE| x | x |   |   |
-| tsdUVImm             |TRANSITION_STATE_DAILY_UNIT_VAC_IMMUNE| x | x |   |   |
-| tsdUDest             |TRANSITION_STATE_DAILY_UNIT_DESTROYED| x | x |   |   |
-| tsdASusc             |TRANSITION_STATE_DAILY_ANIMAL_SUSCEPTIBLE| x | x |   |   |
-| tsdALat              |TRANSITION_STATE_DAILY_ANIMAL_LATENT| x | x |   |   |
-| tsdASubc             |TRANSITION_STATE_DAILY_ANIMAL_SUSCEPTIBLE| x | x |   |   |
-| tsdAClin             |TRANSITION_STATE_DAILY_ANIMAL_CLINICAL| x | x |   |   |
-| tsdANImm             |TRANSITION_STATE_DAILY_ANIMAL_NAT_IMMUNE| x | x |   |   |
-| tsdAVImm             |TRANSITION_STATE_DAILY_ANIMAL_VAC_IMMUNE| x | x |   |   |
-| tsdADest             |TRANSITION_STATE_DAILY_ANIMAL_DESTROYED| x | x |   |   |
-| diseaseDuration      |  | x |   |   |   |
-| expnU                |EXPOSED_NEW_UNIT_X  | x | x | x |   |
-| expcU                |EXPOSED_CUM_UNIT_X| x | x | x |   |
-| expnA                |EXPOSED_NEW_ANIMAL_X| x | x | x |   |
-| expcA                |EXPOSED_CUM_ANIMAL_X| x | x | x |   |
-| adqnU                |NOT_IN_ACCESS_IN_THIS_FORM| x |   |   |   |
-| adqcU                |NOT_IN_ACCESS_IN_THIS_FORM| x |   |   |   |
-| infnU                |INFECTION_NEW_UNIT_X| x | x | x |   |
-| infcU                |INFECTION_CUM_UNIT_X| x | x | x |   |
-| infnA                |INFECTION_NEW_UNIT_X| x | x | x |   |
-| infcA                |INFECTION_NEW_UNIT_X| x | x | x |   |
-| detOccurred          |NOT_IN_ACCESS_IN_THIS_FORM| x |   |   |   |
-| firstDetection       |FIRST_DETECTION| x | x | x |   |
-| lastDetection        |LAST_DETECTION| x | x | x |   |
-| detnU                |NOT_IN_ACCESS_IN_THIS_FORM| x | x | x |   |
-| detcU                |DETECT_CUM_UNIT_X| x | x | x |   |
-| detnA                |NOT_IN_ACCESS_IN_THIS_FORM| x | x | x |   |
-| detcA                |DETECT_CUM_ANIMAL_X| x | x | x |   |
-| zoneArea             |  |   |   |   | x |
-| maxZoneArea          |  |   |   |   | x |
-| maxZoneAreaDay       |  |   |   |   | x |
-| zonePerimeter        |  |   |   |   | x |
-| maxZonePerimeter     |  |   |   |   | x |
-| maxZonePerimeterDay  |  |   |   |   | x |
-| unitsInZone          |  |   | x |   | x |
-| unitDaysInZone       |  |   | x |   | x |
-| animalDaysInZone     |  |   | x |   | x |
-| trnUp                |  | x | x | x |   |
-| trnU                 |  | x | x | x |   |
-| trcUp                |  | x | x | x |   |
-| trcU                 |  | x | x | x |   |
-| trnAp                |  | x | x | x |   |
-| trnA                 |  | x | x | x |   |
-| trcAp                |  | x | x | x |   |
-| trcA                 |  | x | x | x |   |
-| exmnU                |  | x | x | x |   |
-| exmcU                |  | x | x | x |   |
-| exmnA                |  | x | x | x |   |
-| exmcA                |  | x | x | x |   |
-| tstcU                |  | x | x | x |   |
-| tstcA                |  | x | x | x |   |
-| tstcUTruePos         |  | x | x |   |   |
-| tstcUTrueNeg         |  | x | x |   |   |
-| tstcUFalsePos        |  | x | x |   |   |
-| tstcUFalseNeg        |  | x | x |   |   |
-| costSurveillance     |  | x |   |   |   |
-| vaccOccurred         |  | x |   |   |   |
-| firstVaccination     |  | x | x | x |   |
-| vacwU                |  | x | x |   |   |
-| vacnU                |  | x | x | x |   |
-| vaccU                |  | x | x | x |   |
-| vacwUMax             |  | x |   |   |   |
-| vacwUMaxDay          |  | x |   |   |   |
-| vacwUDaysInQueue     |  | x |   |   |   |
-| vacwUTimeAvg         |  | x |   |   |   |
-| vacwUTimeMax         |  | x |   |   |   |
-| vacwA                |  | x | x |   |   |
-| vacnA                |  | x | x | x |   |
-| vaccA                |  | x | x | x |   |
-| vacwAMax             |  | x |   |   |   |
-| vacwAMaxDay          |  | x |   |   |   |
-| vacwADaysInQueue     |  | x |   |   |   |
-| vaccSetup            |  | x |   |   |   |
-| vaccVaccination      |  | x |   |   |   |
-| vaccSubtotal         |  | x |   |   |   |
-| destrOccurred        |  | x |   |   |   |
-| firstDestruction     |  | x | x | x |   |
-| deswU                |  | x | x |   |   |
-| desnU                |  | x | x | x |   |
-| descU                |  | x | x | x |   |
-| deswUMax             |  | x |   |   |   |
-| deswUMaxDay          |  | x |   |   |   |
-| deswUDaysInQueue     |  | x |   |   |   |
-| deswUTimeAvg         |  | x |   |   |   |
-| deswUTimeMax         |  | x |   |   |   |
-| deswA                |  | x | x |   |   |
-| desnA                |  | x | x | x |   |
-| descA                |  | x | x | x |   |
-| deswAMax             |  | x |   |   |   |
-| deswAMaxDay          |  | x |   |   |   |
-| deswADaysInQueue     |  | x |   |   |   |
-| destrAppraisal       |  | x |   |   |   |
-| destrEuthanasia      |  | x |   |   |   |
-| destrIndemnification |  | x |   |   |   |
-| destrDisposal        |  | x |   |   |   |
-| destrCleaning        |  | x |   |   |   |
-| destrSubtotal        |  | x |   |   |   |
-| outbreakDuration     |  | x |   |   |   |
-| costsTotal           |  | x |   |   |   |
+| Output Variable Name | Descriptive Name | Type | Total | By Production Type | By Cause/Reason | By Zone |
+| :------------------- |:----------------:|:----:|:-----:| :-----------------:| :-------------: | :-----: |
+| tsdUSusc             |TRANSITION_STATE_DAILY_UNIT_SUSCEPTIBLE| int | x | x |   |   |
+| tsdULat              |TRANSITION_STATE_DAILY_UNIT_LATENT| int | x | x |   |   |
+| tsdUSubc             |TRANSITION_STATE_DAILY_UNIT_SUBCLINICAL| int | x | x |   |   |
+| tsdUClin             |TRANSITION_STATE_DAILY_UNIT_CLINICAL| int | x | x |   |   |
+| tsdUNImm             |TRANSITION_STATE_DAILY_UNIT_NAT_IMMUNE| int | x | x |   |   |
+| tsdUVImm             |TRANSITION_STATE_DAILY_UNIT_VAC_IMMUNE| int | x | x |   |   |
+| tsdUDest             |TRANSITION_STATE_DAILY_UNIT_DESTROYED| int | x | x |   |   |
+| tsdASusc             |TRANSITION_STATE_DAILY_ANIMAL_SUSCEPTIBLE| int | x | x |   |   |
+| tsdALat              |TRANSITION_STATE_DAILY_ANIMAL_LATENT| int | x | x |   |   |
+| tsdASubc             |TRANSITION_STATE_DAILY_ANIMAL_SUSCEPTIBLE| int | x | x |   |   |
+| tsdAClin             |TRANSITION_STATE_DAILY_ANIMAL_CLINICAL| int | x | x |   |   |
+| tsdANImm             |TRANSITION_STATE_DAILY_ANIMAL_NAT_IMMUNE| int | x | x |   |   |
+| tsdAVImm             |TRANSITION_STATE_DAILY_ANIMAL_VAC_IMMUNE| int | x | x |   |   |
+| tsdADest             |TRANSITION_STATE_DAILY_ANIMAL_DESTROYED| int | x | x |   |   |
+| diseaseDuration      |  | int | x |   |   |   |
+| expnU                |EXPOSED_NEW_UNIT_X  | int | x | x | x |   |
+| expcU                |EXPOSED_CUM_UNIT_X| int | x | x | x |   |
+| expnA                |EXPOSED_NEW_ANIMAL_X| int | x | x | x |   |
+| expcA                |EXPOSED_CUM_ANIMAL_X| int | x | x | x |   |
+| adqnU                |NOT_IN_ACCESS_IN_THIS_FORM| int | x |   |   |   |
+| adqcU                |NOT_IN_ACCESS_IN_THIS_FORM| int | x |   |   |   |
+| infnU                |INFECTION_NEW_UNIT_X| int | x | x | x |   |
+| infcU                |INFECTION_CUM_UNIT_X| int | x | x | x |   |
+| infnA                |INFECTION_NEW_UNIT_X| int | x | x | x |   |
+| infcA                |INFECTION_NEW_UNIT_X| int | x | x | x |   |
+| detOccurred          |NOT_IN_ACCESS_IN_THIS_FORM| int | x |   |   |   |
+| firstDetection       |FIRST_DETECTION| int | x | x | x |   |
+| lastDetection        |LAST_DETECTION| int | x | x | x |   |
+| detnU                |NOT_IN_ACCESS_IN_THIS_FORM| int | x | x | x |   |
+| detcU                |DETECT_CUM_UNIT_X| int | x | x | x |   |
+| detnA                |NOT_IN_ACCESS_IN_THIS_FORM| int | x | x | x |   |
+| detcA                |DETECT_CUM_ANIMAL_X| int | x | x | x |   |
+| zoneArea             |  | float |   |   |   | x |
+| maxZoneArea          |  | float |   |   |   | x |
+| maxZoneAreaDay       |  | int |   |   |   | x |
+| zonePerimeter        |  | float |   |   |   | x |
+| maxZonePerimeter     |  | float |   |   |   | x |
+| maxZonePerimeterDay  |  | int |   |   |   | x |
+| unitsInZone          |  | int |   | x |   | x |
+| unitDaysInZone       |  | int |   | x |   | x |
+| animalDaysInZone     |  | int |   | x |   | x |
+| trnUp                |  | int | x | x | x |   |
+| trnU                 |  | int | x | x | x |   |
+| trcUp                |  | int | x | x | x |   |
+| trcU                 |  | int | x | x | x |   |
+| trnAp                |  | int | x | x | x |   |
+| trnA                 |  | int | x | x | x |   |
+| trcAp                |  | int | x | x | x |   |
+| trcA                 |  | int | x | x | x |   |
+| exmnU                |  | int | x | x | x |   |
+| exmcU                |  | int | x | x | x |   |
+| exmnA                |  | int | x | x | x |   |
+| exmcA                |  | int | x | x | x |   |
+| tstcU                |  | int | x | x | x |   |
+| tstcA                |  | int | x | x | x |   |
+| tstcUTruePos         |  | int | x | x |   |   |
+| tstcUTrueNeg         |  | int | x | x |   |   |
+| tstcUFalsePos        |  | int | x | x |   |   |
+| tstcUFalseNeg        |  | int | x | x |   |   |
+| costSurveillance     |  | float | x |   |   |   |
+| vaccOccurred         |  | int | x |   |   |   |
+| firstVaccination     |  | int | x | x | x |   |
+| vacwU                |  | int | x | x |   |   |
+| vacnU                |  | int | x | x | x |   |
+| vaccU                |  | int | x | x | x |   |
+| vacwUMax             |  | int | x |   |   |   |
+| vacwUMaxDay          |  | int | x |   |   |   |
+| vacwUDaysInQueue     |  | int | x |   |   |   |
+| vacwUTimeAvg         |  | float | x |   |   |   |
+| vacwUTimeMax         |  | int | x |   |   |   |
+| vacwA                |  | float | x | x |   |   |
+| vacnA                |  | int | x | x | x |   |
+| vaccA                |  | int | x | x | x |   |
+| vacwAMax             |  | float | x |   |   |   |
+| vacwAMaxDay          |  | int | x |   |   |   |
+| vacwADaysInQueue     |  | float | x |   |   |   |
+| vaccSetup            |  | float | x |   |   |   |
+| vaccVaccination      |  | float | x |   |   |   |
+| vaccSubtotal         |  | float | x |   |   |   |
+| destrOccurred        |  | int | x |   |   |   |
+| firstDestruction     |  | int | x | x | x |   |
+| deswU                |  | int | x | x |   |   |
+| desnU                |  | int | x | x | x |   |
+| descU                |  | int | x | x | x |   |
+| deswUMax             |  | int | x |   |   |   |
+| deswUMaxDay          |  | int | x |   |   |   |
+| deswUDaysInQueue     |  | int | x |   |   |   |
+| deswUTimeAvg         |  | float | x |   |   |   |
+| deswUTimeMax         |  | int | x |   |   |   |
+| deswA                |  | int | x | x |   |   |
+| desnA                |  | int | x | x | x |   |
+| descA                |  | int | x | x | x |   |
+| deswAMax             |  | int | x |   |   |   |
+| deswAMaxDay          |  | int | x |   |   |   |
+| deswADaysInQueue     |  | int | x |   |   |   |
+| destrAppraisal       |  | float | x |   |   |   |
+| destrEuthanasia      |  | float | x |   |   |   |
+| destrIndemnification |  | float | x |   |   |   |
+| destrDisposal        |  | float | x |   |   |   |
+| destrCleaning        |  | float | x |   |   |   |
+| destrSubtotal        |  | float | x |   |   |   |
+| outbreakDuration     |  | int | x |   |   |   |
+| costsTotal           |  | float | x |   |   |   |
