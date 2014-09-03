@@ -2,6 +2,16 @@ The first set of benchmarks were run in late August 2014 to provide a baseline f
 
 The run time per iteration (“user” time as reported by the ```time``` command) was recorded on 2.4GHz Intel Xeon machines.  Because the simulation is stochastic, a distribution of run times is shown.
 
-The first benchmark plot compares the program before and after adding code to write to the UnitStats table and to put the database in WAL mode.
+The [first benchmark plot](#figure-1) compares the program before and after adding code to write to the UnitStats table and to put the database in WAL mode. There is no noticeable difference between the two versions.
 
-<img src="http://navadmc.github.io/SpreadModel/images/benchmarking_unitstats_wal.png" width="100%">
+| <a name="figure-1"/><img src="http://navadmc.github.io/SpreadModel/images/benchmarking_unitstats_wal.png" width="100%"> |
+| :-----: |
+| Figure 1. Run time before and after adding code to write to the UnitStats table and to put the database in WAL mode. |
+
+# Optimization 1: Unit State Monitor
+
+Profiling showed the Unit State Monitor taking more time than it should. That module was fixed to make better use of Unit State Change events to track the number of units in each state. [Figure 2](#figure-2) shows that this resulted in a 1.14×–1.39× speedup.
+
+| <a name="figure-2"/><img src="http://navadmc.github.io/SpreadModel/images/benchmarking_unit_state_monitor.png" width="100%"> |
+| :-----: |
+| Figure 2. Run time before and after a fix to the Unit State Monitor. |
