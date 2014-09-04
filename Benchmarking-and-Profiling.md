@@ -15,3 +15,11 @@ Profiling showed the Unit State Monitor taking more time than it should. That mo
 | <a name="figure-2"/><img src="http://navadmc.github.io/SpreadModel/images/benchmarking_unit_state_monitor.png" width="100%"> |
 | :-----: |
 | Figure 2. Run time before and after a fix to the Unit State Monitor. |
+
+# (Non-)Optimization 2: GQuarks
+
+Profiling still shows the “monitor” modules (the ones that maintain output variables) taking more time than they should. Output variables are objects that can have sub-categories (and sub-sub-categories...) The GLib data structures used to implement them can be sped up by using “GQuarks” instead of strings to index into sub-categories, [according to the GLib documentation](https://developer.gnome.org/glib/stable/glib-Keyed-Data-Lists.html#glib-Keyed-Data-Lists.description). But [Figure 3](#figure-3) shows that trying this had no noticeable effect. This code change was not checked in.
+
+| <a name="figure-3"/><img src="http://navadmc.github.io/SpreadModel/images/benchmarking_gquarks.png" width="100%"> |
+| :-----: |
+| Figure 3. Run time before and after using GQuarks in output variables. |
