@@ -10,7 +10,7 @@ The [first benchmark plot](#figure-1) compares the program before and after addi
 
 # Optimization 1: Unit State Monitor
 
-Profiling showed the Unit State Monitor taking more time than it should. That module was fixed to make better use of Unit State Change events to track the number of units in each state. [Figure 2](#figure-2) shows that this resulted in a 1.14×–1.39× speedup.
+Profiling showed the Unit State Monitor taking more time than it should. That module was fixed to make better use of Unit State Change events to track the number of units in each state. [Figure 2](#figure-2) shows that this resulted in a 1.1×–1.4× speedup.
 
 | <a name="figure-2"/><img src="http://navadmc.github.io/SpreadModel/images/benchmarking_unit_state_monitor.png" width="100%"> |
 | :-----: |
@@ -23,3 +23,11 @@ Profiling still shows the “monitor” modules (the ones that maintain output v
 | <a name="figure-3"/><img src="http://navadmc.github.io/SpreadModel/images/benchmarking_gquarks.png" width="100%"> |
 | :-----: |
 | Figure 3. Run time before and after using GQuarks in output variables. |
+
+# Optimization 3: Simpler Output Variables
+
+As mentioned above, output variables are objects that can have sub-categories (and sub-sub-categories...) It might be better to have extremely simple output variable objects and keep 1D or 2D arrays of them when sub-categories are needed. [Figure 4](#figure-4) shows that this change results in a 1.7×–4.3× speedup on top of optimization #1, or a 2×–6× speedup over the first benchmark from August 18.
+
+| <a name="figure-4"/><img src="http://navadmc.github.io/SpreadModel/images/benchmarking_flat_vars.png" width="100%"> |
+| :-----: |
+| Figure 4. Run time before and after simplifying the output variable data structure. |
