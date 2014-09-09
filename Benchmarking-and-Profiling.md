@@ -31,3 +31,11 @@ As mentioned above, output variables are objects that can have sub-categories (a
 | <a name="figure-4"/><img src="http://navadmc.github.io/SpreadModel/images/benchmarking_flat_vars.png" width="100%"> |
 | :-----: |
 | Figure 4. Run time before and after simplifying the output variable data structure. |
+
+# Optimization 4: Zone Monitor
+
+A small fix to the Zone Monitor, very similar to the change to the Unit State Monitor in optimization #1. The speedup is not large but is consistent across the benchmark scenarios, bringing us to a 2×–6.5× speedup over the first benchmark from August 18.
+
+| <a name="figure-5"/><img src="http://navadmc.github.io/SpreadModel/images/benchmarking_zone_monitor.png" width="100%"> |
+| :-----: |
+| Figure 5. Run time before and after a fix to the Zone Monitor. |
