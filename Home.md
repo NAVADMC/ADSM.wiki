@@ -11,6 +11,7 @@ Please put links to the most important top level pages here:
 * [Readme to Setup a Development Environment](https://github.com/NAVADMC/SpreadModel/blob/master/README.md)
 * [David's Design Proposal](http://navadmc.github.io/SpreadModel/Design%20Brief.pdf)
     * [Font Guide](http://navadmc.github.io/SpreadModel/fontandcolorguide.pdf)
+* [[Command Line Version Installation Guide]]
 * [[Benchmarking and Profiling]]
 
 ## Creating Documentation and Testing
