@@ -1,6 +1,13 @@
-Welcome to the SpreadModel wiki!
+Welcome to the Animal Disease Spread Model wiki!
 
 Please put links to the most important top level pages here:
+# User Guide
+* [Running the sample scenario](https://github.com/NAVADMC/SpreadModel/wiki/User-Guide:-Running-the-sample-scenario)
+* [Entering a Scenario](https://github.com/NAVADMC/SpreadModel/wiki/User-Guide:-Entering-a-scenario)
+* [[Model Specification]]
 
+# Developer's Guide
+* [[ADSM Program Architecture]]
+* [Readme](https://github.com/NAVADMC/SpreadModel/blob/master/README.md)
 * [David's Design Proposal](http://navadmc.github.io/SpreadModel/Design%20Brief.pdf)
     * [Font Guide](http://navadmc.github.io/SpreadModel/fontandcolorguide.pdf)
