@@ -8,6 +8,6 @@ Please put links to the most important top level pages here:
 
 # Developer's Guide
 * [[ADSM Program Architecture]]
-* [Readme](https://github.com/NAVADMC/SpreadModel/blob/master/README.md)
+* [Readme to Setup a Development Environment](https://github.com/NAVADMC/SpreadModel/blob/master/README.md)
 * [David's Design Proposal](http://navadmc.github.io/SpreadModel/Design%20Brief.pdf)
     * [Font Guide](http://navadmc.github.io/SpreadModel/fontandcolorguide.pdf)
