@@ -39,3 +39,11 @@ A small fix to the Zone Monitor, very similar to the change to the Unit State Mo
 | <a name="figure-5"/><img src="http://navadmc.github.io/SpreadModel/images/benchmarking_zone_monitor.png" width="100%"> |
 | :-----: |
 | Figure 5. Run time before and after a fix to the Zone Monitor. |
+
+# (Non-)Optimization 5: Memoization Table
+
+In March 2010, code for a data structure called a “memoization table”, essentially a cache for spatial searches, was contributed. In its original form it was slow due to an unnecessary insertion sort and frequent re-calculation of distances. With those problems fixed, running with the memoization table is still slower than running without ([figure 6](#figure-6)). The memoization table never expires entries from its cache, so its memory use is high. This code is stored in a branch named “distance-speedup” in case we wish to re-visit it.
+
+| <a name="figure-6"/><img src="http://navadmc.github.io/SpreadModel/images/benchmarking_memoization_v3.png" width="100%"> |
+| :-----: |
+| Figure 6. Run time with and without the memoization table. |
