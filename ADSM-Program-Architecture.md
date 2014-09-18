@@ -8,8 +8,21 @@ This diagram is designed to give you an idea of the top level components at work
 * Viewer is the simplest from a code standpoint since it is a compile of Chromium Web Renderer (used by Google Chrome) in order to get all the capabilities of a browser in a way that will work consistently on every system.  
 * This diagram uses the viewer to explain the browser's role in the Django render process.  
 * Django stores templates as HTML plus a rendering DSL
- * Render uses `context` variables to post-process the template into normal HTML
- * `context` comes from `views.py` and from `context_processor.py`
-  * You can pass python strings to JavaScript using `context_processor.context['javascript_variables']` which are rendered (declared) in `base.html`
+    * Render uses `context` variables to post-process the template into normal HTML
+    * `context` comes from `views.py` and from `context_processor.py`  
+        * You can pass python strings to JavaScript using `context_processor.context['javascript_variables']` which are rendered (declared) in `base.html`
 * JavaScript and HTML both access URL end points defined in `urls.py`.  More on that below.  
+* Appearance and layout is all in `SpreadModel/static/css/spreadmodel.css` and uses [Bootstrap 3](http://getbootstrap.com).
+
+### Django Server
+* You'll want to read up on the [Django docs](https://docs.djangoproject.com/en/1.6/) and their very useful [tutorial](https://docs.djangoproject.com/en/1.6/intro/tutorial01/).  
+* The call structure goes something like this: Urls -> Views -> Models -> Forms + Templates -> Views -> HTML (rinse and repeat)
+* `urls.py` is defined in each of the Apps (ScenarioCreator, Results, Settings) and uses [Regular Expressions](https://www.jetbrains.com/pycharm/webhelp/regular-expression-syntax-reference.html) to map URLs to python view methods along with parameters
+    * At the moment, `ScenarioCreator.urls.py` is generated programmatically based on `models.py` so that any new models added automatically have urls associated with them.  This is a developer convenience and has to be interpreted prior to using `compile.py` to make a deployable.  
+* `views.py` is where the bulk of the program's business logic lives.  
+    * Views fetch the appropriate content from `models.py`, switch on logic and call the template render.
+    * These files should be thoroughly covered with unit tests.  Make new tests when you add functionality.  
+    * `new_entry`, `edit_entry` and `model_list` handle the bulk of the pages that you see in ADSM.  The rest of views is all the special cases that take a lot of logic.
+* `models.py` This file defines the database structure that stores all the input and output variables to the simulation.  
+    * These files are massive because of the detailed nature of the simulation.  Thankfully, it's also very repetitious, so most can be handled by just a couple functions in `views.py`.  
 
