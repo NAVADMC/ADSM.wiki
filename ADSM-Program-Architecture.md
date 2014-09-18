@@ -18,20 +18,40 @@ This diagram is designed to give you an idea of the top level components at work
 ### Django Server
 * You'll want to read up on the [Django docs](https://docs.djangoproject.com/en/1.6/) and their very useful [tutorial](https://docs.djangoproject.com/en/1.6/intro/tutorial01/).  
 * The call structure goes something like this: Urls -> Views -> Models -> Forms + Templates -> Views -> HTML (rinse and repeat)
+
+#### Urls
 * `urls.py` is defined in each of the Apps (ScenarioCreator, Results, Settings) and uses [Regular Expressions](https://www.jetbrains.com/pycharm/webhelp/regular-expression-syntax-reference.html) to map URLs to python view methods along with parameters
-    * At the moment, `ScenarioCreator.urls.py` is generated programmatically based on `models.py` so that any new models added automatically have urls associated with them.  This is a developer convenience and has to be interpreted prior to using `compile.py` to make a deployable.  
+    * At the moment, `ScenarioCreator.urls.py` is generated programmatically based on `models.py` so that any new models added automatically have urls associated with them.  
+    * This is a developer convenience and has to be interpreted prior to using `compile.py` to make a deployable.  
+
+#### Views
 * `views.py` is where the bulk of the program's business logic lives.  
-    * Views fetch the appropriate content from `models.py`, switch on logic and call the template render.
-    * These files should be thoroughly covered with unit tests.  Make new tests when you add functionality.  
-    * `new_entry`, `edit_entry` and `model_list` handle the bulk of the pages that you see in ADSM.  The rest of views is all the special cases that take a lot of logic.
+* Views fetch the appropriate content from `models.py`, switch on logic and call the template render.
+* These files should be thoroughly covered with unit tests.  Make new tests when you add functionality.  
+* `new_entry`, `edit_entry` and `model_list` handle the bulk of the pages that you see in ADSM.  The rest of views is all the special cases that take a lot of logic.
+* `Results.views.run_simulation` is the method that \:creates\: the C Engine simulation processes that actually do all the hard work in this program. 
+
+#### Models
 * `models.py` This file defines the database structure that stores all the input and output variables to the simulation.  
-    * These files are massive because of the detailed nature of the simulation.  Thankfully, it's also very repetitious, so most can be handled by just a couple functions in `views.py`.  
-    * Notice that `BaseModel` calls `delete_all_outputs()`.  This is important to ensure that outputs don't get paired with divergent inputs.  Warn the user of the delete wherever possible.
-    * ForeignKeys to the top level models: Scenario, Disease, Population, ControlMasterPlan are used to give the DB a hierarchical structure that is used in: deletes, comparisons, and new scenario mashups.
-    * Population has a special parser for XML import.
-    * Any non-trivial change to models.py needs a migration (see [Readme](https://github.com/NAVADMC/SpreadModel/blob/master/README.md))
-        * We used South during the development process, we may drop South if we switch to Django 1.7
-    * `models.py` in each App is the subject of `ScenarioCreator/router.py` which separates into two databases:
-        * Results and ScenarioCreator represent a "Scenario File" and are stored in `activeSession.sqlite3` or any named copy in workspace/
-        * Settings maps to the `settings.sqlite3` database and is used to persist program state like filename, process status, and user requests.  Anything that doesn't have to do with a particular scenario should go here.
+* These files are massive because of the detailed nature of the simulation.  Thankfully, it's also very repetitious, so most can be handled by just a couple functions in `views.py`.  
+* Notice that `BaseModel` calls `delete_all_outputs()`.  This is important to ensure that outputs don't get paired with divergent inputs.  Warn the user of the delete wherever possible.
+* ForeignKeys to the top level models: Scenario, Disease, Population, ControlMasterPlan are used to give the DB a hierarchical structure that is used in: deletes, comparisons, and new scenario mashups.
+* Population has a special parser for XML import.
+* Any non-trivial change to models.py needs a migration (see [Readme](https://github.com/NAVADMC/SpreadModel/blob/master/README.md))
+    * We used South during the development process, we may drop South if we switch to Django 1.7
+* `models.py` in each App is the subject of `ScenarioCreator/router.py` which separates into two databases:
+    * Results and ScenarioCreator represent a "Scenario File" and are stored in `activeSession.sqlite3` or any named copy in workspace/
+    * Settings maps to the `settings.sqlite3` database and is used to persist program state like filename, process status, and user requests.  Anything that doesn't have to do with a particular scenario should go here.
+
+#### Forms
+* `forms.py` is graciously simple.  It was originally programmatically generated by [generate_forms_with_hidden_fields_and_ForeignKeys](https://github.com/NAVADMC/SpreadModel/blob/d8a826ec241fc5ebf9aa3eb493e383752b01bbc5/development_scripts/textscrubber.py#L67).  Now, it has some more detail put in by hand
+* Forms specifies _what_ gets put into a model form.  Most importantly, you specify what fields to ignore, and what widgets to use (other than the default) for any field.  
+* There's additional layout functionality available through [Crispy Forms](http://django-crispy-forms.readthedocs.org/en/latest/).  Look to ControlProtocolForm for an example.
+    * If you are an experienced web dev you may find Crispy Forms redundant.  It won't hurt my feelings if you just use your own Bootstrap layouts.
+* One crucial thing that forms defines is the HTML attributes attached to fields.  You need these to hook your javascript behaviors.  
+    * As an example, 'visibility-context' hides if the value is false, and 'new-item-url' hooks the js to create a modal popup. 
+```python
+'disease_prevalence': AddOrSelect(attrs={'data-new-item-url': '/setup/RelationalFunction/new/',
+                                         'data-visibility-context': 'use_within_unit_prevalence'})
+```
 
