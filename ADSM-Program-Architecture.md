@@ -12,6 +12,7 @@ This diagram is designed to give you an idea of the top level components at work
     * `context` comes from `views.py` and from `context_processor.py`  
         * You can pass python strings to JavaScript using `context_processor.context['javascript_variables']` which are rendered (declared) in `base.html`
 * JavaScript and HTML both access URL end points defined in `urls.py`.  More on that below.  
+    * Javascript is in `SpreadModel/static/js`.  Code that should be loaded in all cases is in `spreadmodel.js`.  Page specific code is in it's own file and called from templates.  
 * Appearance and layout is all in `SpreadModel/static/css/spreadmodel.css` and uses [Bootstrap 3](http://getbootstrap.com).
 
 ### Django Server
@@ -25,4 +26,12 @@ This diagram is designed to give you an idea of the top level components at work
     * `new_entry`, `edit_entry` and `model_list` handle the bulk of the pages that you see in ADSM.  The rest of views is all the special cases that take a lot of logic.
 * `models.py` This file defines the database structure that stores all the input and output variables to the simulation.  
     * These files are massive because of the detailed nature of the simulation.  Thankfully, it's also very repetitious, so most can be handled by just a couple functions in `views.py`.  
+    * Notice that `BaseModel` calls `delete_all_outputs()`.  This is important to ensure that outputs don't get paired with divergent inputs.  Warn the user of the delete wherever possible.
+    * ForeignKeys to the top level models: Scenario, Disease, Population, ControlMasterPlan are used to give the DB a hierarchical structure that is used in: deletes, comparisons, and new scenario mashups.
+    * Population has a special parser for XML import.
+    * Any non-trivial change to models.py needs a migration (see [Readme](https://github.com/NAVADMC/SpreadModel/blob/master/README.md))
+        * We used South during the development process, we may drop South if we switch to Django 1.7
+    * `models.py` in each App is the subject of `ScenarioCreator/router.py` which separates into two databases:
+        * Results and ScenarioCreator represent a "Scenario File" and are stored in `activeSession.sqlite3` or any named copy in workspace/
+        * Settings maps to the `settings.sqlite3` database and is used to persist program state like filename, process status, and user requests.  Anything that doesn't have to do with a particular scenario should go here.
 
