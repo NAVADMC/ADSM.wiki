@@ -55,3 +55,17 @@ This diagram is designed to give you an idea of the top level components at work
                                          'data-visibility-context': 'use_within_unit_prevalence'})
 ```
 
+### C Engine
+* From the perspective of the Django server, the C Engine is a black box that accepts a DB input and creates stdout text output.  This is by design because the C Engine can also run as an independent command line program.  
+* C Engine has its own internal sqlite3 parser to read in the entries from `ScenarioCreator.models` and start a simulation.  
+* When the user selects the "Run Simulation" button it routes to `Results.views.run_simulation`
+    * From there it creates a number of python Threads to spawn and watch 1 C Engine Process a piece.
+    * `simulation_process()` watches the lines streaming off of its C Engine process and adds new database entries each day.  Only the Python modifies the database through Django at this phase.
+    * On the last day, the C Engine opens a write connection and populates a series of UnitStat entries with summary information.  
+        * Note that we've run into a number of concurrency issues at this step.  
+* `Results.output_parser.parse_daily_strings()` is used every simulation day to create a series of `Results.models` instances.  
+    * `DailyControls` contains everything that is only once per day.  
+    * `DailyByZone`, `DailyByZoneAndProductionType` and `DailyByProductionType` have several copies output each day to match the objects to which they refer.  3 entries for 3 zones etc.
+    * `Results.models.py` is nothing but a capture structure defined experimentally by the output from the C Engine.  Modify as necessary
+        * Currently, `Results.output_grammar.grammars` holds the best understanding of the C Engine output.  
+        * This was determined experimentally in [IPython Notebook](http://ipython.org/notebook.html) using [Output_Tables.ipynb](https://github.com/NAVADMC/SpreadModel/blob/master/development_scripts/Output_Tables.py) (the .py version is more readable if you don't have [IPython Notebook installed](https://store.continuum.io/cshop/anaconda/)).
