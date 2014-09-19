@@ -182,7 +182,7 @@ it means that DOS/Windows style _line endings_ have been introduced into the fil
 Because pkg-config is not present on this system, the configure script will need help to find all of the GLib header files. Type the command
 
 ```
-./configure GLIB_CFLAGS='-I/usr/local/include/glib-2.0 -I/usr/local/lib/glib-2.0/include'
+./configure --disable-debug GLIB_CFLAGS='-I/usr/local/include/glib-2.0 -I/usr/local/lib/glib-2.0/include'
 ```
 
 If this step fails with an error message like
