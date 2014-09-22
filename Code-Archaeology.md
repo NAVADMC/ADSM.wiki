@@ -7,5 +7,6 @@ The [GitHub Issues](https://github.com/NAVADMC/SpreadModel/issues?q=is%3Aissue+i
 * Include Issue numbers (e.g. #236) in all of your commits.  It's a rare commit that isn't for an Issue
 * Make Issues for everything: discussions, bugs, planned feature, meeting notes that actually result in action items.
 * Reference related commit numbers e.g. "Related to #37, depdends on #211" in your issue descriptions.  GitHub will create backtrack links as well.  It's very nice.
+* [Close your Issues from a commit message](https://help.github.com/articles/closing-issues-via-commit-messages).  If you need an explanatory paragraph at the end, leave a comment on the Issue as well.  This is necessary about 1/5 of the time.  Commit messages are really designed to be one line sentences.
 
 If you do all these things, every line of code links to a commit, which links to an issue, which contains a discussion of what is changing and why, which links to a series of commits, which show you the total diff of code that had to change to make that happen.  It's like having a photographic memory that you can share.  Because git history is so informative, I recommend using an IDE like [PyCharm](http://www.jetbrains.com/pycharm/webhelp/viewing-changes-history-for-a-file-or-selection.html) that can "Show Git History for Selection" in your code.
