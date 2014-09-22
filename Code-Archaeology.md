@@ -4,7 +4,7 @@ The [GitHub Issues](https://github.com/NAVADMC/SpreadModel/issues?q=is%3Aissue+i
 
 ## GitHub Etiquette
 * Informative commit messages should be complete sentences listing the important parts that changed.
-* Include #236 Issue numbers in all of your commits.  It's a rare commit that isn't for an Issue
+* Include Issue numbers (e.g. #236) in all of your commits.  It's a rare commit that isn't for an Issue
 * Make Issues for everything: discussions, bugs, planned feature, meeting notes that actually result in action items.
 * Reference related commit numbers e.g. "Related to #37, depdends on #211" in your issue descriptions.  GitHub will create backtrack links as well.  It's very nice.
 
