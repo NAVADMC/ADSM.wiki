@@ -47,3 +47,11 @@ In March 2010, code for a data structure called a “memoization table”, essen
 | <a name="figure-6"/><img src="http://navadmc.github.io/SpreadModel/images/benchmarking_memoization_v3.png" width="100%"> |
 | :-----: |
 | Figure 6. Run time with and without the memoization table. |
+
+# Optimization 6: Rearrange Desired Contacts Array
+
+Profiling showed the program spends a lot of time on contact spread. That code uses an array of desired contacts, which is filled in with potential recipients during a scan over units near the source of infection. That array was re-arranged to make it faster to identify and discard units that _cannot_ be recipients. [Figure 7](#figure-7) shows that in two benchmark scenarios, this change either has no effect or produces a very small speedup. But the benchmark scenario that is heaviest on contact spread shows a large improvement.
+
+| <a name="figure-7"/><img src="http://navadmc.github.io/SpreadModel/images/benchmarking_rearrange_contact_array.png" width="100%"> |
+| :-----: |
+| Figure 7. Run time before and after rearranging the desired contacts array. |
