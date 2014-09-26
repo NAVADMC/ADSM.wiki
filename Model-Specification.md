@@ -565,7 +565,7 @@ If a unit is marked for vaccination but cannot be vaccinated immediately, it goe
 
 For a unit to receive multiple vaccinations, vaccination of that individual unit must be triggered multiple times (see section [Minimum time between vaccinations](#minimum-time-between-vaccinations)). It is not currently possible to schedule revaccination of units without an additional trigger.
 
-**Vaccination program parameters**  
+<a name="vaccination-parameters"/>**Vaccination program parameters**  
 **_Global parameters (applied to all production types):_**
 
 * number of detected units before vaccination begins (see section [Initiation of a vaccination program](#initiation-of-a-vaccination-program))
