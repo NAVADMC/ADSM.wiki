@@ -55,3 +55,11 @@ Profiling showed the program spends a lot of time on contact spread. That code u
 | <a name="figure-7"/><img src="http://navadmc.github.io/SpreadModel/images/benchmarking_rearrange_contact_array.png" width="100%"> |
 | :-----: |
 | Figure 7. Run time before and after rearranging the desired contacts array. |
+
+# Optimization 7: Shorter Loops
+
+There were more opportunities to shorten loops by making better use of the information in the infectious_units hash table and in the Unit State Change events. This produced a modest speedup in all three benchmark scenarios ([figure 8](#figure-8)).
+
+| <a name="figure-8"/><img src="http://navadmc.github.io/SpreadModel/images/benchmarking_shorter_loops.png" width="100%"> |
+| :-----: |
+| Figure 8. Run time before and after shortening some loops. |
