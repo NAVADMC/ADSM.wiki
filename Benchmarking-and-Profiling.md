@@ -63,3 +63,7 @@ There were more opportunities to shorten loops by making better use of the infor
 | <a name="figure-8"/><img src="http://navadmc.github.io/SpreadModel/images/benchmarking_shorter_loops.png" width="100%"> |
 | :-----: |
 | Figure 8. Run time before and after shortening some loops. |
+
+***
+
+Overall change in throughput since first benchmark: 390%–720%.
