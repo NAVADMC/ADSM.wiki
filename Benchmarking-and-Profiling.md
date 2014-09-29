@@ -58,7 +58,7 @@ Profiling showed the program spends a lot of time on contact spread. That code u
 
 # Optimization 7: Shorter Loops
 
-There were more opportunities to shorten loops by making better use of the information in the infectious_units hash table and in the Unit State Change events. This produced a modest speedup in all three benchmark scenarios ([figure 8](#figure-8)).
+There were more opportunities to shorten loops by making better use of the information in the infectious_units hash table and in the Unit State Change events (commits [e19d80e](https://github.com/NAVADMC/SpreadModel/commit/e19d80eac3e65147098298fcc4db4c0ba27160db), [89d6ff9](https://github.com/NAVADMC/SpreadModel/commit/89d6ff9eac03224ff1bc85bc2c4f9cb528c64fc5), [b0094a5](https://github.com/NAVADMC/SpreadModel/commit/b0094a595e89b75e35abbddb354e88bf6de6f0af), and [92c4b90](https://github.com/NAVADMC/SpreadModel/commit/92c4b90fb24de8b95cbf4cca167f61dd6baca0f1)). This produced a modest speedup in all three benchmark scenarios ([figure 8](#figure-8)).
 
 | <a name="figure-8"/><img src="http://navadmc.github.io/SpreadModel/images/benchmarking_shorter_loops.png" width="100%"> |
 | :-----: |
