@@ -64,6 +64,14 @@ There were more opportunities to shorten loops by making better use of the infor
 | :-----: |
 | Figure 8. Run time before and after shortening some loops. |
 
+# Optimization 8: Inlining in Contact Spread Module
+
+Some minor inlining in the contact spread module (commit [adcd882](https://github.com/NAVADMC/SpreadModel/commit/adcd8828e6a287ab3c9ca8dd9f11bbe211562a37)) produces a noticeable speedup in the benchmark scenario that is heaviest on contact spread ([figure 9](#figure-9)).
+
+| <a name="figure-9"/><img src="http://navadmc.github.io/SpreadModel/images/benchmarking_inlining.png" width="100%"> |
+| :-----: |
+| Figure 9. Run time before and after inlining some functions in the contact spread module. |
+
 ***
 
-Overall change in throughput since first benchmark: 390%–720%.
+Overall change in throughput since first benchmark: 475%–760%.
