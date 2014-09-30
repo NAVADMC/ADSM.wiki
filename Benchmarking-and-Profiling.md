@@ -74,4 +74,4 @@ Some minor inlining in the contact spread module (commit [adcd882](https://githu
 
 ***
 
-Overall change in throughput since first benchmark: 475%–760%.
+<a name="latest"/>Overall change in throughput since first benchmark: 475%–760%.
