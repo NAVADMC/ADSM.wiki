@@ -75,3 +75,5 @@ Some minor inlining in the contact spread module (commit [adcd882](https://githu
 ***
 
 <a name="latest"/>Overall change in throughput since first benchmark: 475%–760%.
+
+**How these numbers are generated**: Because these runs are done on a shared cluster, we cannot assume that results generated on different machines, or at different times, are comparable. For each plot that superimposes a runtime distribution for a version A and a version B, the runs are done on the same machine, and they are interleaved (one iteration with version A, one iteration with version B, ...) so that a speedup or slowdown of the machine will not disproportionately affect the results for one version.
