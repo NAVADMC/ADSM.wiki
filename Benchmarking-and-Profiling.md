@@ -72,8 +72,33 @@ Some minor inlining in the contact spread module (commit [adcd882](https://githu
 | :-----: |
 | Figure 9. Run time before and after inlining some functions in the contact spread module. |
 
+# Optimization 9: Short-Distance Contacts Fix
+
+This change and the next one need a brief review of how contact spread works. The [rules for contact spread](https://github.com/NAVADMC/SpreadModel/wiki/Model-Specification#direct-contact-spread) say that the simulator should:
+
+1. choose a desired distance for the contact.
+2. choose the potential recipient whose distance from the source best matches the desired distance.
+
+[Figure 10](#figure-10) illustrates this. The red X is the source of infection. The dotted black circle is the desired distance for the contact. The blue X’s are potential recipients. The blue X inside the green circle would be chosen.
+
+| <a name="figure-10"/><img src="http://navadmc.github.io/SpreadModel/images/2x_circle.svg" width="100%"> |
+| :-----: |
+| Figure 10. Choosing a recipient for contact spread. |
+
+The green circle’s radius is twice that of the dotted black circle; _if_ there is a potential recipient inside the green circle, then it is a better match based on distance than _any_ potential recipient outside the green circle. However, if there was no potential recipient inside the green circle, the contact would go all the way out to the other blue X. There is no upper limit on contact distance.
+
+In the simulator code, scanning the green circle is generally a fast operation (it can make use of the spatial index), while falling back on a scan outside the circle is a slower operation.
+
+Benchmark scenario “I” was showing a high number of fallback scans. The cause was some parameters that were set to produce very short-distance contacts; for those contacts, the green circle was so small that there were no, or very few, neighbors inside the circle.
+
+The simulator now estimates the population density and sets a minimum radius for the green circle (commit [bfffc96](https://github.com/NAVADMC/SpreadModel/commit/bfffc96c72b23272b478d503aa7ac54ea36dd6d5)). Experimentally, a circle that is expected to contain 3 dozen neighbors seems to be a good choice. This change  produces a small speedup in Scenario “I” but does not affect the other benchmark scenarios ([figure 11](#figure-11)).
+
+| <a name="figure-11"/><img src="http://navadmc.github.io/SpreadModel/images/benchmarking_short_distance_fix.png" width="100%"> |
+| :-----: |
+| Figure 11. Run time before and after a fix for short-distance contacts. |
+
 ***
 
-<a name="latest"/>Overall change in throughput since first benchmark: 475%–760%.
+<a name="latest"/>Overall change in throughput since first benchmark: 480%–780%.
 
 **How these numbers are generated**: Because these runs are done on a shared cluster, we cannot assume that results generated on different machines, or at different times, are comparable. For each plot that superimposes a runtime distribution for a version A and a version B, the runs are done on the same machine, and they are interleaved (one iteration with version A, one iteration with version B, ...) so that a speedup or slowdown of the machine will not disproportionately affect the results for one version.
