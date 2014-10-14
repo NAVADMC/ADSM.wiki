@@ -69,5 +69,15 @@ This diagram is designed to give you an idea of the top level components at work
     * `Results.models.py` is nothing but a capture structure defined experimentally by the output from the C Engine.  Modify as necessary
         * Currently, `Results.output_grammar.grammars` holds the best understanding of the C Engine output.  
         * This was determined experimentally in [IPython Notebook](http://ipython.org/notebook.html) using [Output_Tables.ipynb](https://github.com/NAVADMC/SpreadModel/blob/master/development_scripts/Output_Tables.py) (the .py version is more readable if you don't have [IPython Notebook installed](https://store.continuum.io/cshop/anaconda/)).
+* The C Engine code contains built-in documentation in the format expected by [Doxygen](http://doxygen.org/). Navigate to the `CEngine` folder of the source, run the command `doxygen`, then open `/doc/html/index.html` in a browser. The main points from the documentation:
+    * The simulator is made up of a number of largely independent modules.  A module may
+        * encapsulate knowledge (e.g., how long the incubating period lasts)
+        * simulate a biological process (e.g., disease spread by airborne virus)
+        * simulate one rule in a response policy (e.g., “when an infected unit is detected, establish a zone around it”)
+        * monitor, count, bookkeep.
+    * Which modules are instantiated depends on the input parameters.
+    * When a module takes any interesting action, it publishes an event. Other modules may subscribe to these events. (Following the [Publish-Subscribe Pattern](http://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern).)
+    * The main loop simply creates “New Day” events until one of the simulation’s stop conditions is met.
+    
 
 For Further Information, please read [[Code Archaeology]].
