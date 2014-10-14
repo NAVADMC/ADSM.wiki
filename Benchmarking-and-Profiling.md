@@ -97,8 +97,22 @@ The simulator now estimates the population density and sets a minimum radius for
 | :-----: |
 | Figure 11. Run time before and after a fix for short-distance contacts. |
 
+# Optimization 10: Rare High Incoming Types
+
+After optimization #9 the benchmark scenarios were still showing a high number of fallback scans.
+
+Sorting these by occurrences by _recipient type_ revealed that the cause was contacts going to what could be called “rare high incoming” types. Because they are rare, the simulator will often fail to find one inside the green circle; because they have a high incoming rate, there will be a high performance penalty for frequent fallback scans.
+
+The simulator now calculates a rarity score (0-2) and an incoming rate score (0-2) for each type. These are multiplied together and any type where the product is ≥3 is designated a rare high incoming type. These are treated as a special case for generation of direct and indirect contacts (commit [006af27](https://github.com/NAVADMC/SpreadModel/commit/006af27c4f8e7e1b92ce3a5a5828bead505246be)).
+
+This change produces a speedup in all three benchmark scenarios, most noticeably for the one that is heaviest on contact spread ([figure 12](#figure-12)). The scoring system that is used to designate rare high incoming types could potentially be tuned for improved results.
+
+| <a name="figure-12"/><img src="http://navadmc.github.io/SpreadModel/images/benchmarking_rare_high_incoming.png" width="100%"> |
+| :-----: |
+| Figure 12. Run time before and after treating rare high incoming types as a special case. |
+
 ***
 
-<a name="latest"/>Overall change in throughput since first benchmark: 480%–780%.
+<a name="latest"/>Overall change in throughput since first benchmark: 520%–1230%.
 
 **How these numbers are generated**: Because these runs are done on a shared cluster, we cannot assume that results generated on different machines, or at different times, are comparable. For each plot that superimposes a runtime distribution for a version A and a version B, the runs are done on the same machine, and they are interleaved (one iteration with version A, one iteration with version B, ...) so that a speedup or slowdown of the machine will not disproportionately affect the results for one version.
