@@ -1,6 +1,6 @@
 ADSM is supplied with a sample scenario, which includes an fake population and parameters for a fictitious disease.  To view and run this sample scenario, start the ADSM application, click the Open button, select SampleScenario.sqlite3.  To make a copy of the Sample Scenario under a new name simply change the scenario name in the header.
 
-[[Rename Scenario Screenshot]]  
+![Rename Scenario Screenshot](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/rename_scenario.png) 
 
 
 ## The starting population
@@ -30,12 +30,15 @@ Once all iterations of the simulation is completed, ADSM will computer a new map
 
 ![Final Population Map](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/zoomed_population.png)
 
-__Old NAADSM Text__
 
-The Tabular view tab in this window shows the number of herds that were infected, the number of herds that were detected, the number of animals in infected and detected herds, and the numbers of herds and animals destroyed or vaccinated.  Additionally, the Graphical view tab shows two epidemic curves: the “actual” epidemic curve displays the number of units infected on each day of a simulation, while the “apparent” epidemic curve shows the number of infected units that are detected on each day.  
+## Results Details
 
-xx screen shot4 Epidemic curves showing the number of infected (“actual”) and detected (“apparent”) herds on each day of a single simulated outbreak.
+To dig into the details, one can visit each of the sections in the Results Navigation Panel.  ADSM reports on over 300 variables, broken down by Production Type, Zone, both Zone and Production Type, or reported Daily.  Production Type has the most information and filtered subsections (Exposures, Infections, etc) are listed in the Navigation Panel.  
 
-To see how the numbers of herds in the various disease stages changed over the course of the iteration, select Output windows Daily unit status for 1 iteration.  A graph will be displayed. Several other selections are available on the Output windows menu.  
+![Tabular View of Results](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/results_table.png)
 
-xx screen shot5 Chart of the number of herds in the various disease stages over the course of an iteration.
+The distribution of outcomes for all iterations on every day is represented as a 2D Histogram.  This screenshot shows the outcome over 1,000 iterations for statistical significance (and because these graphs look more interesting).  The 2D Histogram is equivalent to 1,000 line graphs piled into 1 graph.  The color at any point represents the number of lines that overlap at that point.  White to yellow color represents the common outcomes >10% while red to black are the outliers.  Keep in mind that these graphs give a lot of screen real estate to outliers.  The boxplots show that the mean is less than 10 while the outliers can reach 150 Exposures in a single day.   
+
+To dig deeper, browse through the links for more specific statistics e.g. "Exposure Animals - Direct Contact".  The first column (All) shows the distribution of all outcomes.  The remaining columns allow users to look at a sampling of specific iterations.  When only one iteration is being shown, ADSM shows the results as a normal line graph and further breaks the results down by Production Type.
+
+![Example Line Graph](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/line_graph.png)
