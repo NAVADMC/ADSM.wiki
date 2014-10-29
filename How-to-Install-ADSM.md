@@ -1,3 +1,5 @@
+_This is the development version of the installation guide.  It will need to be updated with the correct exe name, and instructions changed if we decide to use a self extracting executable._
+
 # Windows 7
 
 Download the Compressed Folder of ADSM by clicking on the link below:
@@ -8,9 +10,28 @@ Be advised this is a very large file >500MB and it will probably take at least 1
 
 Once the download is finished, open your download folder.  Finding your download folder is browser specific, but Windows 7 defaults to the User folder called "Downloads" which is listed in the sidebar of File Explorer.
 
-[[File_Explorer_Downloads]]
+[[file_explorer_downloads.png]]
 
+### Chrome Download
+[[chrome_download.png]]
 
+### Internet Explorer Download
+[[ie_download.png]]
 
+Once you've opened up your download folder, find the file SpreadModel.zip and move it to the location you want to install ADSM.  Your Dekstop or Documents folders are easy locations to choose.
+
+[[drag_to_desktop.png]]
+
+Right click on the zip file and select "Extract All..." from the mouse menu.  
+
+[[extract_all.png]]
+
+Windows will bring up an Extract Compressed (Zipped) Folders window.  The default settings look like this and work well in this case, so just click the "Extract" Button.  
+
+[[extract_all_prompt.png]]
+
+Windows will decompress a very large folder (approximately 1.5GB).  This process took 18 minutes on my computer.  Make sure you have sufficient disk space on the hard drive you are putting ADSM on.
+
+Now you have a folder with everything you need installed on your computer.  Run (double click) SpreadModel.exe inside of the new SpreadModel folder and it will launch the program.  
 
 
