@@ -32,5 +32,18 @@ Windows will bring up an Extract Compressed (Zipped) Folders window.  The defaul
 
 Windows will decompress a very large folder (approximately 1.5GB).  This process took 18 minutes on my computer.  Make sure you have sufficient disk space on the hard drive you are putting ADSM on.
 
+![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/run_exe.png)
+
 Now you have a folder with everything you need installed on your computer.  Run (double click) SpreadModel.exe inside of the new SpreadModel folder and it will launch the program.  
+
+![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/dos_prompt.png)
+
+The first thing to open will be the terminal.  This is the server that hosts ADSM and can usually be ignored, just don't close it.  
+
+![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/adsm_home.png)
+
+Finally, the main window will open up on the ADSM home screen and you can begin creating your scenario.
+
+Further reading: [[User Guide: Running the sample scenario]]
+
 
