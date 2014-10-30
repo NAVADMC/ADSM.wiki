@@ -1,7 +1,4 @@
 See [Verification](#verification)  
-See [[Lexicon-of-Disease-Spread-Modelling-terms#verification]]  
-See [[Lexicon of Disease Spread Modelling terms#verification]]  
-See [Verification](https://github.com/NAVADMC/SpreadModel/wiki/Lexicon-of-Disease-Spread-Modelling-terms#verification)  
 
 _This is a copy of the technical publication "Lexicon of disease spread modelling terms" originally published in Rev. sci. tech. Off. int. Epiz., 2011, 30(2), 547-554.  It is provided here for convenient use in the Animal Disease Spread Model program under fair use._
 
