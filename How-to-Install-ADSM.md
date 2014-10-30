@@ -12,11 +12,12 @@ Once the download is finished, open your download folder.  Finding your download
 
 ![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/file_explorer_downloads.png)
 
-### Chrome Download
+#### Chrome Download
 ![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/chrome_download.png)
 
-### Internet Explorer Download
+#### Internet Explorer Download
 ![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/ie_download.png)
+_In Internet Explorer, when you click the download link, a prompt will come up.  Select "Save" or "Save As", do not use the "Open" option.  When the file has finished downloading, an orange bar shows up at the bottom with a "Open Folder".  Use this to get to the zip file._
 
 Once you've opened up your download folder, find the file SpreadModel.zip and move it to the location you want to install ADSM.  Your Dekstop or Documents folders are easy locations to choose.
 
@@ -35,6 +36,10 @@ Windows will decompress a very large folder (approximately 1.5GB).  This process
 ![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/run_exe.png)
 
 Now you have a folder with everything you need installed on your computer.  Run (double click) SpreadModel.exe inside of the new SpreadModel folder and it will launch the program.  
+
+![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/firewall_warning.png)
+
+On some machines, a Windows Firewall prompt will appear.  Make sure to click "Allow Access".  
 
 ![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/dos_prompt.png)
 
