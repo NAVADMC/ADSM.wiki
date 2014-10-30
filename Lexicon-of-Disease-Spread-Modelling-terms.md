@@ -21,3 +21,42 @@ policy-makers), and modellers. Development of a lexicon of disease spread
 modelling terms can help support clear communication and collaboration
 between all players.
 
+### Actual epidemic curve
+A graph plotting the ‘true’ or ‘actual’ number of new cases
+per unit time. See also apparent epidemic curve;
+epidemic curve(5).
+
+### Adequate contact 
+A contact between individuals that would lead to the
+transmission of disease if one individual is infectious and
+the other is susceptible (9). See also effective contact.
+
+### Airborne transmission
+The distribution of microbial aerosols consisting partially
+or completely of microorganisms which can be drawn into
+lung alveoli. This type of transmission includes
+transmission by droplet nuclei and dust (6). See also direct
+transmission; indirect transmission; transmission.
+
+### Apparent epidemic curve
+A graph plotting the number of newly ‘detected’ cases per
+unit time (5). The number of ‘detected’ cases may be fewer
+than the number of ‘actual’ cases when detection is
+imperfect. See also  actual epidemic curve;  epidemic
+curve.
+
+### Assumption
+Unknown or uncharacterised information used in the
+model that is thought to be true. Models are typically based
+on assumptions that help simplify aspects of the system
+being modelled. It is recommended that all assumptions be
+explicitly stated and constantly re-assessed. ‘Hidden
+assumptions’ that could possibly impact the model
+outcome should also be described. If the assumptions used
+are incorrect, then output from the model is suspect (9).
+
+### AusSpread
+The stochastic, spatial, state transition disease spread
+model that has been developed by the Australian Government Department of Agriculture, Fisheries, and
+Forestry to support exotic disease preparedness in
+Australia (3).
