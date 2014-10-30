@@ -13,7 +13,7 @@ Once the download is finished, open your download folder.  Finding your download
 ![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/file_explorer_downloads.png)
 
 #### Chrome Download
-![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/chrome_download.png)
+![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/chrome_download.png)  
 _Chrome has a small arrow next to each file that brings up a file menu.  Select "Show in Folder"._
 
 #### Internet Explorer Download
