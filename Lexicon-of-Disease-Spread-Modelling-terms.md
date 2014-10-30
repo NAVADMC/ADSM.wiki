@@ -1,4 +1,4 @@
-See [[#verification]]  
+See [Verification](#verification)  
 See [[Lexicon-of-Disease-Spread-Modelling-terms#verification]]  
 See [[Lexicon of Disease Spread Modelling terms#verification]]  
 See [Verification](https://github.com/NAVADMC/SpreadModel/wiki/Lexicon-of-Disease-Spread-Modelling-terms#verification)  
