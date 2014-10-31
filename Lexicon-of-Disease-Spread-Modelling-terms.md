@@ -433,7 +433,7 @@ of possible outcomes and the probability of any particular
 outcome (13). See also[deterministic models](#deterministic-models).
 
 ### [Subclinically infectious](#subclinically-infectious)
-A [disease state](#disease-state) in which there is an absenceof clinical signs
+A [disease state](#disease-state) in which there is an absence of clinical signs
 but in which disease agent is being shed (5).
 
 ### [Susceptible](#susceptible)
