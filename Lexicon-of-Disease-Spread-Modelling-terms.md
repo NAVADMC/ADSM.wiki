@@ -57,7 +57,8 @@ model that has been developed by the Australian Government Department of Agricul
 Forestry to support exotic disease preparedness in
 Australia (3).
 
-### Backward trace (Syn. [Trace back](#trace-back), [Trace-in](#trace-in))
+### Backward trace 
+_Synonyms: [Trace back](#trace-back), [Trace-in](#trace-in)_
 To track or identify movements of animals, personnel,
 vehicles, or equipment (i.e. direct and/or [indirect contact](#indirect-contact)s)
 to a detected, infected [premises](#premises) for the purposes of
@@ -157,7 +158,8 @@ purposes of identifying the potential spread of infection
 (13). See also [backward trace](#backward-trace); [tracing](#tracing).
 
 
-### Immune (Syn. Recovered)
+### Immune 
+_Synonyms: Recovered_
 A [disease state](#disease-state) characterised by the absence of clinical signs
 and termination of agent shedding. See also [natural immunity](#natural-immunity);
 [vaccine immunity](#vaccine-immunity).
@@ -192,7 +194,8 @@ A [disease state](#disease-state) characterised by the shedding of disease
 agents with or without the presence of clinical signs. See
 also clinically infectious; [subclinically infectious](#subclinically-infectious).
 
-### Input parameter (Syn. Model input, Parameter)
+### Input parameter 
+_Synonyms: Model input, Parameter_
 Values, sometimes in the form of distributions, that are
 used in models to represent a component of the processes
 or events being modelled. Common examples of animal
@@ -242,19 +245,22 @@ important source of information when data are needed but
 not readily available through other sources (12).
 
 
-### Face validity (Syn. Conceptual validity)
+### Face validity 
+_Synonyms: Conceptual validity_
 The process of determining if the interrelationships of the
 real system are adequately represented by the model and if
 the model outcomes make biological sense (11, 7). See also
 [validation](#validation).
 
-### Forward trace (Syn. Trace forward, Trace-out) 
+### Forward trace 
+_Synonyms: Trace forward, Trace-out_ 
 To track or identify the movements of animals, personnel,
 vehicles, or equipment (i.e. direct and/or [indirect contact](#indirect-contact)s)
 Massey University EpiCentre. Further information is
 available at: www.interspreadplus.com.
 
-### Iteration (Syn. Realisation, Run)
+### Iteration 
+_Synonyms: Realisation, Run_
 The process of achieving results through the successive
 repetition of a sequence of steps (1).
 
@@ -393,7 +399,8 @@ Members of the population exist within one of three
 the model is named, and transition from one [disease state](#disease-state)
 to the next (8, 12).
 
-### Stability (Syn. Model stability)
+### Stability 
+_Synonyms: Model stability_
 The reliability of a model, i.e. the consistency with which
 it is free of errors, especially those affecting model accuracy
 and results (7).
