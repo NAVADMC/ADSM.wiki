@@ -1,4 +1,4 @@
-_This is a copy of the technical publication "Lexicon of disease spread modelling terms" originally published in Rev. sci. tech. Off. int. Epiz., 2011, 30(2), 547-554. It is provided here for convenient use in the Animal Disease Spread Model program under fair use.  Formatting has been modified to fit the wiki format._
+_This document is based on a copy of the technical publication "Lexicon of disease spread modelling terms" originally published in Rev. sci. tech. Off. int. Epiz., 2011, 30(2), 547-554. It is provided here for convenient use in the Animal Disease Spread Model program under fair use.  Formatting has been modified to fit the wiki format. ADSM specific entries have been added._
 
 __K. Patyk(1), C. Caraguel(2), C. Kristensen(1)& K. Forde-Folle(1)__  
 _(1) United States Department of Agriculture, Animal and Plant Health Inspection Service, Veterinary Services,
@@ -26,6 +26,13 @@ between all players.
 A contact between individuals that would lead to the
 transmission of disease if one individual is infectious and
 the other is [susceptible](#susceptible) (9). See also [effective contact](#effective-contact).
+
+### [ADSM](#adsm)  
+_Synonyms: Animal Disease Spread Model_
+The current development fork of [NAADSM](#naadsm) being developed through the USDA
+as a group effort between the United States and Canada.  ADSM has an updated User
+Interface based on web technology and can be used as a server to run many iterations
+in parallel.
 
 ### [Airborne transmission](#airborne-transmission)
 The distribution of microbial aerosols consisting partially
