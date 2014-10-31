@@ -28,7 +28,7 @@ transmission of disease if one individual is infectious and
 the other is [susceptible](#susceptible) (9). See also [effective contact](#effective-contact).
 
 ### [ADSM](#adsm)  
-_Synonyms: Animal Disease Spread Model_
+_Synonyms: Animal Disease Spread Model_  
 The current development fork of [NAADSM](#naadsm) being developed through the USDA
 as a group effort between the United States and Canada.  ADSM has an updated User
 Interface based on web technology and can be used as a server to run many iterations
@@ -137,6 +137,9 @@ The transfer of a disease agent by direct or close contact
 (14). See also [airborne transmission](#airborne-transmission);
 [indirect transmission](#indirect-transmission);
 [transmission](#transmission).
+
+### [Disease progression](#disease-progression)
+_Definition needed_
 
 ### [Disease spread models](#disease-spread-models)
 Models that incorporate epidemiological principles to
@@ -326,6 +329,9 @@ exposure to the pathogen) (5, 6). See also [immune](#immune);
 ### [Parameter](#parameter)
 See [input parameter](#input-parameter).
 
+### [Population](#population)
+_Definition needed_
+
 ### [Prediction interval](#prediction-interval)
 The range in which an observation is expected to exist with
 a specified probability based upon past observations (2).
@@ -361,6 +367,9 @@ in infection, given exposure of a [susceptible](#susceptible) individual to
 an infectious source. The [probability of infection](#probability-of-infection) will vary
 depending on the disease agent, the host, and the
 environment.
+
+### [Production type](#production-type)
+_Definition needed_
 
 ### [Realisation](#realisation)
 See [iteration](#iteration).
@@ -487,6 +496,9 @@ applied when there is an equal probability of values
 occurring between the minimum and maximum (15). See
 also [probability density function](#probability-density-function).
 
+### [Unit](#unit)
+_Definition needed_
+
 ### [Vaccine immune](#vaccine-immune)
 A state in which herds or flocks are immune due to
 vaccination (4). See also [immune](#immune); [natural immunity](#natural-immunity).
@@ -521,6 +533,9 @@ probability of occurrence changes over time (15). See also
 The average daily prevalence of infectious (subclinically
 and clinically infectious) individuals within infected herds,
 flocks or pens. See also [clinically infectious](#clinically-infectious); [subclinically infectious](#subclinically-infectious).
+
+### [Zone](#zone)
+_Definition needed_
 
 ## Acknowledgements
 The authors gratefully acknowledge Barbara Corso, Emery
