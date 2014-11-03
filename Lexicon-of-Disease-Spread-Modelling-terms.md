@@ -265,7 +265,7 @@ the model outcomes make biological sense (11, 7). See also
 [validation](#validation).
 
 ### [Forward trace](#forward-trace) 
-_Synonyms: Trace forward, Trace-out_ 
+_Synonyms: Trace forward, Trace-out_  
 To track or identify the movements of animals, personnel,
 vehicles, or equipment (i.e. direct and/or [indirect contact](#indirect-contact)s)
 Massey University EpiCentre. Further information is
@@ -448,7 +448,7 @@ Statistical methods (i.e. goodness of fit tests) are often used
 to select [theoretical distribution](#theoretical-distribution)s which best fit the
 observed data. See also [empirical distribution](#empirical-distribution).
 
-### [Traceback](#traceback)
+### [Trace-back](#trace-back)
 See [backward trace](#backward-trace).
 
 ### [Trace-in](#trace-in)
