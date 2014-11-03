@@ -168,6 +168,56 @@ from detected, infected [premises](#premises) to other [premises](#premises) for
 purposes of identifying the potential spread of infection
 (13). See also [backward trace](#backward-trace); [tracing](#tracing).
 
+### [Distribution fitting](#distribution-fitting)
+A procedure used to select a [theoretical distribution](#theoretical-distribution) which
+best describes empirical data within a sample dataset (15).
+
+### [Effective contact](#effective-contact)
+A contact between an infectious individual and a
+[susceptible](#susceptible) individual that leads to disease transmission
+(9). See also [adequate contact](#adequate-contact).
+
+### [Empirical distribution](#empirical-distribution)
+A summary of the frequencies of each observed value or
+range of observed values within a sample dataset. Data
+points are directly applied to define an empirical
+distribution. [Empirical distribution](#empirical-distribution)s may be used in
+modelling when the available data are not amenable to
+fitting of theoretical [probability density function](#probability-density-function)s. See also
+[probability density function](#probability-density-function); 
+[theoretical distribution](#theoretical-distribution).
+
+### [Epidemic](#epidemic)
+The occurrence of disease in a population or region, in
+excess of normal expectancy (4).
+
+### [Epidemic curve](#epidemic-curve)
+A graph plotting the number of new cases per unit time
+(13). See also [actual epidemic curve](#actual-epidemic-curve);
+[apparent epidemic curve](#apparent-epidemic-curve).
+
+### [Expert opinion](#expert-opinion)
+Information gathered through consultation with
+individuals recognised as knowledgeable regarding the
+subject at hand, to inform input parameter values for
+[disease spread models](#disease-spread-models). [Expert opinion](#expert-opinion) is based on
+personal experience, opinion, and [assumption](#assumption)s and is an
+important source of information when data are needed but
+not readily available through other sources (12).
+
+### [Face validity](#face-validity) 
+_Synonyms: Conceptual validity_  
+The process of determining if the interrelationships of the
+real system are adequately represented by the model and if
+the model outcomes make biological sense (11, 7). See also
+[validation](#validation).
+
+### [Forward trace](#forward-trace) 
+_Synonyms: Trace forward, Trace-out_  
+To track or identify the movements of animals, personnel,
+vehicles, or equipment (i.e. direct and/or [indirect contact](#indirect-contact)s)
+Massey University EpiCentre. Further information is
+available at: www.interspreadplus.com.
 
 ### [Immune](#immune) 
 _Synonyms: Recovered_  
@@ -218,58 +268,6 @@ occur between [premises](#premises).
 ### [InterSpread Plus](#interspread-plus)
 A spatially explicit, stochastic simulation used to model
 disease among animal populations developed by the
-
-### [Distribution fitting](#distribution-fitting)
-A procedure used to select a [theoretical distribution](#theoretical-distribution) which
-best describes empirical data within a sample dataset (15).
-
-### [Effective contact](#effective-contact)
-A contact between an infectious individual and a
-[susceptible](#susceptible) individual that leads to disease transmission
-(9). See also [adequate contact](#adequate-contact).
-
-### [Empirical distribution](#empirical-distribution)
-A summary of the frequencies of each observed value or
-range of observed values within a sample dataset. Data
-points are directly applied to define an empirical
-distribution. [Empirical distribution](#empirical-distribution)s may be used in
-modelling when the available data are not amenable to
-fitting of theoretical [probability density function](#probability-density-function)s. See also
-[probability density function](#probability-density-function); 
-[theoretical distribution](#theoretical-distribution).
-
-### [Epidemic](#epidemic)
-The occurrence of disease in a population or region, in
-excess of normal expectancy (4).
-
-### [Epidemic curve](#epidemic-curve)
-A graph plotting the number of new cases per unit time
-(13). See also [actual epidemic curve](#actual-epidemic-curve);
-[apparent epidemic curve](#apparent-epidemic-curve).
-
-### [Expert opinion](#expert-opinion)
-Information gathered through consultation with
-individuals recognised as knowledgeable regarding the
-subject at hand, to inform input parameter values for
-[disease spread models](#disease-spread-models). [Expert opinion](#expert-opinion) is based on
-personal experience, opinion, and [assumption](#assumption)s and is an
-important source of information when data are needed but
-not readily available through other sources (12).
-
-
-### [Face validity](#face-validity) 
-_Synonyms: Conceptual validity_  
-The process of determining if the interrelationships of the
-real system are adequately represented by the model and if
-the model outcomes make biological sense (11, 7). See also
-[validation](#validation).
-
-### [Forward trace](#forward-trace) 
-_Synonyms: Trace forward, Trace-out_  
-To track or identify the movements of animals, personnel,
-vehicles, or equipment (i.e. direct and/or [indirect contact](#indirect-contact)s)
-Massey University EpiCentre. Further information is
-available at: www.interspreadplus.com.
 
 ### [Iteration](#iteration) 
 _Synonyms: Realisation, Run_  
