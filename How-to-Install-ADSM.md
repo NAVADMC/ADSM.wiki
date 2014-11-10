@@ -1,4 +1,4 @@
-_This is the development version of the installation guide.  It will need to be updated with the correct exe name, and instructions changed if we decide to use a self extracting executable._
+_This is the development version of the installation guide.  It will need to be updated if we decide to use a self extracting executable._
 
 # Windows 7
 
@@ -36,7 +36,7 @@ Windows will decompress a very large folder (approximately 1.5GB).  This process
 
 ![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/run_exe.png)
 
-Now you have a folder with everything you need installed on your computer.  Run (double click) SpreadModel.exe inside of the new SpreadModel folder and it will launch the program.  
+Now you have a folder with everything you need installed on your computer.  Run (double click) ADSM.exe inside of the new SpreadModel folder and it will launch the program.  
 
 ![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/firewall_warning.png)
 
