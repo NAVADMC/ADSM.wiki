@@ -25,7 +25,8 @@ Key points from that implementation are below:
     1. The contact rate for a market is allowed to be any probability distribution type (units are restricted to a Poisson distribution).
     1. Markets are not vaccinated.
     1. When a trace investigation leads to a market, the trace continues on _without requiring_ a visit/detection/lab test. In the case of units, it makes sense to do a visit/lab test on a unit found via a trace investigation, to see whether there is reason to believe disease was present on that farm, and to stop tracing there if not (don’t waste resources tracing _every_ contact). However, in the case of a market, it cannot be assumed that _the same animals_ are still there to examine.
-    1. The modeler will now have an option to set outgoing contact rates (from units and markets) individually by weekday.
+    1. The tracing timeframe is modeled differently for markets.  When a unit is detected as diseased, the model can attempt to trace that unit’s network of contacts. The tracing timeframe is ‘_n_’ days back from the current simulation day, up to the current simulation day.  With a market, that approach over-reaches: the only contacts that matter are the ones related to the specific market day when disease may have been present.  So for markets, the modeler specifies the timeframe _relative to the day on which the traced contact happened_.  For example, the modeler can ask to trace-in all contacts 1 day back and trace-out all contacts 2 days forward _from the day of the contact_.
+    1. The modeler will now have an option to set outgoing contact rates (from units and markets) individually by weekday. See section below.
 
 **Contact rates by weekday**
 
