@@ -4,7 +4,7 @@ _This is the development version of the installation guide.  It will need to be 
 
 Download the Compressed Folder of ADSM by clicking on the link below:
 
-[http://josiah.newline.us/SpreadModel.zip](http://josiah.newline.us/SpreadModel.zip)
+[ADSM Releases](https://github.com/NAVADMC/SpreadModel/releases)
 
 Be advised this is a very large file >500MB and it will probably take at least 10 minutes to download on a cable modem.  It is not recommended that you download this file over slow connections like Dial-up Modems.  
 
