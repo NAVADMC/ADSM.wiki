@@ -20,7 +20,7 @@ _Chrome has a small arrow next to each file that brings up a file menu.  Select 
 ![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/ie_download.png)
 _In Internet Explorer, when you click the download link, a prompt will come up.  Select "Save" or "Save As", do not use the "Open" option.  When the file has finished downloading, an orange bar shows up at the bottom with a "Open Folder".  Use this to get to the zip file._
 
-Once you've opened up your download folder, find the file SpreadModel.zip and move it to the location you want to install ADSM.  Your Dekstop or Documents folders are easy locations to choose.
+Once you've opened up your download folder, find the file ADSM_v3...zip and move it to the location you want to install ADSM.  Your Dekstop or Documents folders are easy locations to choose.
 
 ![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/drag_to_desktop.png)
 
@@ -36,11 +36,15 @@ Windows will decompress a very large folder (approximately 1.5GB).  This process
 
 ![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/run_exe.png)
 
-Now you have a folder with everything you need installed on your computer.  Run (double click) ADSM.exe inside of the new SpreadModel folder and it will launch the program.  
+Now you have a folder with everything you need installed on your computer.  Run (double click) ADSM.exe inside of the new ADSM_v3... folder and it will launch the program.  
 
 ![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/firewall_warning.png)
 
 On some machines, a Windows Firewall prompt will appear.  Make sure to click "Allow Access".  
+
+![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/create_desktop_shortcut.png)
+
+While it is building for the first time, create a Desktop shortcut.  Right-click on ADSM.exe > Send To... > Desktop (create shortcut).  This will make it easier to launch ADSM.exe in the future.  
 
 ![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/dos_prompt.png)
 
@@ -51,5 +55,4 @@ The first thing to open will be the terminal.  This is the server that hosts ADS
 Finally, the main window will open up on the ADSM home screen and you can begin creating your scenario.
 
 Further reading: [[User Guide: Running the sample scenario]]
-
 
