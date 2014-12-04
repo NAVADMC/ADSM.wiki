@@ -7,6 +7,7 @@ Please put links to the most important top level pages here:
 * [Entering a Scenario](https://github.com/NAVADMC/SpreadModel/wiki/User-Guide:-Entering-a-scenario)
 * [[Model Specification]]
 * [[Lexicon of Disease Spread Modelling terms]]
+* [[Exporting to Statistical Programs]]
 
 ## Developer's Guide
 * [[ADSM Program Architecture]]
