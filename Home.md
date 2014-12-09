@@ -1,6 +1,6 @@
 Welcome to the Animal Disease Spread Model wiki!
 
-Please put links to the most important top level pages here:
+Links to the most important top level pages are here:
 ## User Guide
 * [[How to Install ADSM]]
 * [Running the sample scenario](https://github.com/NAVADMC/SpreadModel/wiki/User-Guide:-Running-the-sample-scenario)
