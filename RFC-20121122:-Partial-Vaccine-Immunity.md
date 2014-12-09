@@ -6,7 +6,7 @@
 
 **Justification**: The existing vaccination model does not capture vaccination of only some animals in a unit, or vaccine efficacy.
 
-**Background**:
+#Background
 
 ADSM is _herd-level_ with the possible states being: Susceptible, Latent, Subclinical Infectious, Clinical Infectious, Naturally Immune, Vaccine Immune, and Destroyed.
 
@@ -26,11 +26,13 @@ The modeling group wants to explore the effects of varying:
 
 For ease-of-use, the modeler should enter these values — proportion of animals vaccinated, vaccine efficacy — directly, since these represent concrete real-world numbers.  The challenge is to translate those numbers, in some biologically justified way, into effects in the herd-level model.
 
-**Experiment 1**:
+#Experiment 1
 
 In the February 2013 meeting in Fort Collins, it was suggested to use the within-herd disease progression model developed for NAADSM v5 to explore the effects of vaccinating at different _levels of coverage_ and at different _times relative to the effective exposure_.  The research question was to see if those numbers translate predictably into _flattening_ or _shortening_ of the prevalence curve.
 
-For these experiments, within-herd parameters were taken from a document written by G. Garner in which he was preparing prevalence parameters for the QUADS comparison exercise.
+##Experiment 1 setup
+
+Within-herd parameters were taken from a document written by G. Garner in which he was preparing prevalence parameters for the QUADS comparison exercise.
   * Number of animals: 293
   * Latent period: 4 days
   * Infectious clinical period: 6 days
@@ -42,11 +44,25 @@ For these experiments, within-herd parameters were taken from a document written
 
 (Latent, immune, etc. period are all animal-level.)
 
+The population contains 2 units, A and B. A is the unit whose states will be tracked. B is initially infected; its role is to create an adequate exposure to A and/or get detected and initiate vaccination.
+
+To create a scenario where vaccination happens before infection,
+  * NAADSM 5’s _routine vaccination_ module is used to put unit A in a vaccine immune state at the start of the simulation, with a given percentage of animals vaccinated.
+  * the latent period of unit B is varied to delay the adequate exposure from B→A until a given day.
+
+To create a scenario where infection happens before vaccination,
+  * A starts out susceptible.
+  * There is an adequate exposure from B→A on the first day of the simulation.
+  * B is detected on the first day of the simulation, which creates a request to vaccinate A.
+  * The day on which vaccination capacity becomes available is varied to delay the vaccination until a given day.
+
+80% vaccination was used because 80% has been mentioned as the coverage that achieves herd-level immunity.  (Here, 80% is the percentage of animals who become vaccine immune assuming there is no infection in the scenario.  It is the product of percent of animals vaccinated × percent of vaccinated animals who become immune.)
+
+##Experiment 1 results
+
 With no vaccination, the disease progression looks like this. Note that disease spreads through the entire population and at the end, all animals are naturally immune.
 
 <img src="http://navadmc.github.io/SpreadModel/images/partial_vacc_rfc_exp1_baseline.png" width="66%">
-
-80% vaccination was used in the following experiments because 80% has been mentioned as the coverage that achieves herd-level immunity.  (Here, 80% is the percentage of animals who become vaccine immune assuming there is no infection in the scenario.  It is the product of percent of animals vaccinated × percent of vaccinated animals who become immune.)  A series of runs were done where vaccination happens before infection, and another series of runs were done where infection happens before vaccination.
 
 These examples from the vaccination-then-infection runs:
 
@@ -66,7 +82,7 @@ In the infection-then-vaccination runs, three distinct behaviors appear.
   1. If vaccination happens even later, the prevalence curve is still suppressed somewhat, and some animals never get infected.  (Note that at the end, about 15% of the animals are still in the susceptible state: they never got infected.)  
  <img src="http://navadmc.github.io/SpreadModel/images/partial_vacc_rfc_exp1_inf_then_vacc_3.png" width="66%">
 
-**Experiment 2**:
+#Experiment 2
 
 On the July 3 conference call some changes to the parameters were suggested.
 
