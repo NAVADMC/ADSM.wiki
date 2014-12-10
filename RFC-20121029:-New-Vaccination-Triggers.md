@@ -85,9 +85,9 @@ The notion of initiating a vaccination program when the _geographical area_ cove
 
 * Use the number of foci.
 * Take the east-west spread or the north-south spread of the detected units, whichever is largest.  
-  <img src="http://navadmc.github.io/SpreadModel/images/infected_n_s_extent.svg" width="40%">
+  <img src="http://navadmc.github.io/ADSM/images/infected_n_s_extent.svg" width="40%">
 * Compute the area of the “convex hull” around the detected units. Note that there will be no area until at least 3 units are detected.  
-  <img src="http://navadmc.github.io/SpreadModel/images/infected_convex_hull.svg" width="40%">  
+  <img src="http://navadmc.github.io/ADSM/images/infected_convex_hull.svg" width="40%">  
   An area-based measure like this could be used in a trigger either as an absolute value, or as a proportion of the entire study area.
 
 The consensus was to defer this idea to a later version.
@@ -102,6 +102,6 @@ The notion of terminating a vaccination program once all depopulation is complet
 
 There is a potential conflict between retrospective vaccination and the stop trigger rule, as illustrated here:
 
-<img src="http://navadmc.github.io/SpreadModel/images/stop_trigger_retrospective_conflict.svg" width="55%">
+<img src="http://navadmc.github.io/ADSM/images/stop_trigger_retrospective_conflict.svg" width="55%">
 
 In the RFC, we have stated that those units are _not_ re-added to the queue; rather, retrospective vaccination only goes as far back as the day the vaccination program was deliberately stopped.

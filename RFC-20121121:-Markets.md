@@ -35,13 +35,13 @@ Some material reproduced from NAADSM 5 notes to recap how contact rates by weekd
 Because ADSM follows a cycle in which exposure on day _d_ creates an infected unit on day _d_+1, incoming contacts must happen 1 day before market day.
 
 Market that operates on Mondays:  
-<img src="http://navadmc.github.io/SpreadModel/images/market_days_m.svg" width="50%">
+<img src="http://navadmc.github.io/ADSM/images/market_days_m.svg" width="50%">
 
 Market that operates on Mondays and Wednesdays:  
-<img src="http://navadmc.github.io/SpreadModel/images/market_days_mw.svg" width="50%">
+<img src="http://navadmc.github.io/ADSM/images/market_days_mw.svg" width="50%">
 
 Market that operates on Mondays and Tuesdays:  
-<img src="http://navadmc.github.io/SpreadModel/images/market_days_mt.svg" width="50%">
+<img src="http://navadmc.github.io/ADSM/images/market_days_mt.svg" width="50%">
 
 Some of the details of markets in NAADSM 5 cannot be completely reproduced in ADSM.
 
