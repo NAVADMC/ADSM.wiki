@@ -62,13 +62,13 @@ To create a scenario where infection happens before vaccination,
 
 With no vaccination, the disease progression looks like this. Note that disease spreads through the entire population and at the end, all animals are naturally immune.
 
-<img src="http://navadmc.github.io/SpreadModel/images/partial_vacc_rfc_exp1_baseline.png" width="66%">
+<img src="http://navadmc.github.io/ADSM/images/partial_vacc_rfc_exp1_baseline.png" width="66%">
 
 These examples from the vaccination-then-infection runs:
 
-<img src="http://navadmc.github.io/SpreadModel/images/partial_vacc_rfc_exp1_vacc_then_inf_1.png" width="47.5%">
-<img src="http://navadmc.github.io/SpreadModel/images/partial_vacc_rfc_exp1_vacc_then_inf_2.png" width="47.5%">
-<img src="http://navadmc.github.io/SpreadModel/images/partial_vacc_rfc_exp1_vacc_then_inf_3.png" width="47.5%">
+<img src="http://navadmc.github.io/ADSM/images/partial_vacc_rfc_exp1_vacc_then_inf_1.png" width="47.5%">
+<img src="http://navadmc.github.io/ADSM/images/partial_vacc_rfc_exp1_vacc_then_inf_2.png" width="47.5%">
+<img src="http://navadmc.github.io/ADSM/images/partial_vacc_rfc_exp1_vacc_then_inf_3.png" width="47.5%">
 
 show vaccination not protecting against disease, but just delaying it.  The disease persists at a low level among the susceptible animals.  (Given the 6-day clinical period, even a small daily adequate contact rate is enough to keep at least 1 animal in the population infected until vaccine immunity runs out.)  Then the disease proceeds as usual.
 
@@ -76,11 +76,11 @@ How much does the adequate contact rate need to be reduced before 80% vaccine im
 
 In the infection-then-vaccination runs, three distinct behaviors appear.
   1. If vaccination happens early on, the prevalence curve is flattened somewhat, but eventually the disease proceeds as normal once vaccine immunity runs out.  
- <img src="http://navadmc.github.io/SpreadModel/images/partial_vacc_rfc_exp1_inf_then_vacc_1.png" width="66%">
+ <img src="http://navadmc.github.io/ADSM/images/partial_vacc_rfc_exp1_inf_then_vacc_1.png" width="66%">
   1. If vaccination happens a bit later, there is a “just right” timing where the disease is suppressed and does _not_ come back after vaccine immunity runs out.  
- <img src="http://navadmc.github.io/SpreadModel/images/partial_vacc_rfc_exp1_inf_then_vacc_2.png" width="66%">
+ <img src="http://navadmc.github.io/ADSM/images/partial_vacc_rfc_exp1_inf_then_vacc_2.png" width="66%">
   1. If vaccination happens even later, the prevalence curve is still suppressed somewhat, and some animals never get infected.  (Note that at the end, about 15% of the animals are still in the susceptible state: they never got infected.)  
- <img src="http://navadmc.github.io/SpreadModel/images/partial_vacc_rfc_exp1_inf_then_vacc_3.png" width="66%">
+ <img src="http://navadmc.github.io/ADSM/images/partial_vacc_rfc_exp1_inf_then_vacc_3.png" width="66%">
 
 #Experiment 2
 
