@@ -42,7 +42,7 @@ This is essentially all the flexibility provided by NAADSM 3.2.
 
 The new priority options would take the form of 3 new green boxes, and fit into the existing scheme as shown in [Figure 2](#figure-2).  Notice that _days holding_ now allows oldest-first or newest-first.  The “round robin” option will be discussed later in this document.
 
-| <a name="figure-2"/><img src="http://navadmc.github.io/SpreadModel/images/vacc_priority_new.svg" width="75%"> |
+| <a name="figure-2"/><img src="http://navadmc.github.io/ADSM/images/vacc_priority_new.svg" width="75%"> |
 | :-----: |
 | Figure 2. The proposed changes will add 3 new green boxes. |
 
@@ -52,7 +52,7 @@ The following paragraphs will go over some questions that come up in the new opt
 
 Now that we will be allowing protective vaccination rings with both an _inner_ and _outer radius_, the question comes up of what should happen when they overlap.  [Figure 3](#figure-3) shows the assumption (black represents the area that gets vaccinated).
 
-| <a name="figure-3"/><img src="http://navadmc.github.io/SpreadModel/images/prot_vacc_rings_punch_holes.svg" width="60%"> |
+| <a name="figure-3"/><img src="http://navadmc.github.io/ADSM/images/prot_vacc_rings_punch_holes.svg" width="60%"> |
 | :-----: |
 | Figure 3. Protective vaccination rings punch holes in each other rather than overlap. |
 
@@ -60,13 +60,13 @@ Now that we will be allowing protective vaccination rings with both an _inner_ a
 
 However, the rule above shows the need to strongly distinguish protective vaccination (rings) from suppressive vaccination (circles) in the model.  [Figure 4](#figure-4) points out that this “hole-punching” effect that happens when protective rings combine _does not_ affect suppressive circles that may be present.
 
-| <a name="figure-4"/><img src="http://navadmc.github.io/SpreadModel/images/supp_vacc_rings_no_punch_holes.svg" width="60%"> |
+| <a name="figure-4"/><img src="http://navadmc.github.io/ADSM/images/supp_vacc_rings_no_punch_holes.svg" width="60%"> |
 | :-----: |
 | Figure 4. Suppressive vaccination circles (orange) are unaffected by the presence of protective vaccination rings (blue) surrounding them. |
 
 The “hole-punching” effect needs a notion of _time-limitedness_ or _expiry_ to work sensibly over time. In figures [3](#figure-3) and [4](#figure-4), there is an assumption that the overlapping rings are created at the same time in the simulation.  The hole-punching effect should also extend to rings that are created at “close to the same time” in the simulation.  That is, if a vaccination ring was created and vaccination started in that ring, then a few days later an overlapping ring was created, it seems sensible to say that vaccination would cease in the “hole-punched” area of the first ring and from that day on, vaccination would concentrate on the outer perimeter formed by the two overlapping rings ([figure 5](#figure-5)).
 
-| <a name="figure-5"/><img src="http://navadmc.github.io/SpreadModel/images/stop_vacc_in_overlap_area.svg" width="80%"> |
+| <a name="figure-5"/><img src="http://navadmc.github.io/ADSM/images/stop_vacc_in_overlap_area.svg" width="80%"> |
 | :-----: |
 | Figure 5. Vaccination ceases in overlap area when a new ring is created. |
 
@@ -74,7 +74,7 @@ However, it does not make sense for a ring to be able to punch holes in overlapp
 
 Now let us clarify what “outside-in” order means.  Consider the case in [Figure 6](#figure-6) where a vaccination ring is established, it is partially completed, and then a new vaccination ring is created:
 
-| <a name="figure-6"/><img src="http://navadmc.github.io/SpreadModel/images/need_for_round_robin.svg" width="80%"> |
+| <a name="figure-6"/><img src="http://navadmc.github.io/ADSM/images/need_for_round_robin.svg" width="80%"> |
 | :-----: |
 | Figure 6. A new vaccination ring appears when an older one is partially completed. |
 
@@ -92,6 +92,6 @@ day 4: vaccinate 1 unit each from rings 1 & 2 (now we’re repeating the cycle)
 
 The next assumption we will make, which is a fairly minor consideration, has to do with the outside-in vaccination pattern.  In [Figure 7](#figure-7), two rings of _unequal thickness_ are created on the same day.  As they both grow inwards, they will _stay the same thickness as they grow_.  Or put another way, if vaccination is currently taking place 2 km inside the border of vaccination ring #1, vaccination will also be taking place 2 km inside the border of vaccination ring #2.  This seems to be truer to the idea of “outside-in” order than the obvious alternative, the one illustrated with the red “X”.
 
-| <a name="figure-7"/><img src="http://navadmc.github.io/SpreadModel/images/vacc_rings_same_thickness.svg" width="90%"> |
+| <a name="figure-7"/><img src="http://navadmc.github.io/ADSM/images/vacc_rings_same_thickness.svg" width="90%"> |
 | :-----: |
 | Figure 7. When two rings start at the same time, they will maintain the same thickness as they grow inwards. |
