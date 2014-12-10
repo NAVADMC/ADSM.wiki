@@ -10,7 +10,7 @@
 
 Let us begin by looking at the current vaccination priority options. [Figure 1](#figure-1) shows that there are 3 things that can be used to prioritize which unit gets vaccinated first: _days holding_, _production type_, and _reason for vaccination_.
 
-| <a name="figure-1"/><img src="https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/vacc_priority_old.svg" width="75%"> |
+| <a name="figure-1"/><img src="http://navadmc.github.io/ADSM/images/vacc_priority_old.svg" width="75%"> |
 | :-----: |
 | Figure 1. Vaccination priority scheme in NAADSM 3.2. |
 
@@ -20,7 +20,7 @@ We can think of the simulator as “stepping down” through these boxes to deci
 
 As a worked example, suppose 3 vaccination rings get established, in this order:
 
-<img src="http://navadmc.github.io/SpreadModel/images/3_vacc_rings.svg" width="50%">
+<img src="http://navadmc.github.io/ADSM/images/3_vacc_rings.svg" width="50%">
 
 Inside those rings are cattle units and pig units.  Suppose we prioritize by _production type_ first, with cattle having a higher priority than pigs, and by _days holding_ second.  The order of vaccination would be:
   * cattle in circle 1
