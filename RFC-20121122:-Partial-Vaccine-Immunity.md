@@ -92,7 +92,17 @@ For conventional vaccine:
   * booster at 21 days
   * immunity will last 6 months after booster
 
-It was noted that this could be modeled as a single vaccination event that gives 6 month immunity, but the modeler would need to later double the number of doses used, as recorded by the model.
+It was noted that this could be modeled as a single vaccination event that gives 6 month immunity, but the modeler would need to later double the number of doses used, as recorded by the model. This was the approach taken in experiment 2: the vaccine immunity period is 21 days + 6 months, ±7 days (triangular distribution).
+
+##Experiment 2 results
+
+The infection-then-vaccination runs showed a simpler pattern than in experiment 1. Vaccination soon after infection made the prevalence curve flatter, but longer in terms of duration. The more days that passed between infection and vaccination, the less effect vaccination had on the shape of the prevalence curve.
+
+<img src="http://navadmc.github.io/ADSM/images/partial_vacc_rfc_exp2_inf_then_vacc_animated.gif" width="66%">
+
+The vaccination-then-infection runs showed infection usually dying out before the end of the vaccine immune period. However, if infection occurred near the end of the vaccine immune period, then disease would persist in the population until immunity ran out, then proceed just as it would in a fully susceptible population (the same behavior we saw in experiment 1).
+
+<img src="http://navadmc.github.io/ADSM/images/partial_vacc_rfc_exp2_vacc_then_inf_animated.gif" width="66%">
 
 For high potency vaccine:
   * keep 3-5 day delay to immunity
