@@ -104,6 +104,22 @@ The vaccination-then-infection runs showed infection usually dying out before th
 
 <img src="http://navadmc.github.io/ADSM/images/partial_vacc_rfc_exp2_vacc_then_inf_animated.gif" width="66%">
 
+#Experiment 3
+
+In this experiment, a large number of prevalence curves will be generated for a variety of production types. Numerical measures will be derived describing how the prevalence curve is shifted, lengthened, and/or flattened. A model (linear regression) will be fitted and evaluated as to how well it predicts these numerical measures given the parameters for the scenario.
+
+##Experiment 3 setup
+
+The disease parameters (population size, latent period, etc.) will be drawn from two documents: _Parameters Used to Simulate the Spread of FMD in Texas Using the North American Animal Disease Spread Model (NAADSM) for use in FMD Response Workforce Requirement Estimates (Draft)_ and _An epidemiologic simulation model of the spread and control of highly pathogenic avian influenza (H5N1) among commercial and backyard poultry flocks in South Carolina, United States_.
+
+[Latin hypercube sampling](http://en.wikipedia.org/wiki/Latin_hypercube_sampling) will be used to construct the scenarios, given the lower and upper bounds on each of the input parameters. 
+
+Percent of individuals expected to become vaccine immune (percent of individuals vaccinated × percent of vaccinated individuals who become immune) will be varied between 1 and 100.
+
+Timing of vaccination relative to infection will be varied between -(duration of immunity in a population vaccinated and never exposed to disease) and +(duration of disease in a population exposed to disease and never vaccinated).
+
+-----
+
 For high potency vaccine:
   * keep 3-5 day delay to immunity
   * 6 month vaccine immune period
