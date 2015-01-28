@@ -116,7 +116,10 @@ The disease parameters (population size, latent period, etc.) will be drawn from
 
 Percent of individuals expected to become vaccine immune (percent of individuals vaccinated × percent of vaccinated individuals who become immune) will be varied between 1 and 100.
 
-Timing of vaccination relative to infection will be varied between -(duration of immunity in a population vaccinated and never exposed to disease) and +(duration of disease in a population exposed to disease and never vaccinated).
+Timing of vaccination relative to infection will be varied between -(**duration of immunity** in a population vaccinated and never exposed to disease) and +(**duration of disease** in a population exposed to disease and never vaccinated).
+
+The two quantities in bold above are were found as follows:
+  * Duration of disease in a population exposed to disease and never vaccinated: For each production type, 1000 simulations were run. Each simulation used a different farm size sampled from the farm size distribution for that production type. The duration of disease (days until prevalence dropped to zero) was recorded for each iteration, and the 95th percentile was taken as “duration of disease”.
 
 -----
 
