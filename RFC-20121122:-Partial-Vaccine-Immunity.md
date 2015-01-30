@@ -119,7 +119,8 @@ Percent of individuals expected to become vaccine immune (percent of individuals
 Timing of vaccination relative to infection will be varied between -(**duration of immunity** in a population vaccinated and never exposed to disease) and +(**duration of disease** in a population exposed to disease and never vaccinated).
 
 The two quantities in bold above are were found as follows:
-  * Duration of disease in a population exposed to disease and never vaccinated: For each production type, 1000 simulations were run. Each simulation used a different farm size sampled from the farm size distribution for that production type. The duration of disease (days until prevalence dropped to zero) was recorded for each iteration, and the 95th percentile was taken as “duration of disease”.
+  * Duration of disease in a population exposed to disease and never vaccinated: For each production type, 1000 simulations were run. Each simulation used a different farm size sampled from the farm size distribution for that production type. The duration of disease (days until prevalence dropped to zero) was recorded for each iteration. The 95th percentile ranged from 28–39, depending on production type, so for simplicity 40 will be used for all simulations.
+  * Duration of immunity in a population vaccinated and never exposed to disease: For each production type, this will be set to the maximum animal-level delay to immunity (8) plus the maximum animal-level duration of immunity (211) = 219 days.
 
 -----
 
