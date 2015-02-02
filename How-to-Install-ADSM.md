@@ -54,5 +54,9 @@ The first thing to open will be the terminal.  This is the server that hosts ADS
 
 Finally, the main window will open up on the ADSM home screen and you can begin creating your scenario.
 
+# Updating ADSM
+
+Releases of ADSM are only made for major changes in the program.  Updates are available from inside the program for minor tweaks and fixes.  To make sure you are on the very latest version, try [[Updating ADSM]].
+
 Further reading: [[User Guide: Running the sample scenario]]
 
