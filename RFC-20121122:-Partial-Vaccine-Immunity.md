@@ -118,17 +118,17 @@ In this experiment, a large number of prevalence curves will be generated for a 
 
 ##Experiment 3 setup
 
-The disease parameters (population size, latent period, etc.) will be drawn from two documents: _Parameters Used to Simulate the Spread of FMD in Texas Using the North American Animal Disease Spread Model (NAADSM) for use in FMD Response Workforce Requirement Estimates (Draft)_ and _An epidemiologic simulation model of the spread and control of highly pathogenic avian influenza (H5N1) among commercial and backyard poultry flocks in South Carolina, United States_.
+The disease parameters (population size, latent period, etc.) were drawn from the document _Parameters Used to Simulate the Spread of FMD in Texas Using the North American Animal Disease Spread Model (NAADSM) for use in FMD Response Workforce Requirement Estimates (Draft)_.
 
-[Latin hypercube sampling](http://en.wikipedia.org/wiki/Latin_hypercube_sampling) will be used to construct the scenarios, given the lower and upper bounds on each of the input parameters. 
+Percent of individuals expected to become vaccine immune (percent of individuals vaccinated × percent of vaccinated individuals who become immune) is varied between 1 and 100.
 
-Percent of individuals expected to become vaccine immune (percent of individuals vaccinated × percent of vaccinated individuals who become immune) will be varied between 1 and 100.
-
-Timing of vaccination relative to infection will be varied between -(**duration of immunity** in a population vaccinated and never exposed to disease) and +(**duration of disease** in a population exposed to disease and never vaccinated).
+Timing of vaccination relative to infection is varied between -(**duration of immunity** in a population vaccinated and never exposed to disease) and +(**duration of disease** in a population exposed to disease and never vaccinated).
 
 The two quantities in bold above are were found as follows:
-  * Duration of immunity in a population vaccinated and never exposed to disease: For each production type, this will be set to the maximum animal-level delay to immunity (8) plus the maximum animal-level duration of immunity (211) = 219 days.
-  * Duration of disease in a population exposed to disease and never vaccinated: For each production type, 1000 simulations were run. Each simulation used a different farm size sampled from the farm size distribution for that production type. The duration of disease (days until prevalence dropped to zero) was recorded for each iteration. The 95th percentile ranged from 28–39, depending on production type, so for simplicity 40 will be used for all simulations.
+  * Duration of immunity in a population vaccinated and never exposed to disease: This is set to the maximum animal-level delay to immunity (8) plus the maximum animal-level duration of immunity (211) = 219 days.
+  * Duration of disease in a population exposed to disease and never vaccinated: For each production type, 1000 simulations were run. Each simulation used a different farm size sampled from the farm size distribution for that production type. The duration of disease (days until prevalence dropped to zero) was recorded for each iteration. The 95th percentile ranged from 28–39, depending on production type, so for simplicity 40 is used for all simulations.
+
+[Latin hypercube sampling](http://en.wikipedia.org/wiki/Latin_hypercube_sampling) was used to construct 2000 scenarios. 
 
 -----
 
