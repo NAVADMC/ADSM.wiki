@@ -143,7 +143,7 @@ The size of a shipment is not considered, and the number of animals in each unit
 
 The distance between two units is approximated by a straight-line distance on a map. Cartographic projection is used to convert the latitude/longitude coordinates of each unit to a projected (x, y) coordinate. The Albers Equal Area Conic map projection is used, with the two standard parallels placed at one-sixth and five-sixths of the range of latitudes in the study area, and using the WGS84 model of the Earth.
 
-<a name="direct-contact-parameters"/>**Parameters for direct contact spread**  
+<a name="direct-contact-spread-parameters"/>**Parameters for direct contact spread**  
 **_Parameters for each combination of source production type and recipient
 production type:_**
 
@@ -244,7 +244,7 @@ Indirect contact — movement of people, materials, vehicles, equipment, animal 
 
 Indirect contacts can be discovered later during trace-investigations.
 
-<a name="indirect-contact-parameters"/>**Parameters for indirect contact spread**  
+<a name="indirect-contact-spread-parameters"/>**Parameters for indirect contact spread**  
 **_Parameters for each combination of source production type and recipient
 production type:_**
 
@@ -289,7 +289,7 @@ The direction from _lat_<sub>1</sub>,_lon_<sub>1</sub> to _lat_<sub>2</sub>,_lon
 
 Airborne spread can occur from and to quarantined units. Airborne exposures cannot be traced.
 
-<a name="airborne-parameters"/>**Parameters for airborne spread**  
+<a name="airborne-spread-parameters"/>**Parameters for airborne spread**  
 **_Parameters for each pair of production types:_**
 
 * probability of infection at 1 km from source (Infectious Subclinical or Infectious Clinical unit)
@@ -410,7 +410,7 @@ There are two delays that can potentially affect detection by tracing. The first
 
 Note that the probability of a trace investigation succeeding depends on the production type of the unit where the trace originates. Suppose a unit of production type A ships to a unit of production type B. If the A unit is then detected, the probability that trace out will find the B unit depends on the probability set for production type A. If the B unit is detected instead, the probability that trace in will find the A unit depends on the probability set for production type B, which may be different.
 
-<a name="tracing-parameters"/>**Trace surveillance parameters**  
+<a name="trace-surveillance-parameters"/>**Trace surveillance parameters**  
 **_Parameters specified separately for every production type:_**  
 _Conducting tracing:_
 
