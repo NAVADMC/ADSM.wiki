@@ -32,11 +32,11 @@ Can a mathematical formula be found that describes how to _transform_ the existi
   * a unit is vaccinated when it was already infected _x_ days ago
   * a unit is infected when it was already vaccinated _y_ days ago
 
-The transformation might for example be specified in terms of _shifting_ the prevalence curve along the days axis, _compressing or stretching_ the prevalence curve along the days axis, or _compressing or stretching_ the prevalence curve along the prevalence axis.
+The transformation might for example be specified in terms of _shifting_ the prevalence curve along the days axis, _lengthening_ the prevalence curve along the days axis, or _flattening_ the prevalence curve along the prevalence axis.
 
 #Experiment 1
 
-In the February 2013 meeting in Fort Collins, it was suggested to use the within-herd disease progression model developed for NAADSM v5 to explore the effects of vaccinating at different _levels of coverage_ and at different _times relative to the effective exposure_.  The research question was to see if those numbers translate predictably into _flattening_ or _shortening_ of the prevalence curve.
+In the February 2013 meeting in Fort Collins, it was suggested to use the within-herd disease progression model developed for NAADSM v5 to explore the effects of vaccinating at different _levels of coverage_ and at different _times relative to the effective exposure_.  The research question was to see if those numbers translate predictably into _shifting_, _lengthening_, or _flattening_ of the prevalence curve.
 
 ##Experiment 1 setup
 
