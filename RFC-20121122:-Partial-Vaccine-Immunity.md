@@ -132,7 +132,7 @@ The two quantities in bold above are were found as follows:
 
 Each of those 2000 scenarios output a prevalence curve. A simple genetic algorithm (GA) programmed using [DEAP](http://deap.gel.ulaval.ca/doc/default/) was used to find values of _shift, lengthen, flatten_ that would transform the base prevalence curve (no vaccination) into the prevalence curve output from the scenario.
 
-The example below shows the base prevalence curve (orange) and the prevalence curve output from the scenario (blue). In this specific example, vaccination occurred 170 days before infection, and the percent of individuals expected to become vaccine immune was 43%. The “initial guesses” for _shift, lengthen, flatten_ are shown in grey. Through successive generations of crossover and mutation, the GA refines the initial guesses to find values that produce a good fit as measured by RMSE (light blue curve).
+The example below shows the base prevalence curve (orange) and the prevalence curve output from the scenario (dark blue). In this specific example, vaccination occurred 170 days before infection, and the percent of individuals expected to become vaccine immune was 43%. The “initial guesses” for _shift, lengthen, flatten_ are shown in grey. Through successive generations of crossover and mutation, the GA refines the initial guesses to find values that produce a good fit (light blue curve) as measured by RMSE.
 
 <img src="http://navadmc.github.io/ADSM/images/partial_vacc_rfc_exp3_ga_example_1.png" width="66%">
 
