@@ -128,7 +128,13 @@ The two quantities in bold above are were found as follows:
   * Duration of immunity in a population vaccinated and never exposed to disease: This is set to the maximum animal-level delay to immunity (8) plus the maximum animal-level duration of immunity (211) = 219 days.
   * Duration of disease in a population exposed to disease and never vaccinated: For each production type, 1000 simulations were run. Each simulation used a different farm size sampled from the farm size distribution for that production type. The duration of disease (days until prevalence dropped to zero) was recorded for each iteration. The 95th percentile ranged from 28–39, depending on production type, so for simplicity 40 is used for all simulations.
 
-[Latin hypercube sampling](http://en.wikipedia.org/wiki/Latin_hypercube_sampling) was used to construct 2000 scenarios. 
+[Latin hypercube sampling](http://en.wikipedia.org/wiki/Latin_hypercube_sampling) was used to construct 2000 scenarios.
+
+Each of those 2000 scenarios output a prevalence curve. A simple genetic algorithm (GA) programmed using [DEAP](http://deap.gel.ulaval.ca/doc/default/) was used to find values of _shift, lengthen, flatten_ that would transform the base prevalence curve (no vaccination) into the prevalence curve output from the scenario.
+
+The example below shows the base prevalence curve (orange) and the prevalence curve output from the scenario (blue). In this specific example, vaccination occurred 170 days before infection, and the percent of individuals expected to become vaccine immune was 43%. The “initial guesses” for _shift, lengthen, flatten_ are shown in grey. Through successive generations of crossover and mutation, the GA refines the initial guesses to find values that produce a good fit as measured by RMSE (light blue curve).
+
+<img src="http://navadmc.github.io/ADSM/images/partial_vacc_rfc_exp3_ga_example_1.png" width="66%">
 
 -----
 
