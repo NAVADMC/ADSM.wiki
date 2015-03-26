@@ -32,7 +32,7 @@ Can a mathematical formula be found that describes how to _transform_ the existi
   * a unit is vaccinated when it was already infected _x_ days ago
   * a unit is infected when it was already vaccinated _y_ days ago
 
-The transformation might for example be specified in terms of _shifting_ the prevalence curve along the days axis, _lengthening_ the prevalence curve along the days axis, or _flattening_ the prevalence curve along the prevalence axis.
+The transformation might for example be specified in terms of _shifting_ the prevalence curve along the days axis, _lengthening_ the curve along the days axis, or _flattening_ the curve along the prevalence axis.
 
 #Experiment 1
 
