@@ -136,6 +136,17 @@ The example below shows the base prevalence curve (orange) and the prevalence cu
 
 <img src="http://navadmc.github.io/ADSM/images/partial_vacc_rfc_exp3_ga_example_1.png" width="66%">
 
+Examining the fitted curves with the worst RMSE revealed that some curves fit poorly. An alternate way of calculating error was tested to attempt to improve the fit.
+
+  * Initial error calculation: Given a point on the desired prevalence curve, project a line straight up or down to the GA curve. The error is the difference in _y_-coordinates.  This calculation may be especially sensitive to cases where there are steep inclines or declines in the curve.
+  * Second error calculation: Given a point on the desired prevalence curve, find the shortest straight-line distance from that point to a point on the GA curve. The error is that shortest distance.
+
+The second error calculation improved the fit when tried on some of the cases that initially had poor fits.
+
+| <img src="http://navadmc.github.io/ADSM/images/partial_vacc_rfc_exp3_ga_poor_fit.png"> | <img src="http://navadmc.github.io/ADSM/images/partial_vacc_rfc_exp3_ga_better_fit_1.png"> |
+| :-----: | :-----: |
+| Initial error calculation | Second error calculation |
+
 -----
 
 For high potency vaccine:
