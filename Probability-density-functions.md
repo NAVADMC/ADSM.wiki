@@ -1,3 +1,11 @@
+# Probability Density Function White Paper
+
+The ADSM team has prepared a detailed explanation of all the types of Probability Density Functions (PDFs) used in ADSM.  
+
+[Download Probability Density Functions.docx](https://github.com/NAVADMC/ADSM/raw/gh-pages/Probability%20Density%20Functions.docx)
+
+### The following is user documentation from the legacy NAADSM application that still needs to be updated:
+
 # pdfs in NAADSM
 
 Probability density functions (pdfs) are distributions of values representative of the natural range of possible values for some parameter.  Values are drawn stochastically from these distributions as a simulation runs.  New pdfs may be entered in NAADSM by providing parameters for known theoretical distributions, by importing data, or by using the provided tools to create your own shapes.
@@ -195,6 +203,5 @@ You may want to export the bin ranges and proportions of a histogram pdf for use
 
 # For advanced users: Manipulating pdf parameters in plain text
 Pdfs are copied to the Microsoft Windows clipboard in plain-text format.  You can see this if you copy a pdf from NAADSM and paste it into a plain-text editor like the Notepad utility included with Microsoft Windows.  If you carefully edit this plain-text representation, you can copy and paste it back into NAADSM.  This feature may be particularly useful if you use another script or application to produce your pdfs: writing a script or program that produces pdfs for NAADSM can be accomplished just by following the format of the plain-text representation of NAADSM pdfs.
-
 
 
