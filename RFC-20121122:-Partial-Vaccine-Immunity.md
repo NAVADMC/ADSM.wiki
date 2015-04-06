@@ -147,6 +147,10 @@ The second error calculation improved the fit when tried on some of the cases th
 | :-----: | :-----: |
 | Initial error calculation | Second error calculation |
 
+Even with the better error calculation, there are still a small number of cases with poor fits. When infection occurs just as vaccine immunity is running out, a bimodal prevalence curve can be produced. No values for _shift, lengthen, flatten_ of a unimodal base prevalence curve will produce a good fit for these cases.
+
+<img src="http://navadmc.github.io/ADSM/images/partial_vacc_rfc_exp3_ga_bimodal.png" width="66%">
+
 -----
 
 For high potency vaccine:
