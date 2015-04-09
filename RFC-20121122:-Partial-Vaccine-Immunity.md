@@ -151,6 +151,8 @@ Even with the better error calculation, there are still a small number of cases 
 
 <img src="http://navadmc.github.io/ADSM/images/partial_vacc_rfc_exp3_ga_bimodal.png" width="66%">
 
+The fitted curves were turned into a regression problem, in which 3 outputs must be predicted given 28 inputs. The 3 outputs are the values for _shift, lengthen, flatten_. The 28 inputs were derived from the existing _herd_-level parameters that are readily available in ADSM, plus the two new parameters, percent of individuals expected to become vaccine immune and timing of vaccination relative to infection.
+
 -----
 
 For high potency vaccine:
