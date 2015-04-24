@@ -57,7 +57,7 @@ Note that this change does not discuss the change from rings only to rings and d
 
 > ### Ending a vaccination program
 >
-> The vaccination program may optionally be ended if a given number of days pass with no more than a given number of new detections, for example, if 30 days pass with no more than 3 new detections.  The number of new detections can be zero to specify a time period with strictly no new detections.  When a vaccination program is ended, all units currently on the vaccination waiting list are removed from the list.
+> The vaccination program may optionally be ended if a given number of days pass with no more than a given number of new detections, for example, if 30 days pass with no more than 3 new detections.  The number of new detections can be zero to specify a time period with strictly no new detections.  As with the trigger types described above, the counting can be limited to a certain set of production types.  When a vaccination program is ended, all units currently on the vaccination waiting list are removed from the list.
 >
 > After a vaccination program has ended, it may be re-initiated if any of the conditions set by the user for initiation of a vaccination program are met (see section [Initiation of a vaccination program](Model-Specification#initiation-of-a-vaccination-program)).  When a vaccination program is re-initiated, the vaccination waiting list does not re-add units that were removed from the list when the vaccination program was ended.  This is true even if retrospective vaccination is in effect: the retrospective days go back only to the point at which the vaccination program was ended.
 >
