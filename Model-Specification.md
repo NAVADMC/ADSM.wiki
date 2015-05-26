@@ -58,7 +58,7 @@ When a Susceptible unit is infected, it becomes Latent. The infection progresses
 
 A unit can spend zero time in a state. For example, the parameter for time spent as Infectious Subclinical can be zero. In that case, units will change directly from Latent to Infectious Clinical. A unit undergoes its first transition state change on the day immediately following its infection.
 
-While in the Latent, Infectious Subclinical, and Infectious Clinical states, a chart may be used to determine the prevalence, or proportion of animals infected, on a given day. The chart is stretched to cover the total number of days spent in these states, and the prevalence value for a particular day is obtained by interpolating at the middle of that day ([Figure 2](#figure-2)). The use of prevalence charts is optional.
+<a name="prevalence"/>While in the Latent, Infectious Subclinical, and Infectious Clinical states, a chart may be used to determine the prevalence, or proportion of animals infected, on a given day. The chart is stretched to cover the total number of days spent in these states, and the prevalence value for a particular day is obtained by interpolating at the middle of that day ([Figure 2](#figure-2)). The use of prevalence charts is optional.
 
 | <a name="figure-2"/><img src="http://navadmc.github.io/ADSM/images/prevalence_curve_0-1.svg" width="45%"> &nbsp;&nbsp; <img src="http://navadmc.github.io/ADSM/images/prevalence_curve_stretched.svg" width="45%"> |
 | :-----: |
