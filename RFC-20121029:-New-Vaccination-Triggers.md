@@ -49,6 +49,10 @@ Note that this change does not discuss the change from rings only to rings and d
 
 > Once ~~this critical number has been reached~~ ```a vaccination program has been initiated```, units within the specified vaccination ring surrounding the most recently detected unit are marked for vaccination.  Vaccination rings also will be created around any unit that is detected on the same simulation day that ~~the critical number is reached~~ ```the vaccination program is initiated, and “retrospectively” around any units that were detected in the previous few days (the number of days is user-specified)```.  Similarly, vaccination rings will be created around infected units detected on subsequent simulation days. Units marked for vaccination are then treated according to the steps described below.
 
+**Change**: A new global parameter is added in Section [Vaccination](Model-Specification#vaccination). This new parameter is added to the bottom of the **_Global parameters (applied to all production types)_** list:
+
+>   * how far back retrospective vaccination applies (days) (see section [Initiation of a vaccination program](Model-Specification#initiation-of-a-vaccination-program))
+
 **Change**: Several words are removed in Section [Vaccination](Model-Specification#vaccination).  Again this is because the old text made specific mention of a “number of detected units”, which needs to change to more generic wording now that other types of triggers are available.
 
 > The initiation of a vaccination program may be delayed until a certain trigger point is reached ~~in terms of numbers of detected units~~ (see section Initiation of a vaccination program).
