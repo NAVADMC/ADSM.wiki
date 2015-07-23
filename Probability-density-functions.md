@@ -4,6 +4,62 @@ The ADSM team has prepared a detailed explanation of all the types of Probabilit
 
 [Download Probability Density Functions.docx](https://github.com/NAVADMC/ADSM/raw/gh-pages/Probability%20Density%20Functions.docx)
 
+Naming of PDF parameters is inconsistent between reference guides.
+* The XML parameter file format used by NAADSM adopted its naming from the [GNU Scientific Library](http://www.gnu.org/software/gsl/manual/gsl-ref.html#Random-Number-Distributions).
+* The database fields in NAADSM/ADSM adopted their naming from _Risk Analysis: A Quantitative Guide_, 2nd edition, by Vose.
+* The graphical displays in ADSM use the functions from [SciPy](http://docs.scipy.org/doc/scipy/reference/stats.html).
+
+The table below shows how the parameter names match up. In some cases, transformations are required.
+
+PDF Type | NAADSM XML | ADSM Database | SciPy
+---|---|---|---
+Bernoulli | p | | 
+Beta | alpha | |
+     | beta | |
+     | location | |
+     | scale | |
+Beta-pert | min | |
+          | mode | |
+          | max | |
+Binomial | n | |
+         | p | |
+Discrete Uniform | min | |
+                 | max | |
+Exponential | mean | |
+Fixed Value | no parameter name | |
+Gamma | alpha | |
+      | beta | |
+Gaussian | mean | |
+         | stddev | |
+Histogram | | |
+Hypergeometric | d | |
+               | m | |
+               | n | |
+Inverse Gaussian | mu | |
+                 | lambda | |
+Logistic | location | |
+         | scale | |
+Log-logistic | location | |
+             | scale | |
+             | shape | |
+Lognormal | zeta | |
+          | sigma | |
+Negative Binomial | s | |
+                  | p | |
+Pareto | theta | |
+       | a | |
+Pearson V | alpha | |
+          | beta | |
+Piecewise | | |
+Poisson | mean | |
+Triangular | a | |
+           | c | |
+           | b | |
+Uniform | a | |
+        | b | |
+Weibull | alpha | |
+        | beta | |
+
 ### The following is user documentation from the legacy NAADSM application that still needs to be updated:
 
 # pdfs in NAADSM
