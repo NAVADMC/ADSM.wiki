@@ -10,6 +10,7 @@ Links to the most important top level pages are here:
 * [[Probability Density Functions]]
 * [[Lexicon of Disease Spread Modelling terms]]
 * [[Exporting to Statistical Programs]]
+* [[Version Guide]]
 
 ## Developer's Guide
 * [[ADSM Program Architecture]]
