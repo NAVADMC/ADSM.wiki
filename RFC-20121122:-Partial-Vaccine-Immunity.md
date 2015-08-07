@@ -153,8 +153,13 @@ Even with the better error calculation, there are still a small number of cases 
 
 The fitted curves were turned into a regression problem, in which 3 outputs must be predicted given 28 inputs. The 3 outputs are the values for _shift, lengthen, flatten_. The 28 inputs were derived from the existing _herd_-level parameters that are readily available in ADSM, plus the two new parameters, percent of individuals expected to become vaccine immune and timing of vaccination relative to infection.
 
------
+##Experiment 3 results
 
-For high potency vaccine:
-  * keep 3-5 day delay to immunity
-  * 6 month vaccine immune period
+The regression models for the vaccination-then-infection runs were:
+  * o1 = e^(2.3925 - .7178×i28 + .9181×i28<sup>2</sup>) – 10
+  * o2 = e^(-.1547 + 1.2276×i28 – 1.4369×i28<sup>2</sup>)
+  * o3 = .8830 - .0012×i27 - 1.0969×i28 + .2359×i28<sup>2</sup>
+
+The regression models for the infection-then-vaccination runs were:
+  * o2 = 1.0588 - .0100×i27 + .0002×i27<sup>2</sup> + .0485×i28
+  * o3 = 1.0126 - .1894×i2 + .0292×i27 - .0007*i27<sup>2</sup> + .1650×i28 - .2816×i28<sup>2</sup>
