@@ -168,4 +168,4 @@ The regression models for the infection-then-vaccination runs were:
 Where
   * i2 = 25% point in the herd-level latent period, that is, the point on the _x_-axis where 25% of the area under the probability density function lies to the left of that point
   * i27 = day of vaccination relative to day of infection
-  * i28 = percent of individuals expected to become vaccine immune
+  * i28 = fraction of individuals expected to become vaccine immune (0–1.0)
