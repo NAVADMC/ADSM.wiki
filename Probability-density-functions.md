@@ -13,7 +13,7 @@ The table below shows how the parameter names match up. In some cases, transform
 
 PDF Type | NAADSM XML | ADSM Database | SciPy
 ---|---|---|---
-Bernoulli | p | | 
+Bernoulli | p | p | 
 Beta | alpha | alpha |
      | beta | alpha2 |
      | location | min |
@@ -42,8 +42,8 @@ Logistic | location | location |
 Log-logistic | location | location |
              | scale | scale |
              | shape | shape |
-Lognormal | zeta | |
-          | sigma | |
+Lognormal | zeta | mean = exp( zeta + sigma<sup>2</sup>/2 )|
+          | sigma | std_dev = sqrt(exp( 2*zeta + sigma<sup>2</sup> ) * (exp(sigma<sup>2</sup>) - 1)) |
 Negative Binomial | s | s |
                   | p | p |
 Pareto | theta | theta |
@@ -259,5 +259,4 @@ You may want to export the bin ranges and proportions of a histogram pdf for use
 
 # For advanced users: Manipulating pdf parameters in plain text
 Pdfs are copied to the Microsoft Windows clipboard in plain-text format.  You can see this if you copy a pdf from NAADSM and paste it into a plain-text editor like the Notepad utility included with Microsoft Windows.  If you carefully edit this plain-text representation, you can copy and paste it back into NAADSM.  This feature may be particularly useful if you use another script or application to produce your pdfs: writing a script or program that produces pdfs for NAADSM can be accomplished just by following the format of the plain-text representation of NAADSM pdfs.
-
 
