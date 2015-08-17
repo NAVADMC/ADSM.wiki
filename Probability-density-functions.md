@@ -14,51 +14,51 @@ The table below shows how the parameter names match up. In some cases, transform
 PDF Type | NAADSM XML | ADSM Database | SciPy
 ---|---|---|---
 Bernoulli | p | | 
-Beta | alpha | |
-     | beta | |
-     | location | |
-     | scale | |
-Beta-pert | min | |
-          | mode | |
-          | max | |
-Binomial | n | |
-         | p | |
-Discrete Uniform | min | |
-                 | max | |
-Exponential | mean | |
-Fixed Value | no parameter name | |
-Gamma | alpha | |
-      | beta | |
-Gaussian | mean | |
-         | stddev | |
+Beta | alpha | alpha |
+     | beta | alpha2 |
+     | location | min |
+     | scale | max |
+Beta-pert | min | min |
+          | mode | mode |
+          | max | max |
+Binomial | n | s |
+         | p | p |
+Discrete Uniform | min | min |
+                 | max | max |
+Exponential | mean | mean |
+Fixed Value | no parameter name | mode |
+Gamma | alpha | alpha |
+      | beta | beta |
+Gaussian | mean | mean |
+         | stddev | std_dev |
 Histogram | | |
-Hypergeometric | d | |
-               | m | |
-               | n | |
-Inverse Gaussian | mu | |
-                 | lambda | |
-Logistic | location | |
-         | scale | |
-Log-logistic | location | |
-             | scale | |
-             | shape | |
+Hypergeometric | d | d |
+               | m | m |
+               | n | n |
+Inverse Gaussian | mu | mean |
+                 | lambda | shape |
+Logistic | location | location |
+         | scale | scale |
+Log-logistic | location | location |
+             | scale | scale |
+             | shape | shape |
 Lognormal | zeta | |
           | sigma | |
-Negative Binomial | s | |
-                  | p | |
-Pareto | theta | |
-       | a | |
-Pearson V | alpha | |
-          | beta | |
+Negative Binomial | s | s |
+                  | p | p |
+Pareto | theta | theta |
+       | a | a |
+Pearson V | alpha | alpha |
+          | beta | beta |
 Piecewise | | |
-Poisson | mean | |
-Triangular | a | |
-           | c | |
-           | b | |
-Uniform | a | |
-        | b | |
-Weibull | alpha | |
-        | beta | |
+Poisson | mean | mean |
+Triangular | a | min |
+           | c | mode |
+           | b | max |
+Uniform | a | min |
+        | b | max |
+Weibull | alpha | alpha |
+        | beta | beta |
 
 ### The following is user documentation from the legacy NAADSM application that still needs to be updated:
 
