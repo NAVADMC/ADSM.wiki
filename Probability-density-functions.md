@@ -10,27 +10,23 @@ Naming of PDF parameters is inconsistent between reference guides.
 * The graphical displays in ADSM use the functions from [SciPy](http://docs.scipy.org/doc/scipy/reference/stats.html).
 
 The table below shows how the parameter names match up. In some cases, transformations are required.
+* When there is an expression in the “ADSM Database” column, the expression assumes we are taking the parameters from NAADSM XML and placing them into the database.
+* When there is an expression in the “SciPy” column, the expression assumes we are taking the parameters from the ADSM database and creating a SciPy object. SciPy uses a mix of positional and named arguments.
 
 PDF Type | NAADSM XML | ADSM Database | SciPy
 ---|---|---|---
 Bernoulli | p | p | 
-Beta | alpha | alpha |
-     | beta | alpha2 |
-     | location | min |
-     | scale | max |
+Beta | <ul><li>alpha</li><li>beta</li><li>location</li><li>scale</li></ul> | <ul><li>alpha</li><li>alpha2</li><li>min</li><li>max</li></ul> | scipy.stats.beta(<br> alpha,<br> alpha2,<br> loc=min,<br> scale=max-min<br>)
 Beta-pert | min | min |
           | mode | mode |
           | max | max |
-Binomial | n | s |
-         | p | p |
+Binomial | <ul><li>n</li><li>p</li></ul> | <ul><li>s</li><li>p</li></ul> | scipy.stats.binom(<br> s,<br> p<br>) |
 Discrete Uniform | min | min |
                  | max | max |
-Exponential | mean | mean |
-Fixed Value | no parameter name | mode |
-Gamma | alpha | alpha |
-      | beta | beta |
-Gaussian | mean | mean |
-         | stddev | std_dev |
+Exponential | mean | mean | scipy.stats.expon(<br> scale=mean<br>) |
+Fixed Value | no parameter name | mode | Not offered in SciPy? Use a narrow uniform instead
+Gamma | <ul><li>alpha</li><li>beta</li></ul> | <ul><li>alpha</li><li>beta</li></ul> | scipy.stats.gamma(<br> alpha,<br> scale=beta,<br> loc=0<br>) |
+Gaussian | <ul><li>mean</li><li>stddev</li></ul> | <ul><li>mean</li><li>std_dev</li></ul> | scipy.stats.norm(<br> loc=mean,<br> scale=std_dev<br>) | 
 Histogram | | |
 Hypergeometric | d | d |
                | m | m |
@@ -259,4 +255,3 @@ You may want to export the bin ranges and proportions of a histogram pdf for use
 
 # For advanced users: Manipulating pdf parameters in plain text
 Pdfs are copied to the Microsoft Windows clipboard in plain-text format.  You can see this if you copy a pdf from NAADSM and paste it into a plain-text editor like the Notepad utility included with Microsoft Windows.  If you carefully edit this plain-text representation, you can copy and paste it back into NAADSM.  This feature may be particularly useful if you use another script or application to produce your pdfs: writing a script or program that produces pdfs for NAADSM can be accomplished just by following the format of the plain-text representation of NAADSM pdfs.
-
