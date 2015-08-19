@@ -17,38 +17,27 @@ PDF Type | NAADSM XML | ADSM Database | SciPy
 ---|---|---|---
 Bernoulli | <ul><li>p</li></ul> | <ul><li>p</li></ul> | scipy.stats.bernoulli(<br> p<br>) |
 Beta | <ul><li>alpha</li><li>beta</li><li>location</li><li>scale</li></ul> | <ul><li>alpha</li><li>alpha2</li><li>min</li><li>max</li></ul> | scipy.stats.beta(<br> alpha,<br> alpha2,<br> loc=min,<br> scale=max-min<br>)
-Beta-pert | <ul><li>min</li><li>mode</li><li>max</li></ul> | <ul><li>min</li><li>mode</li><li>max</li></ul> | 		d = (min + 4\*mode + max)/6<br>alpha = 6\*((d - min)/(max - min))<br>beta = 6\*((max - d)/(max - min))<br>scipy.stats.beta(<br> alpha,<br> beta,<br> loc=min,<br> scale=max-min<br>) |
+Beta-pert | <ul><li>min</li><li>mode</li><li>max</li></ul> | <ul><li>min</li><li>mode</li><li>max</li></ul> | 		d = (min + 4\*mode + max)/6<br><br>alpha = 6\*((d - min)/(max - min))<br><br>beta = 6\*((max - d)/(max - min))<br><br>scipy.stats.beta(<br> alpha,<br> beta,<br> loc=min,<br> scale=max-min<br>) |
 Binomial | <ul><li>n</li><li>p</li></ul> | <ul><li>s</li><li>p</li></ul> | scipy.stats.binom(<br> s,<br> p<br>) |
-Discrete Uniform | min | min |
-                 | max | max |
-Exponential | mean | mean | scipy.stats.expon(<br> scale=mean<br>) |
-Fixed Value | no parameter name | mode | Not offered in SciPy? Use a narrow uniform instead
+Discrete Uniform | <ul><li>min</li><li>max</li></ul> | <ul><li>min</li><li>max</li></ul> | scipy.stats.randint(<br> min,<br> max<br>) |
+Exponential | <ul><li>mean</li></ul> | <ul><li>mean</li></ul> | scipy.stats.expon(<br> scale=mean<br>) |
+Fixed Value | no parameter name | <ul><li>mode</li></ul> | Not offered in SciPy? Use a narrow uniform instead
 Gamma | <ul><li>alpha</li><li>beta</li></ul> | <ul><li>alpha</li><li>beta</li></ul> | scipy.stats.gamma(<br> alpha,<br> scale=beta,<br> loc=0<br>) |
 Gaussian | <ul><li>mean</li><li>stddev</li></ul> | <ul><li>mean</li><li>std_dev</li></ul> | scipy.stats.norm(<br> loc=mean,<br> scale=std_dev<br>) | 
 Histogram | | |
-Hypergeometric | d | d |
-               | m | m |
-               | n | n |
-Inverse Gaussian | mu | mean |
-                 | lambda | shape |
+Hypergeometric | <ul><li>d</li><li>m</li><li>n</li></ul> | <ul><li>d</li><li>m</li><li>n</li></ul> | |
+Inverse Gaussian | <ul><li>mu</li><li>lambda</li></ul> | <ul><li>mean</li><li>shape</li></ul> | |
 Logistic | <ul><li>location</li><li>scale</li></ul> | <ul><li>location</li><li>scale</li></ul> | scipy.stats.logistic(<br> loc=location,<br> scale=scale<br>) |
 Log-logistic | <ul><li>location</li><li>scale</li><li>shape</li></ul> | <ul><li>location</li><li>scale</li><li>shape</li></ul> | scipy.stats.fisk(<br> shape,<br> loc=location,<br> scale=scale<br>) |
-Lognormal | zeta | mean = exp( zeta + sigma<sup>2</sup>/2 )|
-          | sigma | std_dev = sqrt(exp( 2*zeta + sigma<sup>2</sup> ) * (exp(sigma<sup>2</sup>) - 1)) |
+Lognormal | <ul><li>zeta</li><li>sigma</li></ul> | <ul><li>mean = exp( zeta + sigma<sup>2</sup>/2 )</li><li>std_dev = sqrt(exp( 2*zeta + sigma<sup>2</sup> ) * (exp(sigma<sup>2</sup>) - 1))</li></ul> | |
 Negative Binomial | <ul><li>s</li><li>p</li></ul> | <ul><li>s</li><li>p</li></ul> | scipy.stats.nbinom(<br> s,<br> p<br>) |
-Pareto | theta | theta |
-       | a | a |
-Pearson V | alpha | alpha |
-          | beta | beta |
+Pareto | <ul><li>theta</li><li>a</li></ul> | <ul><li>theta</li><li>a</li></ul> | |
+Pearson V | <ul><li>alpha</li><li>beta</li></ul> | <ul><li>alpha</li><li>beta</li></ul> | |
 Piecewise | | |
-Poisson | mean | mean |
-Triangular | a | min |
-           | c | mode |
-           | b | max |
-Uniform | a | min |
-        | b | max |
-Weibull | alpha | alpha |
-        | beta | beta |
+Poisson | <ul><li>mean</li></ul> | <ul><li>mean</li></ul> | |
+Triangular | <ul><li>a</li><li>c</li><li>b</li></ul> | <ul><li>min</li><li>mode</li><li>max</li></ul> | |
+Uniform | <ul><li>a</li><li>b</li></ul> | <ul><li>min</li><li>max</li></ul> | |
+Weibull | <ul><li>alpha</li><li>beta</li></ul> | <ul><li>alpha</li><li>beta</li></ul> | |
 
 ### The following is user documentation from the legacy NAADSM application that still needs to be updated:
 
