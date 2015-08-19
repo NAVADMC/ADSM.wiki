@@ -15,11 +15,9 @@ The table below shows how the parameter names match up. In some cases, transform
 
 PDF Type | NAADSM XML | ADSM Database | SciPy
 ---|---|---|---
-Bernoulli | p | p | 
+Bernoulli | <ul><li>p</li></ul> | <ul><li>p</li></ul> | scipy.stats.bernoulli(<br> p<br>) |
 Beta | <ul><li>alpha</li><li>beta</li><li>location</li><li>scale</li></ul> | <ul><li>alpha</li><li>alpha2</li><li>min</li><li>max</li></ul> | scipy.stats.beta(<br> alpha,<br> alpha2,<br> loc=min,<br> scale=max-min<br>)
-Beta-pert | min | min |
-          | mode | mode |
-          | max | max |
+Beta-pert | <ul><li>min</li><li>mode</li><li>max</li></ul> | <ul><li>min</li><li>mode</li><li>max</li></ul> | 		d = (min + 4\*mode + max)/6<br>alpha = 6\*((d - min)/(max - min))<br>beta = 6\*((max - d)/(max - min))<br>scipy.stats.beta(<br> alpha,<br> beta,<br> loc=min,<br> scale=max-min<br>) |
 Binomial | <ul><li>n</li><li>p</li></ul> | <ul><li>s</li><li>p</li></ul> | scipy.stats.binom(<br> s,<br> p<br>) |
 Discrete Uniform | min | min |
                  | max | max |
@@ -33,15 +31,11 @@ Hypergeometric | d | d |
                | n | n |
 Inverse Gaussian | mu | mean |
                  | lambda | shape |
-Logistic | location | location |
-         | scale | scale |
-Log-logistic | location | location |
-             | scale | scale |
-             | shape | shape |
+Logistic | <ul><li>location</li><li>scale</li></ul> | <ul><li>location</li><li>scale</li></ul> | scipy.stats.logistic(<br> loc=location,<br> scale=scale<br>) |
+Log-logistic | <ul><li>location</li><li>scale</li><li>shape</li></ul> | <ul><li>location</li><li>scale</li><li>shape</li></ul> | scipy.stats.fisk(<br> shape,<br> loc=location,<br> scale=scale<br>) |
 Lognormal | zeta | mean = exp( zeta + sigma<sup>2</sup>/2 )|
           | sigma | std_dev = sqrt(exp( 2*zeta + sigma<sup>2</sup> ) * (exp(sigma<sup>2</sup>) - 1)) |
-Negative Binomial | s | s |
-                  | p | p |
+Negative Binomial | <ul><li>s</li><li>p</li></ul> | <ul><li>s</li><li>p</li></ul> | scipy.stats.nbinom(<br> s,<br> p<br>) |
 Pareto | theta | theta |
        | a | a |
 Pearson V | alpha | alpha |
