@@ -31,7 +31,7 @@ Logistic | <ul><li>location</li><li>scale</li></ul> | <ul><li>location</li><li>s
 Log-logistic | <ul><li>location</li><li>scale</li><li>shape</li></ul> | <ul><li>location</li><li>scale</li><li>shape</li></ul> | scipy.stats.fisk(<br> shape,<br> loc=location,<br> scale=scale<br>) |
 Lognormal | <ul><li>zeta</li><li>sigma</li></ul> | <ul><li>mean = exp( zeta + sigma<sup>2</sup>/2 )</li><li>std_dev = sqrt(exp( 2*zeta + sigma<sup>2</sup> ) * (exp(sigma<sup>2</sup>) - 1))</li></ul> | |
 Negative Binomial | <ul><li>s</li><li>p</li></ul> | <ul><li>s</li><li>p</li></ul> | scipy.stats.nbinom(<br> s,<br> p<br>) |
-Pareto | <ul><li>theta</li><li>a</li></ul> | <ul><li>theta</li><li>a</li></ul> | |
+Pareto | <ul><li>theta</li><li>a</li></ul> | <ul><li>theta</li><li>a</li></ul> | scipy.stats.pareto(<br> theta,<br> scale=a<br>) |
 Pearson V | <ul><li>alpha</li><li>beta</li></ul> | <ul><li>alpha</li><li>beta</li></ul> | |
 Piecewise | | |
 Poisson | <ul><li>mean</li></ul> | <ul><li>mean</li></ul> | scipy.stats.poisson(<br> mean<br>) |
