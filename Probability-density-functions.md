@@ -37,7 +37,7 @@ Piecewise | | |
 Poisson | <ul><li>mean</li></ul> | <ul><li>mean</li></ul> | scipy.stats.poisson(<br> mean<br>) |
 Triangular | <ul><li>a</li><li>c</li><li>b</li></ul> | <ul><li>min</li><li>mode</li><li>max</li></ul> | scipy.stats.triang(<br> (mode-min)/(max-min),<br> loc=min,<br> scale=max-min<br>) |
 Uniform | <ul><li>a</li><li>b</li></ul> | <ul><li>min</li><li>max</li></ul> | scipy.stats.uniform(<br> loc=min,<br> scale=max-min<br>) |
-Weibull | <ul><li>alpha</li><li>beta</li></ul> | <ul><li>alpha</li><li>beta</li></ul> | |
+Weibull | <ul><li>alpha</li><li>beta</li></ul> | <ul><li>alpha</li><li>beta</li></ul> | scipy.stats.weibull_min(<br> alpha,<br> scale=beta<br>) |
 
 ### The following is user documentation from the legacy NAADSM application that still needs to be updated:
 
