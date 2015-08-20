@@ -25,7 +25,7 @@ Fixed Value | no parameter name | <ul><li>mode</li></ul> | Not offered in SciPy?
 Gamma | <ul><li>alpha</li><li>beta</li></ul> | <ul><li>alpha</li><li>beta</li></ul> | scipy.stats.gamma(<br> alpha,<br> scale=beta,<br> loc=0<br>) |
 Gaussian | <ul><li>mean</li><li>stddev</li></ul> | <ul><li>mean</li><li>std_dev</li></ul> | scipy.stats.norm(<br> loc=mean,<br> scale=std_dev<br>) | 
 Histogram | | |
-Hypergeometric | <ul><li>d</li><li>m</li><li>n</li></ul> | <ul><li>d</li><li>m</li><li>n</li></ul> | |
+Hypergeometric | <ul><li>d</li><li>m</li><li>n</li></ul> | <ul><li>d</li><li>m</li><li>n</li></ul> | scipy.stats.hypergeom(<br> m,<br> d,<br> n<br>) |
 Inverse Gaussian | <ul><li>mu</li><li>lambda</li></ul> | <ul><li>mean</li><li>shape</li></ul> | |
 Logistic | <ul><li>location</li><li>scale</li></ul> | <ul><li>location</li><li>scale</li></ul> | scipy.stats.logistic(<br> loc=location,<br> scale=scale<br>) |
 Log-logistic | <ul><li>location</li><li>scale</li><li>shape</li></ul> | <ul><li>location</li><li>scale</li><li>shape</li></ul> | scipy.stats.fisk(<br> shape,<br> loc=location,<br> scale=scale<br>) |
