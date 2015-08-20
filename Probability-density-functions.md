@@ -34,7 +34,7 @@ Negative Binomial | <ul><li>s</li><li>p</li></ul> | <ul><li>s</li><li>p</li></ul
 Pareto | <ul><li>theta</li><li>a</li></ul> | <ul><li>theta</li><li>a</li></ul> | |
 Pearson V | <ul><li>alpha</li><li>beta</li></ul> | <ul><li>alpha</li><li>beta</li></ul> | |
 Piecewise | | |
-Poisson | <ul><li>mean</li></ul> | <ul><li>mean</li></ul> | |
+Poisson | <ul><li>mean</li></ul> | <ul><li>mean</li></ul> | scipy.stats.poisson(<br> mean<br>) |
 Triangular | <ul><li>a</li><li>c</li><li>b</li></ul> | <ul><li>min</li><li>mode</li><li>max</li></ul> | |
 Uniform | <ul><li>a</li><li>b</li></ul> | <ul><li>min</li><li>max</li></ul> | |
 Weibull | <ul><li>alpha</li><li>beta</li></ul> | <ul><li>alpha</li><li>beta</li></ul> | |
