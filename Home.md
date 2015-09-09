@@ -19,10 +19,9 @@ Links to the most important top level pages are here:
 * [[Command Line Version Installation Guide]]
 * [[Benchmarking and Profiling]]
 
+## Designs / Mockups
+* [[Index of Design Specifications]]
 
 ## Creating Documentation and Testing
 * [Adding a Table of Contents](http://blackbe.lt/github-wiki-sidebar-table-contents-header-footer/)
 * [[Testing Procedure]]
-
-## Roadmap
-* [[Roadmap]]
