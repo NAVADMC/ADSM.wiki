@@ -1,4 +1,4 @@
-Welcome to the Animal Disease Spread Model wiki!
+Welcome to the Animal Disease Spread Model wiki.
 
 Links to the most important top level pages are here:
 ## User Guide
