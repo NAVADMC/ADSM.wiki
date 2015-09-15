@@ -9,6 +9,7 @@ This page contains a few notes that could be useful when manually exporting to a
 
 ### Codes that are used in ADSM Output
 If you are looking at the raw values inside of a database file, these are the codes used for Unit status:
+
 ![](https://cloud.githubusercontent.com/assets/6644604/3346650/b5c2ee82-f8c9-11e3-805a-43f6349abefe.png)
 
 ## Programs Analysts use 
