@@ -17,3 +17,5 @@ ActiveSession needs to be kept separate for each user/session. One way to do thi
 
 Ideally, we had hoped to move away from using sqlite files on the Cloud version and actually merge in all user's data into a single postgres database. Each scenario would need to be encapsulated in a larger project object and have foreignkeys to all the required data and the user who owns it.
 There would need to be a method for extracting results out and storing it in a sqlite file for download to the user's machine.
+
+It should be noted that if you stay with uploaded sqlite files, you need to protect them. Keep all uploaded files in the media folder (possibly sorted into sub folders). Add a url to media in the main url file to override anything on the main hosting server (don't have a media override in apache or nginx). Then do permission checking before serving up files. A good reference is this http://stackoverflow.com/questions/15951014/django-private-file-upload
