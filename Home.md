@@ -18,6 +18,7 @@ Links to the most important top level pages are here:
 * [Readme to Setup a Development Environment](https://github.com/NAVADMC/SpreadModel/blob/master/README.md)
 * [[Command Line Version Installation Guide]]
 * [[Benchmarking and Profiling]]
+* [[Adding Multi User Support]]
 
 ## Designs / Mockups
 * [[Index of Design Specifications]]
