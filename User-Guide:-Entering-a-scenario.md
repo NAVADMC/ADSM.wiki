@@ -1,3 +1,6 @@
+### Legacy Documentation:
+_This document is for the previous version of NAADSM, the Windows based program from 2009.  This Documentation needs to be updated for the newer ADSM developed in 2015._
+
 To enter all the parameters needed to create a scenario in NAADSM, you need to:
 
 Create an empty file scenario [Create](https://github.com/NAVADMC/SpreadModel/wiki/Details-of-entering-a-scenario#create-an-empty-scenario-file)
