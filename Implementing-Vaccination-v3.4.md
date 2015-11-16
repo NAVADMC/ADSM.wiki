@@ -1,7 +1,5 @@
 This document describes the implementation of vaccination in ADSM 3.4.
 
-This document refers frequently to the [Model Specification](Model-Specification).
-
 # Problem statement
 
 In versions of ADSM up to and including 3.3, the priority system for vaccination was based on production type, reason for vaccination, and time waiting.  This system is fairly static: once a unit is flagged for vaccination, there is not much opportunity for it to move around within the priority system.  The only time a unit’s priority changes is if it is flagged for vaccination again, but for a different reason that outranks the previous reason.
@@ -12,7 +10,7 @@ In ADSM 3.4, it will be possible to prioritize vaccination to produce outside-in
 
 [Figure 1](#figure-1) shows how pending vaccinations were stored in ADSM 3.3.  The figure shows just the cases where production type has priority over reason.  The queues of pending vaccinations capture the time waiting (older ↔ newer), and the vertical ordering of the queues captures the importance of different production type/reason combinations.
 
-| <a name="figure-1"/><img src="http://navadmc.github.io/ADSM/images/adsm_33_priority_queues_prt1.svg" width="66%"> |
+| <a name="figure-1"/><img src="http://navadmc.github.io/ADSM/images/adsm_33_priority_queues_prt1.svg" width="80%"> |
 | :-----: |
 | Figure 1: The data structure used for priority queues in ADSM 3.3. |
 
