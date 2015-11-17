@@ -43,3 +43,11 @@ The _comparison function_ will be a function that takes 2 scorecards _A_ and _B_
 The comparison function will ask the first prioritizer in the chain to compare scorecards _A_ and _B_.  If the prioritizer decides that _A_ has a higher priority than _B_ (or vice versa) then the sort function is finished.  However, if the prioritizer decides that _A_ and _B_ have equal priority, then the sort function will ask the next prioritizer in the chain to break the tie, and so on down the chain.
 
 There are a variety of sorting functions available, for example, the classic quick sort and merge sort.  I propose to start with qsort but also test [Timsort](https://en.wikipedia.org/wiki/Timsort), an algorithm developed in 2002 that is a hybrid of earlier algorithms and reportedly excels in situations when a list may be in nearly-sorted order already (as is likely to be the case for us).  An open-source implementation is [here](https://github.com/patperry/timsort).
+
+## Data structures for priorities
+
+[Figure 5](#figure-5) shows the data structures used. There is a set ([GHashTable](https://developer.gnome.org/glib/stable/glib-Hash-Tables.html)) of units currently awaiting vaccination; this allows for quick lookups of a unit’s status w.r.t. vaccination when a _request to vaccinate_ or a _request to cancel vaccination_ occurs. There is a list ([GPtrArray](https://developer.gnome.org/glib/stable/glib-Arrays.html)) of scorecards, which is sorted into reverse priority order and used to get the units to vaccinate each day.
+
+| <a name="figure-5"/><img src="http://navadmc.github.io/ADSM/images/adsm_34_vaccination_priority_data_structures.svg" width="100%"> |
+| :-----: |
+| Figure 5: C data structures to store the set of herds currently awaiting vaccination and sort them by priority. |
