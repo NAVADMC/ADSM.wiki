@@ -51,3 +51,81 @@ There are a variety of sorting functions available, for example, the classic qui
 | <a name="figure-5"/><img src="http://navadmc.github.io/ADSM/images/adsm_34_vaccination_priority_data_structures.svg" width="100%"> |
 | :-----: |
 | Figure 5: C data structures to store the set of herds currently awaiting vaccination and sort them by priority. |
+
+## Outside-in/inside-out order
+
+This section will look at some possible ways of expressing the idea of outside-in/inside-out order, find one that produces a sensible-looking result.
+
+Beginning with outside-in order, the first iteration at finding a strategy is:
+
+Create an image in which a single protective vaccination ring is defined.  
+For each point in the image,
+  * find the distance _d_ from the center of the ring  
+  * if _d_ > _r<sub>outer</sub>_ (outer radius), priority = do not vaccinate
+  * if _d_ < _r<sub>inner</sub>_, priority = do not vaccinate
+  * otherwise, priority = (_d_ - _r<sub>inner</sub>_)/(_r<sub>outer</sub>_ - _r<sub>inner</sub>_)
+
+This formula is meant to produce 0 for the lowest priority and 1 for the highest priority.
+
+It creates the pattern seen in [figure 6](#figure-6). The colors follow rainbow order (ROYGBIV), with red being the highest priority and violet, the lowest.  White means “will not be vaccinated”.
+
+| <a name="figure-6"/><img src="http://navadmc.github.io/ADSM/images/adsm34_vaccination_outin_1ring.png" width="75%"> |
+| :-----: |
+| Figure 6. Outside-to-inside priority order. |
+
+As a next check, create an image in which two non-overlapping protective vaccination rings of different sizes are defined.  
+Follow the same rules as before: for each point in the image,
+  * find the distance _d_ from the center of the ring  
+  * if _d_ > _r<sub>outer</sub>_, priority = do not vaccinate
+  * if _d_ < _r<sub>inner</sub>_, priority = do not vaccinate
+  * otherwise, priority = (_d_ - _r<sub>inner</sub>_)/(_r<sub>outer</sub>_ - _r<sub>inner</sub>_)
+
+This produces the pattern seen in [figure 7](#figure-7), which is not correct. The RFC states that 2 rings should maintain the same thickness as they grow.  But it is clear from figure 7 that that is not the case here: as the simulator vaccinates in priority order (following the colors), by the time the simulator is working on the yellow part of the rings, the completed (red) part of the large ring will be twice as thick as the completed part of the small ring.
+
+| <a name="figure-7"/><img src="http://navadmc.github.io/ADSM/images/adsm34_vaccination_outin_2rings_disjoint_wrong.png" width="75%"> |
+| :-----: |
+| Figure 7: Two rings that would not maintain the same thickness as they grow. |
+
+Modify the rules as follows:    
+Begin by finding _w<sub>max</sub>_, the width (_r<sub>outer</sub>_ - _r<sub>inner</sub>_) of the thickest possible ring.  Then for each point in the image,
+  * find the distance _d_ from the center of the ring  
+  * if _d_ > _r<sub>outer</sub>_, priority = do not vaccinate
+  * if _d_ < _r<sub>inner</sub>_, priority = do not vaccinate
+  * otherwise, priority = (_w<sub>max</sub>_ - (_r<sub>outer</sub>_ - _d_)) / _w<sub>max</sub>_
+
+This produces the better outcome seen in [figure 8](#figure-8).
+
+| <a name="figure-8"/><img src="http://navadmc.github.io/ADSM/images/adsm34_vaccination_outin_2rings_disjoint_right.png" width="75%"> |
+| :-----: |
+| Figure 8: Two rings that will maintain the same thickness as they grow. |
+
+Now what happens when rings overlap?  So far it has been possible to define _d_ as “the distance from the center of the ring” because it has been unambiguous which ring each point belongs to.
+
+Try these rules:  
+Begin by finding _w<sub>max</sub>_, the width (_r<sub>outer</sub>_ - _r<sub>inner</sub>_) of the thickest possible ring.  Then for each point in the image,
+  * assign the point as “belonging” to the ring whose center is nearest
+  * _d_ = distance from the center of the ring the point belongs to
+  * if _d_ > _r<sub>outer</sub>_, priority = do not vaccinate
+  * if _d_ < _r<sub>inner</sub>_, priority = do not vaccinate
+  * otherwise, priority = (_w<sub>max</sub>_ - (_r<sub>outer</sub>_ - _d_)) / _w<sub>max</sub>_
+
+This produces the not very appealing outcome seen in [figure 9](#figure-9).
+
+| <a name="figure-9"/><img src="http://navadmc.github.io/ADSM/images/adsm34_vaccination_outin_2rings_overlap_wrong.png" width="50%"> |
+| :-----: |
+| Figure 9. Assigning each point to the ring whose center is nearest. |
+
+Try this modification:  
+Begin by finding _w<sub>max</sub>_, the width (_r<sub>outer</sub>_ - _r<sub>inner</sub>_) of the thickest possible ring.  Then for each point in the image,
+  * for each active ring,
+      * _d_ = distance from the center of this ring
+      * if _d_ > _r<sub>outer</sub>_, priority = do not vaccinate
+      * if _d_ < _r<sub>inner</sub>_, priority = do not vaccinate
+      * otherwise, priority = (_w<sub>max</sub>_ - (_r<sub>outer</sub>_ - _d_)) / _w<sub>max</sub>_
+  * Take the lowest priority found for any active ring.
+
+This produces the better outcome seen in [figure 10](#figure-10).
+
+| <a name="figure-10"/><img src="http://navadmc.github.io/ADSM/images/adsm34_vaccination_outin_2rings_overlap_right.png" width="50%"> |
+| :-----: |
+| Figure 10. Assigning each point the lowest priority it would get from any ring it is in. |
