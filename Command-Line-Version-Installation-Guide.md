@@ -270,3 +270,27 @@ If you will be checking out ADSM from the repository (as opposed to using a `.ta
 ```
 pacman -S git
 ```
+
+The one supporting package that is not provided by the pacman system is the [General Polygon Clipper library](http://www.cs.man.ac.uk/~toby/gpc/#Download). Download the zip file from that webpage. In this example installation, the downloaded file was named `gpc232-release.zip`. Unpack that file and cd into the directory that contains the `gpc.c` file.
+
+Type the commands
+
+```
+cc -c -o gpc.o gpc.c
+ar r libgpcl.a gpc.o
+cp libgpcl.a /usr/local/lib/
+cp gpc.h /usr/local/include/
+mkdir /usr/local/include/gpcl/
+cp gpc.h /usr/local/include/gpcl/
+```
+
+Set up your environment variables. In this example installation, the following lines were added to the `~/.bash_profile` file:
+
+```
+export PATH=$PATH:/mingw64/bin
+export CFLAGS='-I/usr/local/include -I/mingw64/include'
+export LDFLAGS='-L/usr/local/lib -L/usr/lib -L/mingw64/lib'
+export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/mingw64/lib/pkgconfig
+```
+
+The order of directories for LDFLAGS is important. There are conflicting copies of GLib in `/usr/lib` and `/mingw64/lib`, and you want the one in `/usr/lib` to be found first, or you will get obscure linking errors in later steps.
