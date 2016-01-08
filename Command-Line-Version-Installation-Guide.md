@@ -12,6 +12,7 @@
 * [Testing ADSM](#testing-adsm)
 * [Appendix A: Example installations](#appendix-a-example-installations)
   * [Installation on MinGW, single-core](#installation-on-mingw-single-core)
+  * [Installation on MSYS2, single-core](#installation-on-msys2-single-core)
 
 # Introduction
 
@@ -231,3 +232,41 @@ make
 ```
 
 The make command will build the ADSM executables but then stop on an error when it reaches the `doc/diagrams` directory. (The free diagramming tool Dia is not available as a precompiled MinGW package. Compiling Dia just to build the diagrams is outside the scope of these instructions.)
+
+## Installation on MSYS2, single-core
+
+The section covers an installation done on Windows 7 with MSYS2. MSYS2 is now the [preferred build system](http://www.gtk.org/download/windows.php) of the GTK+ project, which produces GLib.
+
+Install MSYS2 following the instructions here:  
+[msys2.github.io](https://msys2.github.io/)  
+In this example installation, the location `C:\msys2` was used.
+
+The home directory when in the MSYS2 Shell shows as `/home/username` ; this directory can also be viewed in Explorer as `C:\msys2\home\username`.
+
+Make sure all MSYS2 packages are up to date:
+
+```
+update-core
+```
+
+Type these commands to install various packages ADSM will need:
+
+```
+pacman -S pkg-config
+pacman -S autoconf
+pacman -S automake-wrapper
+pacman -S gcc
+pacman -S make
+pacman -S bison
+pacman -S glib2-devel
+pacman -S mingw-w64-x86_64-gsl
+pacman -S libsqlite-devel
+pacman -S mingw-w64-x86_64-shapelib
+pacman -S mingw-w64-x86_64-json-glib
+```
+
+If you will be checking out ADSM from the repository (as opposed to using a `.tar.gz` distribution file), then also type:
+
+```
+pacman -S git
+```
