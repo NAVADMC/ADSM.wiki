@@ -101,7 +101,7 @@ mingw-get install msys-zlib
 
 This package will be needed to compile GLib.
 
-Make sure that the environment variables CPPFLAGS and CFLAGS contain `-I/usr/include` and `-I/usr/local/include` and that LDFLAGS contains `-L/usr/lib` and `-L/usr/local/lib`. These can be set directly from the command line:
+Make sure that the environment variables CPPFLAGS and CFLAGS contain `-I/usr/include` and `-I/usr/local/include` and that LIBS contains `-L/usr/lib` and `-L/usr/local/lib`. These can be set directly from the command line:
 
 ```
 export CPPFLAGS='-I/usr/include -I/usr/local/include'
