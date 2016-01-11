@@ -284,6 +284,8 @@ mkdir /usr/local/include/gpcl/
 cp gpc.h /usr/local/include/gpcl/
 ```
 
+Now all of the required packages for ADSM are installed.
+
 Set up your environment variables. In this example installation, the following lines were added to the `~/.bash_profile` file:
 
 ```
@@ -294,3 +296,33 @@ export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/mingw64/lib/pkgconfig
 ```
 
 The order of directories for LDFLAGS is important. There are conflicting copies of GLib in `/usr/lib` and `/mingw64/lib`, and you want the one in `/usr/lib` to be found first, or you will get obscure linking errors in later steps.
+
+cd into the `CEngine` directory in the ADSM source.
+
+Open the file `bootstrap` for editing. Find the line that calls `aclocal` and change that line to:
+
+```
+aclocal -I /share/aclocal/ -I /mingw64/share/aclocal/ -I .
+```
+
+Type the command
+
+```
+sh bootstrap
+```
+
+to create the `configure` script.
+
+Type the command
+
+```
+./configure --disable-debug
+```
+
+Type the command
+
+```
+make
+```
+
+The make command will build the ADSM executables but then stop on an error when it reaches the `doc/diagrams` directory. (The free diagramming tool Dia is not available as a precompiled MinGW package. Compiling Dia just to build the diagrams is outside the scope of these instructions.)
