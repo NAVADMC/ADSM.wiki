@@ -15,4 +15,6 @@ Creates Regression tests and detailed user stories as Selenium Tests.
 # Developer Responsibility
 * For any tests with Issues creating, alter the tests so that they fail if the product is behaving incorrectly  (assertFalse)  (assertRaises).
 * Run the Selenium test suite regularly before committing to master branch.
+* See the [README](/NAVADMC/ADSM#selenium-tests) for instructions on downloading and installing the ChromeDriver software that is needed for running tests.
+* To run the tests, change to the directory containing `manage.py` and type `python manage.py test`.
 
