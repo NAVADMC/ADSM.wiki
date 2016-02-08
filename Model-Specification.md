@@ -35,7 +35,7 @@
 **Specification version 1.1**
 
 * Version 1.0.0 (11 March 2014) — Initial specification, based on NAADSM model specification version 1.2.1.
-* Version 1.1.0 (8 February 2016) — Merged [_RFC 20121029: New Vaccination Triggers_](RFC-20121029:-New-Vaccination-Triggers).
+* Version 1.1.0 (8 February 2016) — Merged _[RFC 20121029: New Vaccination Triggers](/NAVADMC/ADSM/wiki/RFC-20121029:-New-Vaccination-Triggers)_.
 
 # Introduction
 
