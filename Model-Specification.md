@@ -283,7 +283,7 @@ On each day,
 
 Where  
 _DistanceFactor(A,B)_ = (maximum distance of spread - distance from _A_ to _B_) / (maximum distance of spread - 1)  
-_SizeFactor(A)_ = (area under histogram of unit sizes from 0 to size of _A_) × 2
+<a name="airborne-size-factor"/>_SizeFactor(A)_ = (area under histogram of unit sizes from 0 to size of _A_) × 2
 
 The distance between _lat_<sub>1</sub>,_lon_<sub>1</sub> and _lat_<sub>2</sub>,_lon_<sub>2</sub> is approximated as before.
 
