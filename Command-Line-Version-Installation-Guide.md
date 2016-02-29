@@ -11,7 +11,7 @@
 * [Installing ADSM](#installing-adsm)
 * [Testing ADSM](#testing-adsm)
 * [Appendix A: Example installations](#appendix-a-example-installations)
-  * [Installation on MSYS2, single-core](#installation-on-msys2-single-core)
+  * [Installation on MSYS2](#installation-on-msys2)
 
 # Introduction
 
@@ -67,7 +67,7 @@ Knowing the system **package manager** can be helpful.  Some package managers yo
 
 # Appendix A: Example installations
 
-## Installation on MSYS2, single-core
+## Installation on MSYS2
 
 The section covers an installation done on Windows 7 with MSYS2. MSYS2 is now the [preferred build system](http://www.gtk.org/download/windows.php) of the GTK+ project, which produces GLib.
 
@@ -147,6 +147,14 @@ sh bootstrap
 
 to create the `configure` script.
 
+If this step fails with an error message like
+
+```
+’ is already registered with AC_CONFIG_FILES.
+```
+
+it means that DOS/Windows style _line endings_ have been introduced into the file `configure.ac`. Open the file `configure.ac` for editing and change the line endings to Unix style. In [Notepad++](http://notepad-plus-plus.org/), the command to do this is Edit → EOL Conversion → UNIX/OSX Format.
+
 Type the command
 
 ```
@@ -159,4 +167,4 @@ Type the command
 make
 ```
 
-The make command will build the ADSM executables but then stop on an error when it reaches the `doc/diagrams` directory. (The free diagramming tool Dia is not available as a precompiled MinGW package. Compiling Dia just to build the diagrams is outside the scope of these instructions.)
+The make command will build the ADSM executables but then stop on an error when it reaches the `doc/diagrams` directory. (The free diagramming tool Dia is not available as a precompiled MSYS2 package. Compiling Dia just to build the diagrams is outside the scope of these instructions.)
