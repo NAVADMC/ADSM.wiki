@@ -5,7 +5,6 @@
 * [Preliminaries](#preliminaries)
   * [Are you an administrator?](#are-you-an-administrator)
   * [Where should you put the ADSM software?](#where-should-you-put-the-adsm-software)
-  * [Should you do a single-core or parallel installation?](#should-you-do-a-single-core-or-parallel-installation)
 * [Pre-setup checks](#pre-setup-checks)
 * [Installing the packages ADSM needs](#installing-the-packages-adsm-needs)
 * [Installing ADSM](#installing-adsm)
@@ -30,18 +29,6 @@ This document is written for system administrators who will be installing ADSM o
 Do you have administrator or “root” access to the machine you will be installing ADSM on?  If so, you will have more flexibility in deciding where to put the ADSM software, and the installation of libraries required by ADSM may be simpler.
 
 ## Where should you put the ADSM software?
-
-## Should you do a single-core or parallel installation?
-
-ADSM can be compiled as
-  * an executable that runs on a single core
-  * an executable that runs on several cores in an MPI environment
-
-ADSM is a Monte Carlo simulation: it builds up a picture of the _probability distribution_ of its output variables by running a particular scenario many times over.  (Each run of a scenario can potentially follow a different path because of probabilistic elements in the simulation.)
-
-Monte Carlo simulations are easily parallelized, because the many runs of a scenario can simply be divided among the available compute resources.
-
-ADSM can use MPI, the [Message Passing Interface](http://www.mcs.anl.gov/research/projects/mpi/) standard, to allow a simulation to be launched in parallel on many cores, with the many runs of the scenario automatically divided among those cores.  Setting up a parallel environment with MPI is beyond the scope of this document; however, if you already have such an environment set up, ADSM can take advantage of it.  Note however that the MPI option results in the simulator producing multiple output files, which will then need to be combined in post-processing steps.
 
 # Pre-setup checks
 
