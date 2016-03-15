@@ -92,6 +92,8 @@ If you will be checking out ADSM from the repository (as opposed to using a `.ta
 pacman -S git
 ```
 
+> After the original setup, it is good to run `update-core` and `pacman -Syu` periodically to keep your MSYS2 packages up to date.
+
 The one supporting package that is not provided by the pacman system is the [General Polygon Clipper library](http://www.cs.man.ac.uk/~toby/gpc/#Download). Download the zip file from that webpage. In this example installation, the downloaded file was named `gpc232-release.zip`. Unpack that file and cd into the directory that contains the `gpc.c` file.
 
 Type the commands
