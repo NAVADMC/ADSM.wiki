@@ -82,7 +82,7 @@ What should happen?  Intuitively, I think the modeler would expect the new ring 
 
 However, a strict interpretation of “outside-in order” would say that the new ring will steal all the priority for a while, because the new ring has lots of units that are “all the way outside”.  The red unit, which would have been next in line to be vaccinated if the new ring had not appeared, will now be waiting for a while.  It came up in discussions that this may not be realistic: vaccination resources would probably be split between the two rings.
 
-We propose to solve this by creating a new priority option that we will call _round-robin_ priority. Round-robin priority would simply allocate equal amounts of vaccination resources to each ring. If you prioritized by _round-robin first_ and then by _outside-in order second_, you would see both rings growing inwards simultaneously. For the purpose of round-robin priority, a unit will be considered to “belong” to the ring for which the unit is closest to the ring center.
+<a name="round-robin"/>We propose to solve this by creating a new priority option that we will call _round-robin_ priority. Round-robin priority would simply allocate equal amounts of vaccination resources to each ring. If you prioritized by _round-robin first_ and then by _outside-in order second_, you would see both rings growing inwards simultaneously. For the purpose of round-robin priority, a unit will be considered to “belong” to the ring for which the unit is closest to the ring center.
 
 Note that the round-robin cycle may extend over multiple days.  For example, if there are 3 active vaccination rings, but only capacity to vaccinate 2 units per day, then this should happen:  
 day 1: vaccinate 1 unit each from rings 1 & 2  
