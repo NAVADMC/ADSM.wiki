@@ -4,7 +4,7 @@ Links to the most important top level pages are here:
 ## User Guide
 * [[How to Install ADSM]]
     * [[Updating ADSM]]
-* [Basics of Stochastic Modeling]((https://github.com/NAVADMC/SpreadModel/wiki/User-Guide:-Running-the-sample-scenario)
+* [Basics of Stochastic Modeling]((https://github.com/NAVADMC/ADSM/wiki/Basics-of-Stochastic-Modeling)
 * [Running the sample scenario](https://github.com/NAVADMC/SpreadModel/wiki/User-Guide:-Running-the-sample-scenario)
 * [[Model Specification]]
 * [[Probability Density Functions]]
