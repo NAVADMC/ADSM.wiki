@@ -23,7 +23,7 @@ The x and y coordinates of each point (displayed in the panel of the _rel_ edito
 
 If you have defined values for your relational function in another application such as a spreadsheet or statistical package, you may import the point values directly into the _rel_ editor window.  Data should consist of two columns (x and y values) and be in a comma-separated (*.csv) file.  Values along the x axis should be in units appropriate for the _rel_ .  Data can be imported from a file or from the clipboard.  Figure below shows sample data suitable for importing into the _rel_ editor window.  
 
-To import points from a file, use the menu command **File** **Import from file**…  **Import relational function** in the _rel_ editor window.  To import points from the clipboard, use the menu command **Edit** **Import from clipboard** ** Import relational function**.  Assign a name to your new _rel_ in the Function name text box in upper right corner of the _rel_ editor window.  Save the new _rel_ using either the Save button in the lower right corner of the _rel_ editor window or use the **save ** button on the tool bar.
+To import points from a file, use the **Choose File** in the _rel_ editor window.  
 
                    x,    y
                    0,    10
