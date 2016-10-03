@@ -1,6 +1,6 @@
 # _Rels_ in ADSM
 
-Relationships or relational functions (_rels_) are used in situations where one variable is a function of another.  For example, the probability of observing clinical signs in an infected herd is a function of the time since the herd was infected.  New _rels_ may be entered in ADSM by entering adta points or by importing data.
+Relationships or relational functions (_rels_) are used in situations where one variable is a function of another.  For example, the probability of observing clinical signs in an infected herd is a function of the time since the herd was infected.  New _rels_ may be entered in ADSM by entering data points or by importing data.
 
 # Creating a new rel
 ## The Functions Panel
