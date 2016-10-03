@@ -5,7 +5,6 @@ Links to the most important top level pages are here:
 * [[How to Install ADSM]]
     * [[Updating ADSM]]
 * [Running the sample scenario](https://github.com/NAVADMC/SpreadModel/wiki/User-Guide:-Running-the-sample-scenario)
-* [Entering a Scenario](https://github.com/NAVADMC/SpreadModel/wiki/User-Guide:-Entering-a-scenario)
 * [[Model Specification]]
 * [[Probability Density Functions]]
 * [[Lexicon of Disease Spread Modelling terms]]
