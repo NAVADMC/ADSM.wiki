@@ -1,11 +1,11 @@
-ADSM is supplied with a sample scenario, which includes an fake population and parameters for a fictitious disease.  To view and run this sample scenario, start the ADSM application, click the Open button, select SampleScenario.sqlite3.  To make a copy of the Sample Scenario under a new name simply change the scenario name in the header.
+ADSM is supplied with a sample scenario, which includes an fake population and parameters for a fictitious disease.  To view and run this sample scenario, start the ADSM application, select the File Management panel on the right, select SampleScenario.sqlite3.  To make a copy of the Sample Scenario under a new name use the duplicate or Save As button and the prompt to rename the scenario will appear.
 
 ![Rename Scenario Screenshot](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/rename_scenario.png) 
 
 
 ## The starting population
 
-Once you have opened and renamed the scenario, you will see a map of the population. Each dot represents the location of a particular herd.  Note that nearly all Units in the Population have the inital state of "Susceptible". The Unit listed first is "Latent".  This represents a latent infection in the herd, which will be the source of the simulated outbreak.
+Once you have opened and renamed the scenario, select the population module. You will see a map of the population. Each dot represents the location of a particular unit.  Note that nearly all Units in the Population have the inital state of "Susceptible". The Unit listed first is "Latent".  This represents a latent infection in the herd, which will be the source of the simulated outbreak. You can edit the population to change the initial state or other attributes of the population.
 
 ![Initial map of herds in the sample scenario](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/initial_population.png)
 
@@ -19,7 +19,7 @@ To review the parameters for this scenario, you may select any one of the headin
 
 ## Launching the simulation
 
-To start the simulation, click "Run Simulation" in the bottom left hand corner. As the simulation runs, the progress bar under "Results Home" will fill in and turn green when complete. The Results Home page will show a zoomable map of your Population followed by some important median statistics that are useful for understanding the typical outcome.  
+To start the simulation, click "Run Simulation" in the bottom left hand corner. As the simulation runs, the progress bar under "Results Home" will fill in and turn green when complete. The Results Home page will show a map of your Population followed by some important median statistics that are useful for understanding the typical outcome.  
 
 ![Map showing herds position while Simulation is computing](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/pre_map.png)
 
@@ -33,7 +33,7 @@ Once all iterations of the simulation is completed, ADSM will computer a new map
 
 ## Results Details
 
-To dig into the details, one can visit each of the sections in the Results Navigation Panel.  ADSM reports on over 300 variables, broken down by Production Type, Zone, both Zone and Production Type, or reported Daily.  Production Type has the most information and filtered subsections (Exposures, Infections, etc) are listed in the Navigation Panel.  
+To dig into the details, you can visit each of the sections in the Results Navigation Panel.  ADSM reports on over 300 variables, broken down by Production Type, Zone, both Zone and Production Type, or reported Daily.  Production Type has the most information and filtered subsections (Exposures, Infections, etc) are listed in the Navigation Panel.  
 
 ![Tabular View of Results](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/results_table.png)
 
