@@ -7,7 +7,7 @@ ADSM is supplied with a sample scenario, which includes an fake population and p
 
 Once you have opened and renamed the scenario, select the population module. You will see a map of the population. Each dot represents the location of a particular unit.  Note that nearly all Units in the Population have the inital state of "Susceptible". The Unit listed first is "Latent".  This represents a latent infection in the herd, which will be the source of the simulated outbreak. You can edit the population to change the initial state or other attributes of the population.
 
-![Initial map of herds in the sample scenario](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/initial_population.png)
+![Initial map of herds in the sample scenario](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/GoodPop.png)
 
 
 ## The disease scenario
