@@ -14,21 +14,21 @@ Once you have opened and renamed the scenario, select the population module. You
 
 To review the parameters for this scenario, you may select any one of the headings in the Navigation Panel on the left to skip directly to the section of interest.  The Navigation Panel is sorted in the recommended order that a user would fill out the scenario.  
 
-![Menu items for viewing scenario parameters](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/navigation_panel.png)
+![Menu items for viewing scenario parameters](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/userguide_disease.png)
 
 
-## Launching the simulation
+## Ready to Launch the simulation
 
 To start the simulation, click "Run Simulation" in the bottom left hand corner. As the simulation runs, the progress bar under "Results Home" will fill in and turn green when complete. The Results Home page will show a map of your Population followed by some important median statistics that are useful for understanding the typical outcome.  
 
-![Map showing herds position while Simulation is computing](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/pre_map.png)
+![Map showing herds position while Simulation is computing](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/UserGuide_Validate1.png)
 
 
 ## Viewing simulation output
 
 Once all iterations of the simulation is completed, ADSM will computer a new map which shows the distribution of outcomes in all simulations.  Zones coverage is colored from white (1%) up through dark blue (100%).  Unaffected Units are grey squares according to the Unit size.  Affected Units show their distribution of outcomes in three bar graphs: Infected (Red), Vaccinated (Green), and Destroyed (Black).
 
-![Final Population Map](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/zoomed_population.png)
+![Final Population Map](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/UserGuide_output.png)
 
 
 ## Results Details
