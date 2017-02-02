@@ -1,6 +1,6 @@
 ADSM is supplied with a sample scenario, which includes an fake population and parameters for a fictitious disease.  To view and run this sample scenario, start the ADSM application, select the File Management panel on the right, select SampleScenario.sqlite3.  To make a copy of the Sample Scenario under a new name use the duplicate or Save As button and the prompt to rename the scenario will appear.
 
-![Rename Scenario Screenshot](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/sample.png) 
+![Rename Scenario Screenshot](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/Sample.png) 
 
 
 ## The starting population
