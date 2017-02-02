@@ -12,7 +12,7 @@ Once you have opened and renamed the scenario, select the population module. You
 
 ## The disease scenario
 
-To review the parameters for this scenario, you may select any one of the headings in the Navigation Panel on the left to skip directly to the section of interest.  The Navigation Panel is sorted in the recommended order that a user would fill out the scenario.  
+To review the parameters for this scenario, you may select any one of the headings in the Navigation Panel on the left to skip directly to the section of interest.  The Navigation Panel is sorted in the recommended order that a user would fill out the scenario. At the bottom left, there is an option to validate the scenario. Selected this to proceed. 
 
 ![Menu items for viewing scenario parameters](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/userguide_disease.png)
 
