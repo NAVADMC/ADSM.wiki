@@ -35,7 +35,7 @@ Once all iterations of the simulation complete, ADSM will render a new map which
 
 To dig into the details, you can visit each of the sections in the Results Navigation Panel.  ADSM reports on over 300 variables, broken down by Production Type, Zone, both Zone and Production Type, or Control Activity.  Production Type has the most information and filtered subsections (Exposures, Infections, etc) are listed in the Navigation Panel.  
 
-![Tabular View of Results](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/results_table.png)
+![Tabular View of Results](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/Userguide_graph1.png)
 
 The distribution of outcomes for all iterations on every day is represented as a 2D Histogram.  This screenshot shows the outcome over 1,000 iterations for statistical significance (and because these graphs look more interesting).  The 2D Histogram is equivalent to 1,000 line graphs piled into 1 graph.  The color at any point represents the number of lines that overlap at that point.  Dark colors represents the common outcomes >10% while light yellow colors are the outliers.  Keep in mind that these graphs give a lot of screen real estate to outliers.  The boxplots show that the mean is less than 10 while the outliers can reach over 500 Exposures in a single day.   
 
