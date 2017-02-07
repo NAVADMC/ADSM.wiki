@@ -2,7 +2,7 @@ The Results Home provides a visual reference point for exploring the outputs tha
  
 The example images shown in the document are taken from a variety of scenarios to show variations in the outputs. Comparisons of these images will not provide a consistent message.
 
-## Supporting Concepts in Interpreting Results - Managed Workspace
+## Supporting Concepts - Managed Workspace
 
 It is expected that users have a basic understanding of navigation in a file structure. ADSM uses a managed workspace. The application reads and writes to one directory on a user’s computer. This directory is created when the ADSM application is installed, according to the user’s preferences. File Explorer (formerly known as Windows Explorer) or other file management applications can be used to navigate within the file structure. The user may move files into and out of the ADSM Workspace. However, files moved out of the managed workspace will no longer be visible from within ADSM.
 
@@ -13,7 +13,6 @@ ADSM returns more than 240 distinct variables that vary depending on the input p
 * Query and export. Tabular data in raw form are stored in the SQLite database. These data are the base data for all visualizations and provide the granular detail shown in daily time steps. The database files are organized with the name given to the scenario followed by the .sqlite3 extension. These database files are stored in the ADSM Workspace. Accessing and manipulating data at the database level will be documented in the wiki.
 * Supplemental files—details by iteration. Certain datasets can be generated based on user preference. These datasets have the potential to contain many records and therefore are not generated without specific instruction from the user. They are generated in granular detail providing the daily time steps for each iteration that the user has chosen to run. Details are provided later in this document.
 
- 
 The navigation panel on the left presents all the result sets that have been generated. The center panel displays a heat map representation of the outbreak, and a summary of selected variables appears on the right panel.
 At the bottom of the screen is the Generate Summary button, a list of any supplemental files that may have been created, and the Back to Inputs button.
 
@@ -61,7 +60,7 @@ Below the Population Heat map are any supplemental files that may have been gene
 
 3. Daily Exposures. This file details the disease spread through contact. It includes the unit that was the source of the disease exposure and infection and the recipient unit and the contact method that caused the disease spread, as well as other information. 
 
-There is a button to generate a summary report, labeled Calculate Summary CSV. The time to generate this .csv report depends on the number of iterations completed. Since this action adds additional time for processing, it was not incorporated into the general results datasets. When completed, the report path will display icons to delete or download. Please note that the report is already saved into the common ADSM Workspace folder that was created on the original installation of the application. The download options give the user the ability to navigate to another directory to save the report file.  
+There is a button to generate a summary report, labeled Calculate Summary CSV. The time to generate this .csv report depends on the number of iterations completed. Since this action adds additional time for processing, it was not incorporated into the general results datasets. When completed, the report path will display icons to delete or download. Please note that the report is already saved into the common ADSM Workspace. The download options give the user the ability to navigate to another directory to save the report file.  
 
 ![Results Overview](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/ResultsOverview_SummaryFile.png)
 
