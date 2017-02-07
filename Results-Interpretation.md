@@ -60,7 +60,7 @@ Below the Population Heat map are any supplemental files that may have been gene
 
 3. Daily Exposures. This file details the disease spread through contact. It includes the unit that was the source of the disease exposure and infection and the recipient unit and the contact method that caused the disease spread, as well as other information. 
 
-There is a button to generate a summary report, labeled Calculate Summary CSV. The time to generate this .csv report depends on the number of iterations completed. Since this action adds additional time for processing, it was not incorporated into the general results datasets. When completed, the report path will display icons to delete or download. Please note that the report is already saved into the common ADSM Workspace. The download options give the user the ability to navigate to another directory to save the report file.  
+The fourth option is a summary report. There is a button to generate the summary report, labeled Calculate Summary CSV. The time to generate this .csv report depends on the number of iterations completed. Since this action adds additional time for processing, it was not incorporated into the general results datasets. When completed, the report path will display icons to delete or download. Please note that the report is already saved into the common ADSM Workspace. The download options give the user the ability to navigate to another directory to save the report file.  
 
 ![Results Overview](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/ResultsOverview_SummaryFile.png)
 
