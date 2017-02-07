@@ -14,7 +14,7 @@ ADSM returns more than 240 distinct variables that vary depending on the input p
 * Supplemental files—details by iteration. Certain datasets can be generated based on user preference. These datasets have the potential to contain many records and therefore are not generated without specific instruction from the user. They are generated in granular detail providing the daily time steps for each iteration that the user has chosen to run. Details are provided later in this document.
 
 The navigation panel on the left presents all the result sets that have been generated. The center panel displays a heat map representation of the outbreak, and a summary of selected variables appears on the right panel.
-At the bottom of the screen is the Generate Summary button, a list of any supplemental files that may have been created, and the Back to Inputs button.
+At the bottom of the screen is the Calculate Summary button, a list of any supplemental files that may have been created, and the Back to Inputs button.
 
 ![Results Overview](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/ResultsOverview_Map.png)
 
