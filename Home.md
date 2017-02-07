@@ -9,7 +9,7 @@ Links to the most important top level pages are here:
 * [[Model Specification]]
 * [[Probability Density Functions]]
 * [[Lexicon of Disease Spread Modelling terms]]
-* [[Results Interpretation]
+* [[Results Interpretation]]
 * [[Version Guide]]
 
 ## Developer's Guide
