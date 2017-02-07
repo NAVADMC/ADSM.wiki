@@ -2,23 +2,24 @@ The Results Home provides a visual reference point for exploring the outputs tha
  
 The example images shown in the document are taken from a variety of scenarios to show variations in the outputs. Comparisons of these images will not provide a consistent message.
 
-# Supporting Concepts in Interpreting Results - Managed Workspace
+## Supporting Concepts in Interpreting Results - Managed Workspace
 
 It is expected that users have a basic understanding of navigation in a file structure. ADSM uses a managed workspace. The application reads and writes to one directory on a user’s computer. This directory is created when the ADSM application is installed, according to the user’s preferences. File Explorer (formerly known as Windows Explorer) or other file management applications can be used to navigate within the file structure. The user may move files into and out of the ADSM Workspace. However, files moved out of the managed workspace will no longer be visible from within ADSM.
 
-# Results Options
+## Results Options
 
 ADSM returns more than 240 distinct variables that vary depending on the input parameters that were selected. Results from ADSM are presented in several ways.  
 * View the results. Visualizations of results are presented within ADSM in images, graphs, and tables. These viewable results are provided as summarized representations of the data. Details of each of these options are provided in this document.
 * Query and export. Tabular data in raw form are stored in the SQLite database. These data are the base data for all visualizations and provide the granular detail shown in daily time steps. The database files are organized with the name given to the scenario followed by the .sqlite3 extension. These database files are stored in the ADSM Workspace. Accessing and manipulating data at the database level will be documented in the wiki.
 * Supplemental files—details by iteration. Certain datasets can be generated based on user preference. These datasets have the potential to contain many records and therefore are not generated without specific instruction from the user. They are generated in granular detail providing the daily time steps for each iteration that the user has chosen to run. Details are provided later in this document.
+
  
 The navigation panel on the left presents all the result sets that have been generated. The center panel displays a heat map representation of the outbreak, and a summary of selected variables appears on the right panel.
 At the bottom of the screen is the Generate Summary button, a list of any supplemental files that may have been created, and the Back to Inputs button.
 
 ![Results Overview](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/ResultsOverview_Map.png)
 
-# Navigation Tabs
+## Navigation Tabs
 
 The Navigation tabs allow users to browse and visualize each output variable that has been created. The tabs correspond to a table in the scenario’s database. Due to the number of variables, Production Type is broken down into subsets.
 
@@ -32,7 +33,7 @@ An example of New Exposures, regardless of contact method across all Production 
 
 ![Results Overview](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/ResultsOverview_Graph.png)
 
-# Population Heat Map 
+## Population Heat Map 
 
 The grey box in the center displays a relational layout of the units included in the population file. This image shows the population units as they are related to each other based on a coordinate system, but they are not georeferenced or projected for a GIS system. For example, the population of a Texas herd would show the shape of Texas, but there is not a true reference to any geospatial data layers of Texas. The mouse scroll button allows magnification of the map. Resolution of the map is limited. On populations covering a large geographical area, scrolling may be limited and users may not see the details on the units. 
 
@@ -44,13 +45,13 @@ If the unit was infected in any iteration, the symbol changes from a black squar
 
 The color intensity also communicates information about the data. The darker the blue color, the more likely the unit was infected in more iterations. This shows the probability that the unit was in a zone of infection. The colors graduate out to white. This gradation allows the visualization of the full geographical spread of the outbreak over all iterations.
 
-# Selected Variables Summary
+## Selected Variables Summary
 
 The Selected Variables Summary shows a subset of variables that give a high-level overview of the scenario. All variables are available in the Navigation tabs. These variables were selected by CEAH analysts to provide a quick comparison between scenarios. Several items provide both a unit count and an animal count.
 
 ![Results Overview](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/ResultsOverview_SummaryVar.png)
 
-# Supplemental Output files
+## Supplemental Output files
 
 Below the Population Heat map are any supplemental files that may have been generated. Supplemental files are activated in the Output Settings Modules for input. They are saved in the ADSM Workspace under the Scenario Name directory. There are four options for supplemental output:
 1. Daily Unit States. This file is created by iteration, by day, and contains the state of each unit on each day of the iteration.
