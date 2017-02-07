@@ -54,10 +54,14 @@ The Selected Variables Summary shows a subset of variables that give a high-leve
 ## Supplemental Output files
 
 Below the Population Heat map are any supplemental files that may have been generated. Supplemental files are activated in the Output Settings Modules for input. They are saved in the ADSM Workspace under the Scenario Name directory. There are four options for supplemental output:
+
 1. Daily Unit States. This file is created by iteration, by day, and contains the state of each unit on each day of the iteration.
-1. Daily Events. This file details by iteration, by day, and by herd ID every event that takes place and the reason that the event happened.
-1. Daily Exposures. This file details the disease spread through contact. It includes the unit that was the source of the disease exposure and infection and the recipient unit and the contact method that caused the disease spread, as well as other information. 
-1. There is a button to generate a summary report, labeled Calculate Summary CSV. The time to generate this .csv report depends on the number of iterations completed. Since this action adds additional time for processing, it was not incorporated into the general results datasets. When completed, the report path will display icons to delete or download. Please note that the report is already saved into the common ADSM Workspace folder that was created on the original installation of the application. The download options give the user the ability to navigate to another directory to save the report file.  
+
+2. Daily Events. This file details by iteration, by day, and by herd ID every event that takes place and the reason that the event happened.
+
+3. Daily Exposures. This file details the disease spread through contact. It includes the unit that was the source of the disease exposure and infection and the recipient unit and the contact method that caused the disease spread, as well as other information. 
+
+There is a button to generate a summary report, labeled Calculate Summary CSV. The time to generate this .csv report depends on the number of iterations completed. Since this action adds additional time for processing, it was not incorporated into the general results datasets. When completed, the report path will display icons to delete or download. Please note that the report is already saved into the common ADSM Workspace folder that was created on the original installation of the application. The download options give the user the ability to navigate to another directory to save the report file.  
 
 ![Results Overview](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/ResultsOverview_SummaryFile.png)
 
