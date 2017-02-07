@@ -30,7 +30,7 @@ All output variables that have returned data will provide a graphical representa
 
 ![Results Overview](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/ResultsOverview_Graph.png)
 
-An example of New Exposures, regardless of contact method across all Production Types is shown below. On day 1, there are few new exposures, as this example starts from a single index unit. As the outbreak progresses, there are more new exposures. As the outbreak wanes, the number of exposures drops. The string graph with fewer iterations illustrates this jump in exposures with a spike in the line. The heat map with many iterations illustrates this jump in exposures by showing a dark color on day 1 and a color spectrum as fewer units reach a high number of exposures. This illustration allows a visualization of the outliers in this results set. 
+An example of New Exposures, regardless of contact method across all Production Types, is shown below. On day 1, there are few new exposures, as this example starts from a single index unit. As the outbreak progresses, there are more new exposures. As the outbreak wanes, the number of exposures drops. The string graph with fewer iterations illustrates this jump in exposures with a spike in the line. The heat map with many iterations illustrates this jump in exposures by showing a dark color on day 1 and a color spectrum as fewer units reach a high number of exposures. This illustration allows a visualization of the outliers in this results set. 
 
 ## Population Heat Map 
 
