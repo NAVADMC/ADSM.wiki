@@ -2,7 +2,7 @@ The Results Home provides a visual reference point for exploring the outputs tha
  
 The example images shown in the document are taken from a variety of scenarios to show variations in the outputs. Comparisons of these images will not provide a consistent message.
 
-## Supporting Concepts - Managed Workspace
+### Supporting Concepts - Managed Workspace
 
 It is expected that users have a basic understanding of navigation in a file structure. ADSM uses a managed workspace. The application reads and writes to one directory on a user’s computer. This directory is created when the ADSM application is installed, according to the user’s preferences. File Explorer (formerly known as Windows Explorer) or other file management applications can be used to navigate within the file structure. The user may move files into and out of the ADSM Workspace. However, files moved out of the managed workspace will no longer be visible from within ADSM.
 
