@@ -58,5 +58,5 @@ Finally, the main window will open up on the ADSM home screen and you can begin 
 
 Releases of ADSM are only made for major changes in the program.  Updates are available from inside the program for minor tweaks and fixes.  To make sure you are on the very latest version, try [[Updating ADSM]].
 
-Further reading: [[User Guide: Running the sample scenario]]
+Further reading: [[A Quick Start Guide: Running the sample scenario]]
 
