@@ -28,9 +28,9 @@ Variables that were not populated appear under Empty Fields at the bottom of the
 
 All output variables that have returned data will provide a graphical representation of the data. The data will be presented in a string graph when a small number of iterations have been run and will appear as a heat map when a larger number of iterations have been run. A heat map is a two-dimensional representation of data in which values are represented by colors. In ADSM, a larger number of units appears as a darker color and a fewer number of units appears as a lighter color. A box and whisker plot is also provided.
 
-![Results Overview](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/ResultsOverview_Graph.png)
+![Results Overview](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/ResultsOverview_Graph1.png)
 
-An example of New Exposures, regardless of contact method across all Production Types, is shown below. On day 1, there are few new exposures, as this example starts from a single index unit. As the outbreak progresses, there are more new exposures. As the outbreak wanes, the number of exposures drops. The string graph with fewer iterations illustrates this jump in exposures with a spike in the line. The heat map with many iterations illustrates this jump in exposures by showing a dark color on day 1 and a color spectrum as fewer units reach a high number of exposures. This illustration allows a visualization of the outliers in this results set. 
+An example of New Exposures, regardless of contact method across all Production Types, is shown in figure 1. On day 1, there are few new exposures, as this example starts from a single index unit. As the outbreak progresses, there are more new exposures. As the outbreak wanes, the number of exposures drops. The string graph with fewer iterations illustrates this jump in exposures with a spike in the line. The heat map with many iterations illustrates this jump in exposures by showing a dark color on day 1 and a color spectrum as fewer units reach a high number of exposures. This illustration allows a visualization of the outliers in this results set. 
 
 ## Population Heat Map 
 
