@@ -15,7 +15,7 @@ Links to the most important top level pages are here:
 ## Developer's Guide
 * [[ADSM Program Architecture]]
 * [[Code Archaeology]]
-* [Readme to Setup a Development Environment](https://github.com/NAVADMC/SpreadModel/blob/master/README.md)
+* [Readme to Setup a Development Environment](https://github.com/NAVADMC/ADSM#installing-adsm-for-development)
 * [[Benchmarking and Profiling]]
 * [[Multi User Support]]
 
