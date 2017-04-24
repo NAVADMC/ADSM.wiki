@@ -1,16 +1,41 @@
-![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/update1.png)
+## Updating ADSM As An End User
+ADSM has a bundled update program which can handle updating and fixing corrupted installations of the program.  
+This update process works in both Production and Beta releases.
 
-Updates are available from inside ADSM.  A button in the upper right corner shows the current status and allows the user to update whenever they want.  
+### Updating From Within ADSM
+You can update ADSM from within the frontend GUI.
 
-1. Hovering your mouse over the "Check Updates" button will show a version code.  The code is 7 hex characters for example: "5cc5eba".  Please provide this version code whenever you report a bug or create a ticket for ADSM.
-2. Selecting "Check Updates" will check the central server to see if new updates are available.  If there are new updates, the button will change to "Update ADSM".
-    * If there is no update available the button text will not change.
-3. Selecting "Update ADSM" will show a message that ADSM must be restarted in order to update.  You can continue work normally, but save your work.  When you close and open up the program it will update all the core files.  Your scenarios in your workspace will remain unchanged.  The one exception would be the Sample Scenario that comes with ADSM may be updated to be more realistic or useful.
+1. Launch the application.
+1. Open the "Settings Panel" with the cog button on the right.
+1. Your current version will be listed as  
+   "You are running...  
+   x.x.x.x"
+1. Below your current version, one of the following messages will be visible:
+   1. "No updates are available."
+   1. "A newer version of ADSM is available.  
+   x.x.x.x"
+   1. "A newer version of ADSM is available.  
+   Integrity Error!"
+   1. "A newer version of ADSM is available.  
+   New Update Client"
+1. If there are no updates, no button will appear.
+1. If there is a newer version or there us a new Update Client, a button will appear that says "update ADSM".
+   1. Pushing this button will launch the Update Client in a new Terminal Window and automatically close down ADSM.
+   1. This Terminal Window may have prompts which you need to answer by typing 'y' or 'n' and pressing Enter.
+   1. If your User does not have write access to the folder ADSM is installed in, the Update Client may fail. At this point, you will need to follow the instructions for Updating Manually.
+1. If there is an Integirty Error, a button will appear that says "repair installation".
+   1. An Integrity Error may occur if the Update Client detects any of the files that are part of the ADSM program are missing or corrupt.  
+      **NOTE:** The Update Client cannot recover from a missing or corrupt ADSM or NPU executable.
+   1. Pushing this button will launch the Update Client in a new Terminal Window and automatically close down ADSM.
+   1. This Terminal Window may have prompts which you need to answer by typing 'y' or 'n' and pressing Enter.
+   1. If your User does not have write access to the folder ADSM is installed in, the Update Client may fail. At this point, you will need to follow the instructions for Updating Manually.
 
-![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/update_prompt.png)
+### Updating Manually (if Administrator Rights required)
+You can run the Update Client manually outside of the ADSM application.  
+This can be useful if you need to run the update process with elevated rights as an Admin.
 
-4. Next time you start ADSM the terminal will do a bit of extra work on bootup to apply the update.  If the update is successful you will see a new version code when you hover your mouse over "Check Updates".
-
-### Recovery from a bad state
-
-Always backup your Scenario files in a different location before you attempt to fix the ADSM directory.  Several layers of precautions have been installed to prevent ADSM core program files from becoming corrupted.  If somehow, you end up with a bad copy of ADSM either through update or hard drive corruption, there's still a recovery possibility.  There is a separate executable in your ADSM installation directory next to ADSM.exe called `adsm_force_reset_and_update.exe`.  Running this file will discard all local changes to ADSM core files (not your Scenarios) and will get a new version from the server.  This may take a while.  If recovery still doesn't work, delete ADSM and download a new copy from [ADSM Release](https://github.com/NAVADMC/ADSM/releases).
+1. Run 'npu.exe' or 'npu' in the ADSM installation folder.
+   1. On Windows, Right-Click and "Run As Administrator" if required.
+   1. On Linux, use 'sudo' or run as the root user if required.
+1. The Update Client will either launch in a new Terminal Window or run in the active terminal.
+1. This Terminal Window may have prompts which you need to answer by typing 'y' or 'n' and pressing Enter.
