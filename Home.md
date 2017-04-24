@@ -16,7 +16,6 @@ Links to the most important top level pages are here:
 * [[ADSM Program Architecture]]
 * [[Code Archaeology]]
 * [Readme to Setup a Development Environment](https://github.com/NAVADMC/SpreadModel/blob/master/README.md)
-* [[Command Line Version Installation Guide]]
 * [[Benchmarking and Profiling]]
 * [[Multi User Support]]
 
