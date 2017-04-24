@@ -1,62 +1,50 @@
-_This is the development version of the installation guide.  It will need to be updated if we decide to use a self extracting executable._
+## Installing ADSM As An End User
+ADSM can be installed on either x86-64 Windows or x86-64 Debian based Linux Systems (Ubuntu preferred).  
+There is a Beta and Release channel available for installation.
 
-# Windows 7
+### Windows Release Channel
+You can find the latest Release here: https://github.com/NAVADMC/ADSM/releases/latest
 
-Download the Compressed Folder of ADSM by clicking on the link below:
+1. On the latest release page, download the "ADSM_Installer.exe".
+1. Run the installer with admin privileges (ask your IT department for help if needed).
+1. Follow the on screen prompts until "Choose Install Location".
+1. Choose the folder in which to install ADSM. This is where the program will reside. It is generally best to put it in "Program Files".
+1. Next, choose the User Workspace Folder for ADSM. If you are the only user of the computer, you can choose where to store your Workspace Folder (folder of your scenarios). Note that you must have Read/Write access to the chosen folder.  
+   If ADSM is being installed on a shared computer and multiple users will use the program, leave this field BLANK so ADSM will find a suitable Workspace Folder that is writable and unique to each user.
+1. Continue following the on screen prompts.
+1. When installation is complete, find "ADSM.exe" (either a shortcut on your desktop or in the folder you installed ADSM) and run it.
+1. After launching the application, a black Terminal window with white text will appear. You can leave this window alone; some debug messages may appear in it.
+1. A Viewer window will then appear on top of the Terminal window. This is where you will interface with the ADSM program.
+1. To properly exit ADSM, close the Viewer window. Doing so will automatically close the Terminal window after saving and shutting down all processes.
 
-[ADSM Releases](https://github.com/NAVADMC/SpreadModel/releases)
+### Debian Linux Release Channel
+You can find the latest Release here: https://github.com/NAVADMC/ADSM/releases/latest
 
-Be advised this is a very large file >500MB and it will probably take at least 10 minutes to download on a cable modem.  It is not recommended that you download this file over slow connections like Dial-up Modems.  
+An installation process does not yet exist for Linux, so it is best for each user on a machine to download their own local copy of the program.
 
-Once the download is finished, open your download folder.  Finding your download folder is browser specific, but Windows 7 defaults to the User folder called "Downloads" which is listed in the sidebar of File Explorer.
+1. On the latest release page, download the "ADSM.tar.gz".
+1. Extract the package into the folder in which you want ADSM to be installed. It is best to do this somewhere in your User space.
+1. Run the "ADSM" executable in the extracted folder.
+1. After launching the application, a Terminal will appear. You can leave this Terminal alone; some debug messages may appear in it.
+1. A Viewer window will then appear on top of the Terminal window. This is where you will interface with the ADSM program.
+1. To properly exit ADSM, close the Viewer window. Doing so will automatically close the Terminal after saving and shutting down all processes.
 
-![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/file_explorer_downloads.png)
+### Windows And Linux Beta Channel
+You can find the latest Pre-release on the Releases page: https://github.com/NAVADMC/ADSM/releases
 
-#### Chrome Download
-![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/chrome_download.png)  
-_Chrome has a small arrow next to each file that brings up a file menu.  Select "Show in Folder"._
+Beta builds do not come with an installer, so it is best for each user on a machine to download their own local copy of the program.
 
-#### Internet Explorer Download
-![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/ie_download.png)
-_In Internet Explorer, when you click the download link, a prompt will come up.  Select "Save" or "Save As", do not use the "Open" option.  When the file has finished downloading, an orange bar shows up at the bottom with a "Open Folder".  Use this to get to the zip file._
+**WARNING:** If you have a Release installation on your computer, the Beta install MAY **overwrite your scenarios** from the Release version if you didn't specify a custom Workspace directory during Release install.   
+If ADSM is selecting the Workspace directory automatically both the Release and Beta channel will select the same folder.
 
-Once you've opened up your download folder, find the file ADSM_v3...zip and move it to the location you want to install ADSM.  Your Dekstop or Documents folders are easy locations to choose.
-
-![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/drag_to_desktop.png)
-
-Right click on the zip file and select "Extract All..." from the mouse menu.  
-
-![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/extract_all.png)
-
-Windows will bring up an Extract Compressed (Zipped) Folders window.  The default settings look like this and work well in this case, so just click the "Extract" Button.  
-
-![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/extract_all_prompt.png)
-
-Windows will decompress a very large folder (approximately 1.5GB).  This process took 18 minutes on my computer.  Make sure you have sufficient disk space on the hard drive you are putting ADSM on.
-
-![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/run_exe.png)
-
-Now you have a folder with everything you need installed on your computer.  Run (double click) ADSM.exe inside of the new ADSM_v3... folder and it will launch the program.  
-
-![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/firewall_warning.png)
-
-On some machines, a Windows Firewall prompt will appear.  Make sure to click "Allow Access".  
-
-![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/create_desktop_shortcut.png)
-
-While it is building for the first time, create a Desktop shortcut.  Right-click on ADSM.exe > Send To... > Desktop (create shortcut).  This will make it easier to launch ADSM.exe in the future.  
-
-![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/dos_prompt.png)
-
-The first thing to open will be the terminal.  This is the server that hosts ADSM and can usually be ignored, just don't close it.  
-
-![](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/adsm_home.png)
-
-Finally, the main window will open up on the ADSM home screen and you can begin creating your scenario.
-
-# Updating ADSM
-
-Releases of ADSM are only made for major changes in the program.  Updates are available from inside the program for minor tweaks and fixes.  To make sure you are on the very latest version, try [[Updating ADSM]].
-
-Further reading: [[A Quick Start Guide: Running the sample scenario]]
-
+1. On the latest pre-release page, download either "ADSM_vx.x.x.x-beta_windows.zip" or "ADSM_vx.x.x.x-beta_linux.tar.gz"
+1. Extract the package into the folder in which you want ADSM Beta to be installed. It is best to do this somewhere in your User space (a directory your user owns).
+1. If you need to specify a different Workspace Folder to avoid a conflict with a Production Release, follow these steps.
+   1. In your ADSM Beta folder, create a file called "settings.ini".
+   1. Using your favorite text editor, add one of the following lines:
+      1. Windows: `WORKSPACE_PATH = 'DRIVE:\\desired\\path\\to\ADSM Beta Workspace'`
+      1. Linux: `WORKSPACE_PATH = '/desired/path/to/ADSM Beta Workspace'`  
+1. Run the "ADSM_Beta.exe" or "ADSM_Beta" executable in the extracted folder.
+1. After launching the application, a Terminal will appear. You can leave this Terminal alone; runtime and debug messages will appear in it.
+1. A Viewer window will then appear on top of the Terminal window. This is where you will interface with the ADSM Beta program.
+1. To properly exit ADSM Beta, close the Viewer window. Doing so will automatically close the Terminal after saving and shutting down all processes.
