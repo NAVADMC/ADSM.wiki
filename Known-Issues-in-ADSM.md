@@ -18,7 +18,9 @@ When a user attempts to load a population file with the Excel format, an error m
  
 ##  #738 Control Protocol - Trace throws error in validation 
 In certain cases, using the destruction of a trace methods, specifically indirect trace forward, indirect trace backwards, and direct trace backward causes a scenario validation error as follows:
+
 ** ERROR:../modules/trace_destruction_model.c:287:get_priority: assertion failed: (ptr != NULL) 0 [main] adsm_simulation 1280 cygwin_exception::open_stackdumpfile: Dumping stack trace to adsm_simulation.exe.stackdump
+
 This error can be repeated in simple tests, but appears to have some level of complexity when other variables are turned on, and this functionality will sometimes work without error message and will implement destruction of trace methods. 
 
 ## #331 Graphing the Probability Density Functions 
