@@ -3,20 +3,28 @@ The items identified on this page are only those that:
 * Have been identified as bugs, meaning failure of expected action or unexpected action and can be reliably repeated and documented.
 * Likely to be encountered by regular users
 * Considered critical
+
 The Development Team works to set priorities on all work with input from our users, within the constraints of limited funding. On some occasions, these issues cannot be resolved as they involve browser functionality that is out of the ADSM Development Team’s control and that will be noted in the known bug documentation. We also realize that our training material is limited at this time, and are working to get more training options in place.
-List of Issues
-# #810 File Save As causes overwrite of existing files 
+
+# List of Issues
+
+## #810 File Save As causes overwrite of existing files 
+
 Immediate solution is ensure that you are not using the same file name (case matters) when doing a duplicate (Save As) on a file.
 
-#801 Load Population - error message is trimmed
+## #801 Load Population - error message is trimmed
+
 When a user attempts to load a population file with the Excel format, an error message is shown. Recall, accepted formats for population files are .csv and .xml. In Windows 7 ONLY, the error message is trimmed so the user has difficulty accessing the action button. However, the action button will work if clicked, and the message will close. The error message window is not controlled by the ADSM Development Team so we cannot fix this issue. In Windows 10, the full error message is displayed as expected.
- .
-# #738 Control Protocol - Trace throws error in validation 
+ 
+##  #738 Control Protocol - Trace throws error in validation 
 In certain cases, using the destruction of a trace methods, specifically indirect trace forward, indirect trace backwards, and direct trace backward causes a scenario validation error as follows:
 ** ERROR:../modules/trace_destruction_model.c:287:get_priority: assertion failed: (ptr != NULL) 0 [main] adsm_simulation 1280 cygwin_exception::open_stackdumpfile: Dumping stack trace to adsm_simulation.exe.stackdump
 This error can be repeated in simple tests, but appears to have some level of complexity when other variables are turned on, and this functionality will sometimes work without error message and will implement destruction of trace methods. 
-#331Graphing the Probability Density Functions 
+
+## #331 Graphing the Probability Density Functions 
+
 The discrete uniform distribution does not graph exactly as expected. The last point appears to drop, and drop off the graph.
-# #735 Output enhancements - Adq 
+
+## #735 Output enhancements - Adq 
 Variables describing adequate exposure were added to outputs, but some portion of those do not seem to be populating in the database results. The variable for exposure and infection are there, so no data is missing that legacy users would expect.
 
