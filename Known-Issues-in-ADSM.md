@@ -10,7 +10,7 @@ The Development Team works to set priorities on all work with input from our use
 
 ## #810 File Save As causes overwrite of existing files 
 
-Immediate solution is ensure that you are not using the same file name (case matters) when doing a duplicate (Save As) on a file.
+Immediate solution is ensure that you are not using the same file name (case matters) when doing a duplicate (Save As) on a file. Currently, the application doesn't check the file system for a file with the same name. ADSM was designed to be compatible with a a cloud server, therefore the application is purposefully independent.  Checking the file system for duplicate names on a larger file server would take an unknown amount of time, and could create an unexpected delay. At this time, the Development team has chosen not to implement this check.
 
 ## #801 Load Population - error message is trimmed
 
