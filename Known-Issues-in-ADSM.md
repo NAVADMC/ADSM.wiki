@@ -21,7 +21,7 @@ In certain cases, using the destruction of a trace methods, specifically indirec
 
 ** ERROR:../modules/trace_destruction_model.c:287:get_priority: assertion failed: (ptr != NULL) 0 [main] adsm_simulation 1280 cygwin_exception::open_stackdumpfile: Dumping stack trace to adsm_simulation.exe.stackdump
 
-This error can be repeated in simple tests, but appears to have some level of complexity when other variables are turned on, and this functionality will sometimes work without error message and will implement destruction of trace methods. 
+This error can be repeated in simple tests, but appears to have some level of complexity when other variables are turned on, and this functionality will sometimes work without error message and will implement destruction of trace methods. It appears that these methods work when used in combination with a direct trace.  It is unlikely a user would use an indirect trace without implementing a direct trace as well. 
 
 ## #331 Graphing the Probability Density Functions 
 
