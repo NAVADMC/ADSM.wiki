@@ -30,3 +30,5 @@ The discrete uniform distribution does not graph exactly as expected. The last p
 ## #735 Output enhancements - Adq 
 Variables describing adequate exposure were added to outputs, but some portion of those do not seem to be populating in the database results. The variable for exposure and infection are there, so no data is missing that legacy users would expect.
 
+## #713 Abort Button not Working
+Oh no!  I started 1,000 iterations when I wanted to test a few runs!  If the user starts the simulation and quickly realizes they would like to stop it, the abort button does not work immediately.  This is especially true with a large population that takes 20 or 30 seconds to pull into memory.  Work around by allowing at least one iteration to complete before using the abort button - user will be able to see the count of iterations completed in the results window.  The simulation will then stop and finalize with as many iterations as were completed. Delete results, reset iteration count, apply and start again.
