@@ -18,7 +18,7 @@ The SQLIite database behind ADSM can be directly accessed with R using the follo
 
 `setwd("C:/Users/MeSchoenbaum/My Documents/ADSM Workspace")`
 
-`# A certain set of packages are needed how do I get packages when I don't have them?  remove # if needed to run`
+`# A certain set of packages are needed how do I get packages when I don't have them?`
 `#install.packages("RSQLite")  #may be needed`
 `#install.packages("DBI")      #may be needed`
 
