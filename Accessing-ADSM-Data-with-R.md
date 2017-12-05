@@ -6,13 +6,9 @@ As noted previously, examples of queries written in the SQL language are provide
 
 The SQLIite database behind ADSM can be directly accessed with R using the following code:
 
-`# Accessing an ADSM database in SQLite`
-
 `# # sign allows for a comment to be added in code`
 
-`# Make a working directory`
-
-`# this is going to have to point at the ADSM Workspace`
+`# Make a working directory to point at the ADSM Workspace`
 
 `# May vary by user, but usually in Documents`
 
