@@ -17,7 +17,7 @@ If you are looking at the raw values inside of a database file, these are the co
 ![](https://cloud.githubusercontent.com/assets/6644604/3346650/b5c2ee82-f8c9-11e3-805a-43f6349abefe.png)
 
 ## Programs Analysts use 
-* R - support sqlite3 import
+* R - support sqlite3 import, more information at [Accessing ADSM Data with R](https://github.com/NAVADMC/ADSM/wiki/Accessing-ADSM-Data-with-R)
 * SAS - supports sqlite3 import
 * STATA
     * Doesn't support sqlite3 import by default
