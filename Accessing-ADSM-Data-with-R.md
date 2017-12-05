@@ -1,6 +1,6 @@
 Many thanks to Tiffany Timbers for getting us started on data exploration in R!
 
-Review the items from [Exporting to Statistical programs] (https://github.com/NAVADMC/ADSM/wiki/Exporting-to-Statistical-Programs) first to have a general understanding of the concepts behind ADSM. Also, when referring to the Result Interpretation (https://github.com/NAVADMC/ADSM/wiki/Results-Interpretation), this is specifically the query and export portion that will be touched upon in a very simple fashion. 
+Review the items from [Exporting to Statistical programs](https://github.com/NAVADMC/ADSM/wiki/Exporting-to-Statistical-Programs) first to have a general understanding of the concepts behind ADSM. Also, when referring to the Result Interpretation (https://github.com/NAVADMC/ADSM/wiki/Results-Interpretation), this is specifically the query and export portion that will be touched upon in a very simple fashion. 
 
 As noted previously, examples of queries written in the SQL language are provided in the Example Database Queries directory that is installed with ADSM and located in the ADSM Workspace. R embeds the SQL at a specific point in the code. These examples are starting points for users to build on and customize. It is recommended that users pull an organized subset of data to start learning about their outputs, compared with dumping a large, disorganized dataset and attempting to sort it out.
 
