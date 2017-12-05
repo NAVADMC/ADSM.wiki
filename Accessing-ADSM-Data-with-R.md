@@ -7,21 +7,25 @@ As noted previously, examples of queries written in the SQL language are provide
 The SQLIite database behind ADSM can be directly accessed with R using the following code:
 
 `# Accessing an ADSM database in SQLite`
+
 `# # sign allows for a comment to be added in code`
+
 `# Make a working directory`
+
 `# this is going to have to point at the ADSM Workspace`
+
 `# May vary by user, but usually in Documents`
 
 `setwd("C:/Users/MeSchoenbaum/My Documents/ADSM Workspace")`
 
-`# A certain set of packages are needed`
-`# how do I get packages when I don't have them?  remove # if needed to run`
+`# A certain set of packages are needed how do I get packages when I don't have them?  remove # if needed to run`
 `#install.packages("RSQLite")  #may be needed`
 `#install.packages("DBI")      #may be needed`
 
 `library("RSQLite")`
 
 `## connecting using an existing file, `
+
 `## here's where you change the file name if you want to look at another database`
 
 `con = dbConnect(SQLite(), dbname="Sample Scenario with Outputs.sqlite3")`
@@ -37,19 +41,15 @@ The SQLIite database behind ADSM can be directly accessed with R using the follo
 `# Write a query`
 
 `dbGetQuery(con, `
-           `"SELECT iteration,`
-           `day,`
-           `last_day,`
-           `name,`
-           `zonearea,`
-           `zoneperimeter,`
-           `numSeparateAreas `
-           `FROM  Results_dailybyzone r Join ScenarioCreator_zone z  on r.zone_id = z.id`
-           `Where iteration = 1 Order by 1, 2")`
+           `"SELECT iteration, day, last_day, name, zonearea, zoneperimeter, numSeparateAreas `
+           `FROM  Results_dailybyzone r Join ScenarioCreator_zone z  on r.zone_id = z.id Where iteration = 1`
+           `Order by 1, ")`
 
 `# send results into a variable`
+
 `results <- dbSendQuery(con, "SELECT iteration, day, last_day, name, zonearea, zoneperimeter, numSeparateAreas `
-           `FROM  Results_dailybyzone r Join ScenarioCreator_zone z  on r.zone_id = z.id Where iteration = 1 Order by 1, 2")`
+           `FROM  Results_dailybyzone r Join ScenarioCreator_zone z  on r.zone_id = z.id Where iteration = 1 `
+            `Order by 1, 2")`
 
 `# Call some results back`
 
