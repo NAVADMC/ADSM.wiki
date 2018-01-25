@@ -5,7 +5,7 @@ This page contains a few notes that could be useful when manually exporting to a
 * Parameters are in tables starting with Scenariocreator_ and results are in tables starting with Results_
 * Scenarios are stored in the workspace <User>/Documents/ADSM Workspace/ by default
 * Supplemental Files (including the Population Map) are stored in a subdirectory in the workspace using the Scenario name
-* In the ADSM Workspace, there is a directory of Example Database Queries which are SQL queries with documentation that can be used as a starting place for querying the results
+* In the ADSM Workspace, there is a directory of Example Database Queries which are SQL queries with documentation that can be used as a starting place for querying the results. There is also an Example R Code directory to assist with getting started using R code
 * You can use the built-in database browser in ADSM under Settings (the gear icon) and select "Advanced Panel"
     * If you prefer tabular format, we use a variety of programs like [SQLite Administrator](http://sqliteadmin.orbmu2k.de/) - ([discussion](https://github.com/NAVADMC/ADSM/issues/452)).
     * Another query tool option is an add on to Firefox called SQLIte Manager. It is user friendly.
