@@ -4,7 +4,7 @@ Review the items from [Exporting to Statistical programs](https://github.com/NAV
 
 As noted previously, examples of queries written in the SQL language are provided in the Example Database Queries directory that is installed with ADSM and located in the ADSM Workspace. There are also R code examples in the Example R Code directory. R embeds the SQL at a specific point in the code. These examples are starting points for users to build on and customize. It is recommended that users pull an organized subset of data to start learning about their outputs, compared with dumping a large, disorganized dataset and attempting to sort it out.
 
-The SQLIite database behind ADSM can be directly accessed with R using the following code:
+The SQLite database behind ADSM can be directly accessed with R using the following code:
 
 `# # sign allows for a comment to be added in code`
 
