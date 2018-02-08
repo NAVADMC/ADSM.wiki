@@ -424,6 +424,9 @@ case. R=R0(S/N) where S is the number of [susceptible](#susceptible)
 individuals and N is the total number of individuals in the
 population (8). See also [basic reproductive number](#basic-reproductive-number).
 
+### [Ring](#ring)
+ADSM specific definition - A ring is an area of action specifically for the control activities depopulation and vaccination. The ring is radial and the user defines the radius.  A ring does not get named and cannot be distinctly identified in the results outputs. A ring is not the same as a zone.
+
 ### [Run](#run)
 See [iteration](#iteration).
 
