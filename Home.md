@@ -11,6 +11,7 @@ Links to the most important top level pages are here:
 * [[Lexicon of Disease Spread Modelling terms]]
 * [[Population File Requirements]]
 * [[Results Interpretation]]
+* [[Logging/Troubleshooting]]
 
 ## Developer's Guide
 * [ADSM Program Architecture](https://github.com/NAVADMC/ADSM#adsm-project-code-overview)
