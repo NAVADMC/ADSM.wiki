@@ -20,12 +20,12 @@ When a user attempts to load a population file with the Excel format, an error m
 
 Resolution – this error is caused when the incorrect values are provided in the Destruction Reasons order on the main Controls page. In future releases, a priority list will be provided to eliminate the possibility of an incorrect entry.  For production release 3.3.8.6, use the words as provided below:
 If you have checked this, use these words in destruction reason order in preferred order
-use_destruction			Basic
-destroy_direct_back_traces	Trace back direct
-destroy_direct_forward_traces	Trace fwd direct
-destroy_indirect_back_traces	Trace back indirect
-destroy_indirect_forward_traces	Trace fwd indirect
-destruction_is_a_ring_target	Ring
+* use_destruction			Basic
+* destroy_direct_back_traces	Trace back direct
+* destroy_direct_forward_traces	Trace fwd direct
+* destroy_indirect_back_traces	Trace back indirect
+* destroy_indirect_forward_traces	Trace fwd indirect
+* destruction_is_a_ring_target	Ring
 
 problem desription
 In certain cases, using the destruction of a trace methods, specifically indirect trace forward, indirect trace backwards, and direct trace backward causes a scenario validation error as follows:
