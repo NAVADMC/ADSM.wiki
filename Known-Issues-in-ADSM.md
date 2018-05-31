@@ -17,6 +17,17 @@ Immediate solution is ensure that you are not using the same file name (case mat
 When a user attempts to load a population file with the Excel format, an error message is shown. Recall, accepted formats for population files are .csv and .xml. In Windows 7 ONLY, the error message is trimmed so the user has difficulty accessing the action button. However, the action button will work if clicked, and the message will close. The error message window is not controlled by the ADSM Development Team so we cannot fix this issue. In Windows 10, the full error message is displayed as expected.
  
 ##  #738 Control Protocol - Trace throws error in validation 
+
+Resolution – this error is caused when the incorrect values are provided in the Destruction Reasons order on the main Controls page. In future releases, a priority list will be provided to eliminate the possibility of an incorrect entry.  For production release 3.3.8.6, use the words as provided below:
+If you have checked this, use these words in destruction reason order in preferred order
+use_destruction			Basic
+destroy_direct_back_traces	Trace back direct
+destroy_direct_forward_traces	Trace fwd direct
+destroy_indirect_back_traces	Trace back indirect
+destroy_indirect_forward_traces	Trace fwd indirect
+destruction_is_a_ring_target	Ring
+
+problem desription
 In certain cases, using the destruction of a trace methods, specifically indirect trace forward, indirect trace backwards, and direct trace backward causes a scenario validation error as follows:
 
 ** ERROR:../modules/trace_destruction_model.c:287:get_priority: assertion failed: (ptr != NULL) 0 [main] adsm_simulation 1280 cygwin_exception::open_stackdumpfile: Dumping stack trace to adsm_simulation.exe.stackdump
