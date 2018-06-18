@@ -1,12 +1,12 @@
 # Types of input parameters
 
-NAADSM uses many parameters for scenario creation.  Many are require and others are optional, depending on the details associated with each scenario.  This section provides an overview of the types of parameters required to set up or alter a NAADSM scenario.  
+ADSM uses many parameters for scenario creation.  Many are require and others are optional, depending on the details associated with each scenario.  This section provides an overview of the types of parameters required to set up or alter a ADSM scenario.  
 
 ## General types
-There are six general types of parameters used throughout NAADSM: yes/no values, integer values, floating point numbers, probabilities, probability density functions, and relational functions.  The user interface provides hints as to which type of value is required for each parameter, and will not allow users to enter the wrong type.
+There are six general types of parameters used throughout ADSM: yes/no values, integer values, floating point numbers, probabilities, probability density functions, and relational functions.  The user interface provides hints as to which type of value is required for each parameter, and will not allow users to enter the wrong type.
 
 ### Yes/no values
-Many scenario settings in NAADSM may be switched on or off.  Yes/no values (sometimes called true/false or boolean values) like this are usually set via check boxes: a check in the box indicates that the option will be enabled.
+Many scenario settings in ADSM may be switched on or off.  Yes/no values (sometimes called true/false or boolean values) like this are usually set via check boxes: a check in the box indicates that the option will be enabled.
 
 ### Integer values
 Various parameters require whole number values. The user interface will not allow negative or floating point numbers in fields that require integers.
@@ -18,15 +18,15 @@ Floating point (sometimes called real) numbers are integer or non-integer values
 Quite a few model parameters are specified as probabilities, or floating point values between 0 and 1. The user interface will not allow users to enter values outside of the range between 0 and 1 when a probability is required.
 
 ### Probability density functions
-Probability density functions (pdfs) are distributions of values representative of the natural range of possible values for some parameter. Values are drawn stochastically from these distributions as a simulation runs. See [Probability Density Functions](https://github.com/NAVADMC/SpreadModel/wiki/Probability-density-functions#pdfs-in-naadsm) for information on entering and editing pdfs in NAADSM. 
+Probability density functions (pdfs) are distributions of values representative of the natural range of possible values for some parameter. Values are drawn stochastically from these distributions as a simulation runs. See [Probability Density Functions](https://github.com/NAVADMC/SpreadModel/wiki/Probability-density-functions#pdfs-in-naadsm) for information on entering and editing pdfs in ADSM. 
 
 ### Relational functions
-Relationships or relational functions (rels) are used in situations where one variable is a function of another.  See [Relational Functions](https://github.com/NAVADMC/SpreadModel/wiki/Relational-functions#rels-in-NAADSM) for information on creating and editing relational functions in NAADSM. 
+Relationships or relational functions (rels) are used in situations where one variable is a function of another.  See [Relational Functions](https://github.com/NAVADMC/SpreadModel/wiki/Relational-functions#rels-in-NAADSM) for information on creating and editing relational functions in ADSM. 
 
 ## Specific types
 
 ### Units (herds or flocks)
-The smallest unit in a NAADSM scenario is a herd or flock.  "Unit", "herd", and "flock" are used interchangeably in this guide.
+The smallest unit in a ADSM scenario is a herd or flock.  "Unit", "herd", and "flock" are used interchangeably in this guide.
 
 Each unit has the following attributes, which must be specified by the user: 
 * Geolocation, specified by latitude and longitude
@@ -54,7 +54,7 @@ At least one unit in a scenario must be infected, with have an initial disease s
 
 Every unit in a simulation has a production type.  A production type defines a group of herds with similar disease transmission probabilities, disease manifestation, disease detection probabilities, and control strategies.  Production types are typically based on animal species and/or management practices applied to particular types of livestock operations. 
 
-Production types form the basis for many parameters in a NAADSM scenario.  Each production type has the following attributes:
+Production types form the basis for many parameters in a ADSM scenario.  Each production type has the following attributes:
 
 * Duration of the latent, subclinical, clinical, and naturally immune disease stages (probability density functions)
 * Duration of the vaccine immune stage (a probability density function)
