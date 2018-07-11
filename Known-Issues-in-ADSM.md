@@ -39,12 +39,22 @@ In certain cases, using the destruction of a trace methods, specifically indirec
 
 This error can be repeated in simple tests, but appears to have some level of complexity when other variables are turned on, and this functionality will sometimes work without error message and will implement destruction of trace methods. It appears that these methods work when used in combination with a direct trace.  It is unlikely a user would use an indirect trace without implementing a direct trace as well. 
 
+Bug fix implemented in next release.
+
+## #879 Using the user's Unit Identifier - part 1
+### Problem Description
+When Supplemental outputs are run, the additional text appears in the ID fields in the output file.
+### Action
+On import, the user-assigned unitID is imported into the user_notes field (table ScenarioCreator_unit). The column name is added into the field, with a resulting value that looks like “HerdID = 1001”.  If additional fields are in the population import, they are added into the user_notes as well. For example, if you had “county” and a value, it would include “county=Erath”.
+### Work Around
+Use excel or other post processing method to search and replace unwanted text.  A fix in being implemented for next release.
+
 ## #331 Graphing the Probability Density Functions 
 
 The discrete uniform distribution does not graph exactly as expected. The last point appears to drop, and drop off the graph.
 
 ## #735 Output enhancements - Adq 
-Variables describing adequate exposure were added to outputs, but some portion of those do not seem to be populating in the database results. The variable for exposure and infection are there, so no data is missing that legacy users would expect.
+Variables describing adequate exposure were added to outputs, but some portion of those do not seem to be populating in the database results. The variable for exposure and infection are there, so no data is missing that legacy users would expect. Bug fix implemented in next release.
 
 ## #713 Abort Button not Working
 Oh no!  I started 1,000 iterations when I wanted to test a few runs!  If the user starts the simulation and quickly realizes they would like to stop it, the abort button does not work immediately.  This is especially true with a large population that takes 20 or 30 seconds to pull into memory.  Work around by allowing at least one iteration to complete before using the abort button - user will be able to see the count of iterations completed in the results window.  The simulation will then stop and finalize with as many iterations as were completed. Delete results, reset iteration count, apply and start again.
