@@ -27,7 +27,11 @@ If you have checked this option, use _**these words**_ in destruction reason ord
 * destroy_indirect_forward_traces  _**Trace fwd indirect**_
 * destruction_is_a_ring_target     _**Ring**_
 
-problem desription
+Here is an example:
+Basic, Trace back direct, Trace fwd direct, Ring
+This means detected units will have 1st priority, trace back direct will have 2nd priority, trace forward direct will have 3rd priority and finally ring destruction as last priority.
+
+### Problem description
 In certain cases, using the destruction of a trace methods, specifically indirect trace forward, indirect trace backwards, and direct trace backward causes a scenario validation error as follows:
 
 ** ERROR:../modules/trace_destruction_model.c:287:get_priority: assertion failed: (ptr != NULL) 0 [main] adsm_simulation 1280 cygwin_exception::open_stackdumpfile: Dumping stack trace to adsm_simulation.exe.stackdump
