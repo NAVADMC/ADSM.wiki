@@ -29,6 +29,7 @@ If you have checked this option, use _**these words**_ in destruction reason ord
 
 Here is an example:
 Basic, Trace back direct, Trace fwd direct, Ring
+
 This means detected units will have 1st priority, trace back direct will have 2nd priority, trace forward direct will have 3rd priority and finally ring destruction as last priority.
 
 ### Problem description
