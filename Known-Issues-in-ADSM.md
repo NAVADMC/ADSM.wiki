@@ -48,3 +48,11 @@ Variables describing adequate exposure were added to outputs, but some portion o
 
 ## #713 Abort Button not Working
 Oh no!  I started 1,000 iterations when I wanted to test a few runs!  If the user starts the simulation and quickly realizes they would like to stop it, the abort button does not work immediately.  This is especially true with a large population that takes 20 or 30 seconds to pull into memory.  Work around by allowing at least one iteration to complete before using the abort button - user will be able to see the count of iterations completed in the results window.  The simulation will then stop and finalize with as many iterations as were completed. Delete results, reset iteration count, apply and start again.
+
+## #878 Replace population - Untrapped Error - days_in_initial_state set to -1 
+### Problem Description
+Scenario is set up and seems to validate correctly.  When scenario is run, it appears to engage, then returns 0 iterations run.
+### Solution
+A bug fix will be pushed on 7/11/2018. Users can run update from the settings panel.   The update can also be run from the npu.exe in the program directory with the application closed.
+### Work Around if needed
+Remove the -1 from days_in_initial_state and remove the -1 from days_left_in_state in the population file. Leave these columns null.
