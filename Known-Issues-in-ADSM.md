@@ -1,8 +1,8 @@
 Github manages all issues related to the ADSM project. Issues contain tickets related to many aspects of the project, such as technical specifications, decisions, tasks, future feature requests and other items requiring shared documentation for all team members.
 The items identified on this page are only those that:
 * Have been identified as bugs, meaning failure of expected action or unexpected action and can be reliably repeated and documented.
-* Likely to be encountered by regular users
-* Considered critical
+* Are likely to be encountered by regular users
+* Are considered critical
 
 The Development Team works to set priorities on all work with input from our users, within the constraints of limited funding. On some occasions, these issues cannot be resolved as they involve browser functionality that is out of the ADSM Development Team’s control and that will be noted in the known bug documentation. We also realize that our training material is limited at this time, and are working to get more training options in place.
 
