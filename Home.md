@@ -4,13 +4,20 @@ Links to the most important top level pages are here:
 ## User Guide
 * [How to Install ADSM](https://github.com/NAVADMC/ADSM#installing-adsm-as-an-end-user)
     * [Updating ADSM](https://github.com/NAVADMC/ADSM#updating-adsm-as-an-end-user)
-* [Basics of Stochastic Modeling](https://github.com/NAVADMC/ADSM/wiki/Basics-of-Stochastic-Modeling)
 * [A Quick Start Guide: Running the Sample Scenario](https://github.com/NAVADMC/SpreadModel/wiki/A-Quick-Start-Guide:-Running-the-sample-scenario)
+* [Basics of Stochastic Modeling](https://github.com/NAVADMC/ADSM/wiki/Basics-of-Stochastic-Modeling)
 * [[Model Specification]]
-* [[Probability Density Functions]]
 * [[Lexicon of Disease Spread Modelling terms]]
+* [[Known Issues in ADSM]]
 * [[Population File Requirements]]
+* [[Types of Input Parameters]]
+* [[Probability Density Functions]]
+* [[Relational Functions]]
+* [[Why ADSM Detection Chart Isn't a Cumulative probability]]
+* [[Vaccination Program Overview]]
+* [[Vaccination Setting Up]]
 * [[Results Interpretation]]
+
 * [[Logging/Troubleshooting]]
 
 ## Developer's Guide
