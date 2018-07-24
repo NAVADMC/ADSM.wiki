@@ -8,14 +8,12 @@ Links to the most important top level pages are here:
 * [Basics of Stochastic Modeling](https://github.com/NAVADMC/ADSM/wiki/Basics-of-Stochastic-Modeling)
 * [[Model Specification]]
 * [[Lexicon of Disease Spread Modelling terms]]
-* [Known Issues in ADSM]
-* [Population File Requirements]
+* [[Known Issues in ADSM]]
+* [[Population File Requirements]]
 * [[Types of Input Parameters]]
 * [[Probability Density Functions]]
 * [[Relational Functions]]
 * [[Why an ADSM detection chart isn’t a cumulative probability (and shouldn’t be treated as one)]]
-* [[Vaccination Program Overview]]
-* [[Vaccination Setting Up]]
 * [[Results Interpretation]]
 * [[Logging/Troubleshooting]]
 
