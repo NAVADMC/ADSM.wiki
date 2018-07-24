@@ -13,7 +13,7 @@ Links to the most important top level pages are here:
 * [[Types of Input Parameters]]
 * [[Probability Density Functions]]
 * [[Relational Functions]]
-* [[Why ADSM Detection Chart Isn't a Cumulative probability]]
+* [[Why an ADSM detection chart isn’t a cumulative probability (and shouldn’t be treated as one)]]
 * [[Vaccination Program Overview]]
 * [[Vaccination Setting Up]]
 * [[Results Interpretation]]
