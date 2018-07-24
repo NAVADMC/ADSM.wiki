@@ -24,8 +24,13 @@ Links to the most important top level pages are here:
 * [[Benchmarking and Profiling]]
 * [[Multi User Support]]
 
-## Designs / Mockups
+## Designs / Mockups / Specs
 * [[Index of Design Specifications]]
+* [[RFC 20121029: New Vaccination Triggers]]
+* [[RFC 20121101: New Vaccination Priorities]]
+* [[RFC 20130107: New Vaccination Ring Creation Options]]
+* [[RFC 20121122: Partial Vaccine Immunity]]
+* [[RFC 20121121: Markets]]
 
 ## Creating Documentation and Testing
 * [Adding a Table of Contents](http://blackbe.lt/github-wiki-sidebar-table-contents-header-footer/)
