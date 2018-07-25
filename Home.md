@@ -16,7 +16,7 @@ Links to the most important top level pages are here:
 ## How to Access Results
 * [[Results Interpretation]]
 * [[Exporting to Statistical Programs]]
-* [[R]]
+* [[Accessing ADSM Data with R]]
 
 ## How it Works - Concepts behind the simulation
 * [Basics of Stochastic Modeling](https://github.com/NAVADMC/ADSM/wiki/Basics-of-Stochastic-Modeling)
