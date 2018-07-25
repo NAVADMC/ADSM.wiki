@@ -1,21 +1,29 @@
 Welcome to the Animal Disease Spread Model wiki.
 
 Links to the most important top level pages are here:
-## User Guide
+## How to Get Started
 * [How to Install ADSM](https://github.com/NAVADMC/ADSM#installing-adsm-as-an-end-user)
     * [Updating ADSM](https://github.com/NAVADMC/ADSM#updating-adsm-as-an-end-user)
 * [A Quick Start Guide: Running the Sample Scenario](https://github.com/NAVADMC/SpreadModel/wiki/A-Quick-Start-Guide:-Running-the-sample-scenario)
-* [Basics of Stochastic Modeling](https://github.com/NAVADMC/ADSM/wiki/Basics-of-Stochastic-Modeling)
-* [[Model Specification]]
 * [[Lexicon of Disease Spread Modelling terms]]
 * [[Known Issues in ADSM]]
 * [[Population File Requirements]]
 * [[Types of Input Parameters]]
 * [[Probability Density Functions]]
 * [[Relational Functions]]
-* [[Why an ADSM detection chart isn’t a cumulative probability (and shouldn’t be treated as one)]]
-* [[Results Interpretation]]
 * [[Logging/Troubleshooting]]
+
+## How to Access Results
+* [[Results Interpretation]]
+* [[Using Statistical Programs with ADSM]
+* [[R]]
+
+## How it Works - Concepts behind the simulation
+* [Basics of Stochastic Modeling](https://github.com/NAVADMC/ADSM/wiki/Basics-of-Stochastic-Modeling)
+* [[Model Specification]]
+* [[Why an ADSM detection chart isn’t a cumulative probability (and shouldn’t be treated as one)]]
+* [[Implementing Vaccination v3.4]]
+
 
 ## Developer's Guide
 * [ADSM Program Architecture](https://github.com/NAVADMC/ADSM#adsm-project-code-overview)
