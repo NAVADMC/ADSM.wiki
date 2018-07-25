@@ -15,7 +15,7 @@ Links to the most important top level pages are here:
 
 ## How to Access Results
 * [[Results Interpretation]]
-* [[Using Statistical Programs with ADSM]
+* [[Exporting to Statistical Programs]]
 * [[R]]
 
 ## How it Works - Concepts behind the simulation
