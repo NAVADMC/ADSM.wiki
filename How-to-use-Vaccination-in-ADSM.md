@@ -4,7 +4,7 @@ _Which production types will be vaccinated?_
 
 _How is vaccination started and can it be stopped?_
 
-_How long does immunity last and can a secondary dose be implemented? _
+_How long does immunity last and can a secondary dose be implemented?_
 
 _How do I vaccinate a ring around a detected unit?_
 
