@@ -29,34 +29,33 @@ A simple way to get a first look at a table’s content is
 
 SELECT * FROM <table_name>
 
-
 ADSM Example
 
-SELECT * FROM Results_DailyByProductionType
+	SELECT * FROM Results_DailyByProductionType
 
 Notice that returning all 223 columns in no particular order is chaotic.  Using one of the queries in the Example Database Queries directory can be a first step towards an organized approach.
  
 Here’s a smaller subset
 
-SELECT --*
+	SELECT --*
 
-iteration, 
+	iteration, 
 
-day, 
+	day, 
 
-last_day, 
+	last_day, 
 
-Production_type_id,  -- this is not easy to understand, we will fix later
+	Production_type_id,  -- this is not easy to understand, we will fix later
 
-expcU, 
+	expcU, 
 
-expcUAir, 
+	expcUAir, 
 
-expcUDir, 
+	expcUDir, 
 
-expcUInd
+	expcUInd
 
-FROM Results_DailyByProductionType
+	FROM Results_DailyByProductionType
 
 
 Even with a smaller subset, there is still some possibilities for improvement. Results_DailyByProductionType is written by day, by production type, as the name implies. Production_type_id is NULL (empty) on some records, and has values on other records. Where Production_tpe_id = null is the record that summarizes of the production types. We can use the WHERE clause to clarify further.
