@@ -1,11 +1,18 @@
 Vaccination in ADSM has several recent additions to functionality. These additions provide added flexibility but require some additional steps to complete the simulation parameters. Some questions that might come up include:
+
 _Which production types will be vaccinated?_
+
 _How is vaccination started and can it be stopped?_
+
 _How long does immunity last and can a secondary dose be implemented? _
+
 _How do I vaccinate a ring around a detected unit?_
+
 _Who is vaccinated first and how can I designate priority?_
 _How many units can I vaccinate in a given time?_
+
 _Can I vaccinate units that were detected before the vaccination program was triggered?_
+
 
 The following sequence of parameters will help navigate through the many possibilities in a vaccination program. While a specific sequence is not required, some options may be dependent on other options and not show as available. Navigate down the tabs to find these pages.
 
@@ -32,8 +39,13 @@ All of these triggers can be set as “Restart only,” which become active only
 **Vaccination Global page** – Several settings act across all production types, and these parameters are on the vaccination global page. A priority of Vaccination can be set by dragging options into a preferred order for both the primary order and the secondary order. The vaccination capacity and the restart capacity are described by separate [Probability density functions](https://github.com/NAVADMC/ADSM/wiki/Probability-density-functions). Retrospective vaccination is a strategy that allows vaccination around units that were detected a specific number of days prior to vaccination trigger activation.
 
 Additional reading on the concepts being vaccination is available in these wiki topics:
+
 [Model Specification](https://github.com/NAVADMC/ADSM/wiki/Model-Specification).
+
 [Implementing Vaccination v3.4](https://github.com/NAVADMC/ADSM/wiki/Implementing-Vaccination-v3.4)
+
 [RFC 20121029: New Vaccination Triggers]( https://github.com/NAVADMC/ADSM/wiki/RFC-20121029%3A-New-Vaccination-Triggers)
+
 [RFC 20121101: New Vaccination Priorities](https://github.com/NAVADMC/ADSM/wiki/RFC-20121101%3A-New-Vaccination-Priorities)
-[RFC 20130107: New Vaccination Ring Creation Options](https://github.com/NAVADMC/ADSM/wiki/RFC-20130107%3A-New-Vaccination-Ring-Creation-Options0
+
+[RFC 20130107: New Vaccination Ring Creation Options](https://github.com/NAVADMC/ADSM/wiki/RFC-20130107%3A-New-Vaccination-Ring-Creation-Options)
