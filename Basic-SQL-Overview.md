@@ -8,13 +8,13 @@ A helpful hint: the characters “- -“allow a comment to be inserted into the 
 
 SYNTAX – Simple Select
 
-	SELECT _<Column_name_1, Column_name_2, Column_name_3 >_
+	SELECT <Column_name_1, Column_name_2, Column_name_3 >
 
-	FROM  _<table_name>_
+	FROM  <table_name>
 
-	WHERE _<search_conditions>_
+	WHERE <search_conditions>
 
-	ORDER BY _<Column_name_1, Column_name_2, Column_name_3 >_ asc, desc
+	ORDER BY <Column_name_1, Column_name_2, Column_name_3 >asc, desc
 
 SELECT specifies the data or table columns desires
 
