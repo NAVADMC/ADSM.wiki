@@ -69,7 +69,7 @@ Even with a smaller subset, there is still some possibilities for improvement. R
 
 	last_day, 
 
-	Production_type_id, -- this is not easy to understand, we will fix later
+	Production_type_id, -- this is not easy to understand, fix later
 
 	expcU, 
 
@@ -98,7 +98,7 @@ Using ORDER BY to force a sort on your data
 	
 	last_day, 
 
-	Production_type_id, -- this is not easy to understand, we will fix later
+	Production_type_id, -- this is not easy to understand, fix later
 	
 	expcU, 
 
@@ -126,7 +126,7 @@ Using a WHERE, the dataset can be limited. The dataset is returning every day, a
 
 	last_day, 
 
-	Production_type_id, -- this is not easy to understand, we will fix later
+	Production_type_id, -- this is not easy to understand, fix later
 
 	expcU, 
 
@@ -138,7 +138,7 @@ Using a WHERE, the dataset can be limited. The dataset is returning every day, a
 
 	FROM Results_DailyByProductionType
 
-	WHERE 1=1 -- using a clause here that evaluate to TRUE makes query writing easier
+	WHERE 1=1 -- using a clause that evaluate to TRUE makes query writing easier
 
 	AND Production_type_id is null
 
@@ -192,7 +192,7 @@ A CASE statement is used like an IF THEN ELSE.  Using the JOIN, the textual desc
 
 	WHERE 1=1
 
-	AND r.ROWID < 100 -- This where clause can be used to return a limited set of data more quickly
+	AND r.ROWID < 100 --This where clause can return a limited set of data
 	
 	ORDER BY 1 desc, 2 asc
 
@@ -228,7 +228,7 @@ Another method that can be used to deal with an unwanted NULL value is IFNULL().
 
 	FROM  Results_dailybyproductiontype r -- alias to r
 
-	LEFT JOIN    -- left join here because the NULL production type indicates ALL, note case statement to manage this
+	LEFT JOIN  -- left join here because NULL production type indicates ALL, note case statement to manage this
 
 	ScenarioCreator_productiontype pt  -- Alias to pt to use in next step
 
@@ -236,7 +236,7 @@ Another method that can be used to deal with an unwanted NULL value is IFNULL().
 
 	WHERE 1=1
 
-	AND r.ROWID < 100 --This where clause can be used to return a limited set of data more quickly
+	AND r.ROWID < 100 --This where clause can return a limited set of data more quickly
 
 	ORDER BY 1 desc, 2 asc
 
@@ -297,7 +297,7 @@ The CASE command is a flexible tool. Case can categorize a set of values into an
 
 	WHERE 1=1
 
-	AND r.ROWID < 100 – This where clause can be used to return a limited set of data more quickly
+	AND r.ROWID < 100 – This where clause can return a limited set of data more quickly
 
 	ORDER BY 1 desc, 2 asc
 
@@ -326,7 +326,7 @@ Here’s an example using a subselect or nested query with an equal join.  Using
 
 	FROM Results_dailybyproductiontype r 
 
-	LEFT JOIN -- left join here because the NULL production type indicates ALL, 
+	LEFT JOIN -- left join here because the NULL production type indicates ALL
 
 	ScenarioCreator_productiontype pt
 
@@ -426,7 +426,7 @@ Example of zone queries
 	unitsinzone, unitdaysinzone,animaldaysinzone
 	FROM results_dailybyzoneandproductiontype d
 	LEFT JOIN scenarioCreator_zone z on d.zone_id = z.id -- left join needed to manage nulls!
-	LEFT JOIN scenarioCreator_productiontype p on p.id = d.production_type_id -- left join needed to manage nulls!
+	LEFT JOIN scenarioCreator_productiontype p on p.id = d.production_type_id -- left join to manage nulls!
 	WHERE 1=1 AND iteration = 1
 	AND production_type_id is null
 	ORDER BY 2,3,4,5
