@@ -9,6 +9,7 @@ _How long does immunity last and can a secondary dose be implemented? _
 _How do I vaccinate a ring around a detected unit?_
 
 _Who is vaccinated first and how can I designate priority?_
+
 _How many units can I vaccinate in a given time?_
 
 _Can I vaccinate units that were detected before the vaccination program was triggered?_
