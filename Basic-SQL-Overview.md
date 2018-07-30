@@ -1,10 +1,11 @@
 _**Why should I access my output data using SQL with SQLite Studio?**_
 
-ADSM uses SQLite, a database management software, throughout the entire simulation to keep the input and output datasets in working order. At the end of a simulation, ADSM provides you with a number of visual representations of the output data. However, there exists a wealth of data that remain not visualized within ADSM. In order to access the full output data, SQL must be used, as it is where the output data exist within ADSM. Once you access the full results using SQL, you can execute queries to pare down the data to the specifications you want. Then you will be able to export the data as a smaller and more manageable CSV file. Step-by-step directions for how to access, manage, and export ADSM output data using the tool SQLite Studio can be found here. The SQLITEStudio download can be found at [SQLITEStudio] (https://sqlitestudio.pl/index.rvt?act=download). 
+ADSM uses SQLite, a database management software, throughout the entire simulation to keep the input and output datasets in working order. At the end of a simulation, ADSM provides you with a number of visual representations of the output data. However, there exists a wealth of data that remain not visualized within ADSM. In order to access the full output data, SQL must be used, as it is where the output data exist within ADSM. Once you access the full results using SQL, you can execute queries to pare down the data to the specifications you want. Then you will be able to export the data as a smaller and more manageable CSV file. Step-by-step directions for how to access, manage, and export ADSM output data using the tool SQLite Studio can be found here. The SQLITEStudio download can be found at [SQLITEStudio](https://sqlitestudio.pl/index.rvt?act=download). 
 
 The ADSM SQLite database contains the same fields for every scenario.  This allows users to write one query, and easily run it in any database.
 
 A helpful hint: the characters “- -“allow a comment to be inserted into the text that won’t be parsed by the query. Note that Microsoft Word may auto convert these characters into a single dash in this document, but SQL is expecting 2 separate dashes.
+
 SYNTAX – Simple Select
 
 	SELECT _<Column_name_1, Column_name_2, Column_name_3 >_
@@ -23,9 +24,11 @@ WHERE specifies the search conditions that must be met
 
 ORDER BY specifies the sort order, and can be ascending or descending
 
+
 A simple way to get a first look at a table’s content is 
 
 SELECT * FROM <table_name>
+
 
 ADSM Example
 
