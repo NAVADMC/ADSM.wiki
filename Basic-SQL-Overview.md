@@ -1,9 +1,12 @@
 _**Why should I access my output data using SQL with SQLite Studio?**_
 
-ADSM uses SQLite, a database management software, throughout the entire simulation to keep the input and output datasets in working order. At the end of a simulation, ADSM provides you with a number of visual representations of the output data. However, there exists a wealth of data that remain not visualized within ADSM. In order to access the full output data, SQL must be used, as it is where the output data exist within ADSM. Once you access the full results using SQL, you can execute queries to pare down the data to the specifications you want. Then you will be able to export the data as a smaller and more manageable CSV file. Step-by-step directions for how to access, manage, and export ADSM output data using the tool SQLite Studio can be found here (https://sqlitestudio.pl/index.rvt?act=download). 
+ADSM uses SQLite, a database management software, throughout the entire simulation to keep the input and output datasets in working order. At the end of a simulation, ADSM provides you with a number of visual representations of the output data. However, there exists a wealth of data that remain not visualized within ADSM. In order to access the full output data, SQL must be used, as it is where the output data exist within ADSM. Once you access the full results using SQL, you can execute queries to pare down the data to the specifications you want. Then you will be able to export the data as a smaller and more manageable CSV file. Step-by-step directions for how to access, manage, and export ADSM output data using the tool SQLite Studio can be found here. The SQLITEStudio download can be found at [SQLITEStudio] (https://sqlitestudio.pl/index.rvt?act=download). 
+
 The ADSM SQLite database contains the same fields for every scenario.  This allows users to write one query, and easily run it in any database.
+
 A helpful hint: the characters “- -“allow a comment to be inserted into the text that won’t be parsed by the query. Note that Microsoft Word may auto convert these characters into a single dash in this document, but SQL is expecting 2 separate dashes.
 SYNTAX – Simple Select
+
 	SELECT _<Column_name_1, Column_name_2, Column_name_3 >_
 
 	FROM  _<table_name>_
@@ -13,29 +16,49 @@ SYNTAX – Simple Select
 	ORDER BY _<Column_name_1, Column_name_2, Column_name_3 >_ asc, desc
 
 SELECT specifies the data or table columns desires
+
 FROM specifies the source table name from where to retrieve data
+
 WHERE specifies the search conditions that must be met
+
 ORDER BY specifies the sort order, and can be ascending or descending
 
 A simple way to get a first look at a table’s content is 
+
 SELECT * FROM <table_name>
+
 ADSM Example
+
 SELECT * FROM Results_DailyByProductionType
+
 Notice that returning all 223 columns in no particular order is chaotic.  Using one of the queries in the Example Database Queries directory can be a first step towards an organized approach.
  
 Here’s a smaller subset
+
 SELECT --*
+
 iteration, 
+
 day, 
+
 last_day, 
+
 Production_type_id,  -- this is not easy to understand, we will fix later
+
 expcU, 
+
 expcUAir, 
+
 expcUDir, 
+
 expcUInd
+
 FROM Results_DailyByProductionType
 
-Even with a smaller subset, there is still some possibilities for improvement. Results_DailyByProductionType is written by day, by production type, as the name implies. Production_tpe_id is NULL (empty) on some records, and has values on other records. Where Production_tpe_id = null is the record that summarizes of the production types. We can use the WHERE clause to clarify further.
+
+Even with a smaller subset, there is still some possibilities for improvement. Results_DailyByProductionType is written by day, by production type, as the name implies. Production_type_id is NULL (empty) on some records, and has values on other records. Where Production_tpe_id = null is the record that summarizes of the production types. We can use the WHERE clause to clarify further.
+
+
 SELECT
 iteration, 
 day, 
@@ -48,6 +71,7 @@ expcUInd
 FROM Results_DailyByProductionType
 WHERE 1=1 --  using a clause here that evaluate to TRUE makes query writing easier
 AND Production_type_id is null
+
 
 The order of data in a database can never be assumed.  Data is written into the tables in the order the simulations finish, so iteration 1 may have been a longer duration while iteration 2 may have been shorter, was completed first and saved into the database
 Using ORDER BY to force a sort on your data
@@ -64,9 +88,10 @@ FROM Results_DailyByProductionType
 WHERE 1=1 		-- using a clause here that evaluate to TRUE makes query writing easier
 AND Production_type_id is null
 ORDER BY Iteration, Day desc -- I can also simplify by using the number of the column eg. 1,2,3
-Ascending order is the default, use desc to indicate a descending order.
 
+Ascending order is the default, use desc to indicate a descending order.
 Using a WHERE, the dataset can be limited. The dataset is returning every day, and the final day is desired. 
+
 SELECT
 iteration, 
 day, 
@@ -83,7 +108,9 @@ AND last_day <> 0 --  this could be also be done as last_day = 1 or last_day !=0
 ORDER BY 1, 2 desc
 
 The Production_type_id is not very useful as a number. Let’s resolved that with a table join.
+
 SYNTAX – Simple Select
+
 	SELECT <Column_name_1, Column_name_2, Column_name_3 >
 	FROM  <table_name>
 	JOIN <table_name>
@@ -140,6 +167,7 @@ ORDER BY 1 desc, 2 asc
 
 
 The CASE command is a flexible tool. Case can categorize a set of values into another value.
+
 SELECT
 iteration, 
 day, 
@@ -198,7 +226,7 @@ ORDER BY 1, 2
 
 
 Examples of complex aggregate queries
-Select 
+SELECT
 DC.iteration,  
 detectionlastday, 
 day, -- last_day,
@@ -232,6 +260,7 @@ WHERE last_day = 1 -- THIS NEEDS TO STAY IN PLACE, ADD AN AND IF YOU WANT TO LIM
 ORDER BY 1
 
 Example of zone queries
+
 Select iteration, day, last_day,
 ifnull(production_type_id, 'ALL') as production_type,
 --ifnull(zone_id, 'NOZONE'), 
