@@ -13,9 +13,13 @@ The Development Team works to set priorities on all work with input from our use
 Immediate solution is ensure that you are not using the same file name (case matters) when doing a duplicate (Save As) on a file. Currently, the application doesn't check the file system for a file with the same name. ADSM was designed to be compatible with a a cloud server, therefore the application is purposefully independent.  Checking the file system for duplicate names on a larger file server would take an unknown amount of time, and could create an unexpected delay. At this time, the Development team has chosen not to implement this check.
 
 ## #851 Adding destination in disease spread unexpected behavior 
-This problem has been observed after the user has replaced the population with a new population.  New production types are loaded, but don’t seem to be available to create a source and destination assignment.  This bug happens on Disease Spread, at the bottom of a saved disease spread. The user is able to select a source production type as expected.  When the user attempts to select a destination production type, the appropriate list of options is presented.  When the user actually clicks on one, the whole assignment disappears.
+This problem has been observed after the user has replaced the population with a new population.  New production types are loaded, but don’t seem to be available to create a source and destination assignment.  
 
-#Work around
+### Problem Description
+
+This bug happens on Disease Spread, at the bottom of a saved disease spread. The user is able to select a source production type as expected.  When the user attempts to select a destination production type, the appropriate list of options is presented.  When the user actually clicks on one, the whole assignment disappears.
+
+### Work around
 
 Save and close the application. Reopen and try again. It is difficult to track down exactly when the production types become engaged.  User can also try to assign to a production type in any of the parameters blocks, such as disease progression, zones or controls. 
 
