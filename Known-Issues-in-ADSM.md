@@ -60,6 +60,11 @@ On import, the user-assigned unitID is imported into the user_notes field (table
 ### Work Around
 Use excel or other post processing method to search and replace unwanted text.  A fix in being implemented for next release.
 
+
+## #807 Summary Report Standard Deviation 
+ Calculation of standard deviation from summary file will present slightly different than calculated if done manually.  This is not a bug. The calculation in the Summary file is using a full set of data while the values in the summary report would only be a subset. The values in the Summary report are also rounded.  If users have a concern, it is possible to access the raw data and recalculate.
+
+
 ## #331 Graphing the Probability Density Functions 
 
 The discrete uniform distribution does not graph exactly as expected. The last point appears to drop, and drop off the graph.
