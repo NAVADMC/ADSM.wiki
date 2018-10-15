@@ -21,7 +21,7 @@ This bug happens on Disease Spread, at the bottom of a saved disease spread. The
 
 ### Work around
 
-Save and close the application. Reopen and try again. It is difficult to track down exactly when the production types become engaged.  User can also try to assign to a production type in any of the parameters blocks, such as disease progression, zones or controls. 
+Viewing the "Review Disease Spread" seems to put this into a state where there is no problem.  You can also Save and close the application. Reopen and try again. It is difficult to track down exactly when the production types become engaged.  User can also try to assign to a production type in any of the parameters blocks, such as disease progression, zones or controls. 
 
 ## #801 Load Population - error message is trimmed
 
