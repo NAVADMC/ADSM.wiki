@@ -19,6 +19,7 @@ Links to the most important top level pages are here:
 * [[Accessing ADSM Data with R]]
 * [[Outputs]]
 * [[Basic SQL Overview]]
+* [[Access the full results dataset using SQL Explorer panel]]
 * [[Access the full results dataset using SQLite Studio]]
 
 ## How it Works - Concepts behind the simulation
