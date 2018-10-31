@@ -46,16 +46,19 @@ Tables holding output results are prefixed with “Results_“ while parameter i
 
 _Why would I use the SQL Explorer tool?_
 
-Results from ADSM simulations are presented in 3 ways.  For details see [link].
+Results from ADSM simulations are presented in 3 ways.  For details see [[Results Interpretation]].
+
 Results can be visualized in ADSM. This option may give a quick view of what happened in your scenario, but is not adequate if you want to do more complex analytics.
+
 Results can be accessed from the SQLite database. This options allows you to view and manipulate the data for analytical purposed.  Tools like SQL Explorer, SQLite Studio and Microsoft Access can be used to connect to this data.  A command line option is also available for SQLite, but really, who wants to write command line code?
+
 Finally, Supplemental Output Files have additional results.  These results are by iteration, by day, by farm and can be very large. They are output into separate files. R code can be used to combine those files if needed.
 
 _What is SQLite Studio and why is there training material for it?_
 
 SQLite Studio is a tool that was used before SQL Explorer became available. SQLite Studio gives an administrative level of access to all the database files,  which is both powerful and dangerous if you don’t know what you are doing.  If you need to act against the database directly, then this is the tool. It also allows connections from multiple scenario databases, which can be both handy and overwhelming. The ADSM Development Team uses SQLite Studio to test and validate raw data.
 
-SQL Explorer is the tool _django-sql-explorer_ and is used under the terms put forth by **Grove Collaborative. **
+SQL Explorer is the tool _django-sql-explorer_ and is used under the terms put forth by Grove Collaborative.
 
 
 
