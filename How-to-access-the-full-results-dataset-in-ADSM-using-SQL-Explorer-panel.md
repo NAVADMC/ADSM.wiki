@@ -4,7 +4,8 @@ ADSM is using the concept of a managed file system to store and organize files. 
 SQL Explorer
 
 Use the SQL Explorer panel to open the SQL editor. It will connect to the database for the scenario that is currently open.  To open another database raw data, you must open that scenario in ADSM.  
-![SS_1](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/SQL_exp_3.png)
+
+![SS_1](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/SQL_exp_3.jpg)
 
 ## SQL Explorer Menu 
 
@@ -34,7 +35,8 @@ You can just write the simplest query (SELECT * from tablename), return all resu
  The New Query functionality is where most users will start.  A title is required, and a description can be entered. The SQL window is where the SQL query is written. Toggle the Schema window on to assist with field names.  When you have completed your SQL statement, use the Save and Run button to execute the query.  
 
 If your SQL statement is incorrect, you will get an error.  If your SQL statement is successful, the data will appear at the bottom on the screen.  It may be necessary to scroll down to see results window. A large database may have a slower reaction, so be patient.  Column names are listed at the top and can be sorted. If a column has the mortar board symbol, click to see descriptive statistics. 
-![SS_1](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/SQL_exp_2.png)
+
+![SS_1](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/SQL_exp_2.jpg)
 
 To export results, use the pull down on the Save and Run bottom, select an output type, such as CSV (comma separated value).  A navigation window will open, allowing you to save the file to your desired location.  The appropriate directory in the ADSM Workspace would be one place to keep all your query results organized. A message will confirm the successful export.
 
@@ -42,14 +44,14 @@ To export results, use the pull down on the Save and Run bottom, select an outpu
 
 Tables holding output results are prefixed with “Results_“ while parameter inputs have the prefix of “ScenarioCreator”. Modifying the data in the “ScenarioCreator” tables is not recommended, as this modifies parameters used to create the given set of results.   It can be handy to join to a ScenarioCreator_ table to pull in a parameter name, like the Production Type name or the Zone name.  Both of these examples are included in the appropriate query in  Example Database Queries.
 
-__Why would I use the SQL Explorer tool?
+_Why would I use the SQL Explorer tool?_
 
 Results from ADSM simulations are presented in 3 ways.  For details see [link].
 Results can be visualized in ADSM. This option may give a quick view of what happened in your scenario, but is not adequate if you want to do more complex analytics.
 Results can be accessed from the SQLite database. This options allows you to view and manipulate the data for analytical purposed.  Tools like SQL Explorer, SQLite Studio and Microsoft Access can be used to connect to this data.  A command line option is also available for SQLite, but really, who wants to write command line code?
 Finally, Supplemental Output Files have additional results.  These results are by iteration, by day, by farm and can be very large. They are output into separate files. R code can be used to combine those files if needed.
 
-__What is SQLite Studio and why is there training material for it?
+_What is SQLite Studio and why is there training material for it?_
 
 SQLite Studio is a tool that was used before SQL Explorer became available. SQLite Studio gives an administrative level of access to all the database files,  which is both powerful and dangerous if you don’t know what you are doing.  If you need to act against the database directly, then this is the tool. It also allows connections from multiple scenario databases, which can be both handy and overwhelming. The ADSM Development Team uses SQLite Studio to test and validate raw data.
 SQL Explorer is the tool django-sql-explorer and is used under the terms put forth by Grove Collaborative. 
