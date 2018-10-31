@@ -54,7 +54,8 @@ Finally, Supplemental Output Files have additional results.  These results are b
 _What is SQLite Studio and why is there training material for it?_
 
 SQLite Studio is a tool that was used before SQL Explorer became available. SQLite Studio gives an administrative level of access to all the database files,  which is both powerful and dangerous if you don’t know what you are doing.  If you need to act against the database directly, then this is the tool. It also allows connections from multiple scenario databases, which can be both handy and overwhelming. The ADSM Development Team uses SQLite Studio to test and validate raw data.
-SQL Explorer is the tool django-sql-explorer and is used under the terms put forth by Grove Collaborative. 
+
+SQL Explorer is the tool _django-sql-explorer_ and is used under the terms put forth by **Grove Collaborative. **
 
 
 
