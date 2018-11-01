@@ -34,9 +34,8 @@ When you have a value that returns as Null (empty), usually because you didn't p
 
 Graphs should appear for all variables that you parameterized.  
 
-
-
-
+## #807 Summary Report Standard Deviation 
+ Calculation of standard deviation from summary file will present slightly different than calculated if done manually.  This is not a bug. The calculation in the Summary file is using a full set of data while the values in the summary report would only be a subset. The values in the Summary report are also rounded.  If users have a concern, it is possible to access the raw data and recalculate.
 
 ## #851 Adding destination in disease spread unexpected behavior 
 This problem has been observed after the user has replaced the population with a new population.  New production types are loaded, but don’t seem to be available to create a source and destination assignment.  
@@ -88,22 +87,23 @@ On import, the user-assigned unitID is imported into the user_notes field (table
 ### Work Around
 Use excel or other post processing method to search and replace unwanted text.  A fix in being implemented for next release.
 
-
-## #807 Summary Report Standard Deviation 
- Calculation of standard deviation from summary file will present slightly different than calculated if done manually.  This is not a bug. The calculation in the Summary file is using a full set of data while the values in the summary report would only be a subset. The values in the Summary report are also rounded.  If users have a concern, it is possible to access the raw data and recalculate.
-
-
 ## #331 Graphing the Probability Density Functions 
 
 The discrete uniform distribution does not graph exactly as expected. The last point appears to drop, and drop off the graph.
 
 ## #735 Output enhancements - Adq 
+
+### Resolved v3.5
+
 Variables describing adequate exposure were added to outputs, but some portion of those do not seem to be populating in the database results. The variable for exposure and infection are there, so no data is missing that legacy users would expect. Bug fix implemented in next release.
 
 ## #713 Abort Button not Working
 Oh no!  I started 1,000 iterations when I wanted to test a few runs!  If the user starts the simulation and quickly realizes they would like to stop it, the abort button does not work immediately.  This is especially true with a large population that takes 20 or 30 seconds to pull into memory.  Work around by allowing at least one iteration to complete before using the abort button - user will be able to see the count of iterations completed in the results window.  The simulation will then stop and finalize with as many iterations as were completed. Delete results, reset iteration count, apply and start again.
 
 ## #878 Replace population - Untrapped Error - days_in_initial_state set to -1 
+
+### Resolved v3.5
+
 ### Problem Description
 Scenario is set up and seems to validate correctly.  When scenario is run, it appears to engage, then returns 0 iterations run.
 ### Solution
