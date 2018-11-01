@@ -55,6 +55,8 @@ When a user attempts to load a population file with the Excel format, an error m
  
 ##  #738 Control Protocol - Trace throws error in validation 
 
+### Resolved in V3.5
+
 Resolution – this error is caused when the incorrect values are provided in the Destruction Reasons order on the main Controls page. In future releases, a priority list will be provided to eliminate the possibility of an incorrect entry.  For production release 3.3.8.6, use the words as provided below:
 If you have checked this option, use _**these words**_ in destruction reason order in preferred order
 * use_destruction **_Basic_**
