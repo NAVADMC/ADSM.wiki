@@ -12,6 +12,32 @@ The Development Team works to set priorities on all work with input from our use
 
 Immediate solution is ensure that you are not using the same file name (case matters) when doing a duplicate (Save As) on a file. Currently, the application doesn't check the file system for a file with the same name. ADSM was designed to be compatible with a a cloud server, therefore the application is purposefully independent.  Checking the file system for duplicate names on a larger file server would take an unknown amount of time, and could create an unexpected delay. At this time, the Development team has chosen not to implement this check.
 
+## #691 Vaccination Rings - 2 fields are filled instead of one field 
+
+This problem is in Vaccination Rings and is observed in all use cases. 
+
+### Problem Description
+When you select a production type that is a trigger of the vaccination, it also fills the same production type into the field that is the target of vaccination.  This is an ongoing issue and will be corrected.
+
+### No work around available at this time.
+
+Changing the values at the database level doesn’t resolve.
+
+## #903 No data returned in graphs
+
+This problem appears in the Result pages, where a variable should be showing up in a graph.
+
+### Problem Description
+When you have a value that returns as Null (empty), usually because you didn't parameterize for that output, you can get a placeholder in the results view.  This is not a problem, just an unexpected results
+
+### Solution
+
+Graphs should appear for all variables that you parameterized.  
+
+
+
+
+
 ## #851 Adding destination in disease spread unexpected behavior 
 This problem has been observed after the user has replaced the population with a new population.  New production types are loaded, but don’t seem to be available to create a source and destination assignment.  
 
