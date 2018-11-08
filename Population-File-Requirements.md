@@ -1,6 +1,6 @@
 Please note that the fields required for a population file have changed with Version 3.5.  Plain text comma-delimited (*.csv) population files intended for import by ADSM must have a header row with the following field names:
 
-![Population File Fields](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/Popfilev35.png) 
+![Population File Fields](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/Popfilev35.PNG) 
 
 Codes used for disease transition states. 
 
