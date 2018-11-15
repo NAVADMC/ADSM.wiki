@@ -12,6 +12,7 @@ Links to the most important top level pages are here:
 * [[Probability Density Functions]]
 * [[Relational Functions]]
 * [[Logging/Troubleshooting]]
+* [[Changing the Random Seed]]
 
 ## How to Access Results
 * [[Results Interpretation]]
