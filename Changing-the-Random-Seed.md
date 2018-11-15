@@ -8,9 +8,9 @@ You can set a Random Seed manually if needed using the Advanced Panel, located i
 
 Clicking the Advance Panel opens the Animal Disease Spread Model Backend, which allows parameters to be editing.  Making changes to parameters in the Backend is not recommended, except in the case of changing the Random Seed.  Scroll down to the Scenarios option, under ScenarioCreator.
 
-![Advanced Panel](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/DjangoLayer1.PNG) 
+![Advanced Panel](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/Djangolayer1.PNG) 
 
 Clicking on Scenarios open the specific details of this scenario.  Modify the Random seed as needed and hit Save.  The value should be an integer.  
 Use the Back to Standard button at the top to return to ADSM
 
-![Making a change](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/DjangoLayer2.PNG) 
+![Making a change](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/Djangolayer2.PNG) 
