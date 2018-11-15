@@ -4,7 +4,7 @@ Occasionally, it is necessary to have a consistent Random Seed to reduce the var
 
 You can set a Random Seed manually if needed using the Advanced Panel, located in the Setting Panel on the right side of the application. 
 
-Image1
+![Rename Scenario Screenshot](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/Sample.png) 
 
 Clicking the Advance Panel opens the Animal Disease Spread Model Backend, which allows parameters to be editing.  Making changes to parameters in the Backend is not recommended, except in the case of changing the Random Seed.  Scroll down to the Scenarios option, under ScenarioCreator.
 
