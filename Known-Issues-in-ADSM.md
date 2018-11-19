@@ -18,7 +18,7 @@ Two Sample Scenarios are provided with the application. These scenarios are prov
  
 Imports of Legacy scenarios, and replacement of population file do fill in the Unit ID.  User initiated work cases should not have a problem.
 
-Resolution is in progress.
+Run the NOU.exe to update the application.
 
 
 ## #903 No data returned in graphs
