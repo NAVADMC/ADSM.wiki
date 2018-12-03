@@ -1,6 +1,6 @@
 ADSM uses a SQLite relational database management system to store both the input parameter data and the outputs that are created as raw results data.  Each scenario creates a distinct database instance (file). The data is stored in tables in the underlying database.  The SQL Explorer tool has been added into ADSM panel in version 3.5 to make accessing the raw data simpler.
 
-ADSM is using the concept of a managed file system to store and organize files.  The saved files go into a pre-determined directory, called ADSM_Workspace.  Users may use their file explorer to move files out of (or in to) the ADSM_Workspace directory.  The application does not allow users to save in other locations on their file systems.  Managing files in this fashion facilitates an easy transition in moving the model to cloud computing.
+ADSM is using the concept of a managed file system to store and organize files.  The saved files go into a pre-determined directory, called ADSM Workspace.  Users may use their file explorer to move files out of (or in to) the ADSM Workspace directory.  The application does not allow users to save in other locations on their file systems.  Managing files in this fashion facilitates an easy transition in moving the model to cloud computing.
 SQL Explorer
 
 Use the SQL Explorer panel to open the SQL editor. It will connect to the database for the scenario that is currently open.  To open another database raw data, you must open that scenario in ADSM.  
