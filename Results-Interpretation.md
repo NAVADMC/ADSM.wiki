@@ -32,9 +32,11 @@ All output variables that have returned data will provide a graphical representa
 
 An example of New Exposures, regardless of contact method across all Production Types, is shown in figure 1. On day 1, there are few new exposures, as this example starts from a single index unit. As the outbreak progresses, there are more new exposures. As the outbreak wanes, the number of exposures drops. The string graph with fewer iterations illustrates this jump in exposures with a spike in the line. The heat map with many iterations illustrates this jump in exposures by showing a dark color on day 1 and a color spectrum as fewer units reach a high number of exposures. This illustration allows a visualization of the outliers in this results set. 
 
-## Population Heat Map 
+## Summary Population Heat Map 
 
-The grey box in the center displays a relational layout of the units included in the population file. This image shows the population units as they are related to each other based on a coordinate system, but they are not georeferenced or projected for a GIS system. For example, the population of a Texas herd would show the shape of Texas, but there is not a true reference to any geospatial data layers of Texas. The mouse scroll button allows magnification of the map. Resolution of the map is limited. On populations covering a large geographical area, scrolling may be limited and users may not see the details on the units. 
+The grey box in the center displays a relational layout of the units included in the population file. The mouse scroll button allows magnification of the map. Resolution of the map is limited. On populations covering a large geographical area, scrolling may be limited and users may not see the details on the units.
+
+This image shows the population units as they are related to each other based on a coordinate system, but they are not georeferenced or projected for a GIS system. For example, the population of a Texas herd would show the shape of Texas, but there is not a true reference to any geospatial data layers of Texas. Any real feature that would disrupt disease spread (e.g. the ocean) is not considered by the application.
 
 The units appear as black square symbols. The size of the square relates to the number of animals in the unit, so a smaller square has fewer animals and a larger square has more animals. 
 
@@ -42,7 +44,9 @@ The units appear as black square symbols. The size of the square relates to the 
 
 If the unit was infected in any iteration, the symbol changes from a black square into a graph. The bars in the graph from left to right are: Infected, Vaccinated, and Destroyed. This graph represents the number of times the unit had each of these events occur out of all the iterations completed. It would be expected that the index herd would always have 100% infection, as it is infected in every iteration.  
 
-The color intensity also communicates information about the data. The darker the blue color, the more likely the unit was infected in more iterations. This shows the probability that the unit was in a zone of infection. The colors graduate out to white. This gradation allows the visualization of the full geographical spread of the outbreak over all iterations.
+If the scenario included zones, the color intensity also communicates information about the data. The darker the blue color, the more likely the unit was infected in more iterations. This shows the probability that the unit was in a zone of infection. The colors graduate out to white. This gradation allows the visualization of the full geographical spread of the outbreak over all iterations.
+
+This map is a summary of all iterations. Just as we cannot distinguish individual farm details, we cannot distinguish individual zone details in a simple visualization. Therefore, zones are a generalized reference of how disease spreads that is suitable for viewing within the application.  If detailed farm location and status analysis are needed, use the Supplemental Output files and a GIS system for a day-by-day, farm level assessment of spread.  Zones are drawn to be 1/50 the width of the total map.
 
 ## Selected Variables Summary
 
