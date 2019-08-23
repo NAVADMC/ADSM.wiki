@@ -42,6 +42,13 @@ Imports of Legacy scenarios, and replacement of population file do fill in the U
 
 Run the NPU.exe to update the application.
 
+## #896 Unexpected visualization of results 
+When the scope of infection was such that all the map was included in a zone, the visualization produced a totally blue image and dropped the legend.
+
+Fixed.  However, here are some notes about the Summary Population Results Map
+
+* This map is a summary of all iterations. Just as we cannot distinguish individual farm details, we cannot distinguish individual zone details in a simple visualization. Therefore, zones are a generalized reference of how disease spreads that is suitable for viewing within the application.  If detailed farm location and status analysis are needed, use the Supplemental Output files and a GIS system for a day-by-day, farm level assessment of spread.  Zones are drawn to be 1/50 the width of the total map.
+
 
 ## #903 No data returned in graphs
 
@@ -54,17 +61,6 @@ When you have a value that returns as Null (empty), usually because you didn't p
 
 Graphs should appear for all variables that you parameterized.  
 
-## #851 Adding destination in disease spread unexpected behavior 
-This problem has been observed after the user has replaced the population with a new population. It happens intermittently.  New production types are loaded, but don’t seem to be available to create a source and destination assignment.  
-
-### Problem Description
-
-This bug happens on Disease Spread, at the bottom of a saved disease spread. The user is able to select a source production type as expected.  When the user attempts to select a destination production type, the appropriate list of options is presented.  When the user actually clicks on one, the whole assignment disappears.
-
-### Work around
-
-After using the Apply button to Save changes, review the input.  It is easy to add in another production type if needed.  Viewing the "Review Disease Spread" seems to put this into a state where there is no problem.  You can also Save and close the application. Reopen and try again. It is difficult to track down exactly when the production types become engaged.  User can also try to assign to a production type in any of the parameters blocks, such as disease progression, zones or controls and Apply the change. 
-
 ## #801 Load Population - error message is trimmed
 
 When a user attempts to load a population file with the Excel format, an error message is shown. Recall, accepted formats for population files are .csv and .xml. In Windows 7 ONLY, the error message is trimmed so the user has difficulty accessing the action button. However, the action button will work if clicked, and the message will close. The error message window is not controlled by the ADSM Development Team so we cannot fix this issue. In Windows 10, the full error message is displayed as expected.
@@ -72,6 +68,3 @@ When a user attempts to load a population file with the Excel format, an error m
 ## #331 Graphing the Probability Density Functions 
 
 The discrete uniform distribution does not graph exactly as expected. The last point appears to drop, and drop off the graph.
-
-## #713 Abort Button not Working
-Oh no!  I started 1,000 iterations when I wanted to test a few runs!  If the user starts the simulation and quickly realizes they would like to stop it, the abort button does not work immediately.  This is especially true with a large population that takes 20 or 30 seconds to pull into memory.  Work around by allowing at least one iteration to complete before using the abort button - user will be able to see the count of iterations completed in the results window.  The simulation will then stop and finalize with as many iterations as were completed. Delete results, reset iteration count, apply and start again.
