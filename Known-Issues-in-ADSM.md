@@ -14,14 +14,6 @@ If you have a bug or concern, you are welcome to add an issue.  The Development 
 
 Immediate solution is ensure that you are not using the same file name (case matters) when doing a duplicate (Save As) on a file. Currently, the application doesn't check the file system for a file with the same name. ADSM was designed to be compatible with a a cloud server, therefore the application is purposefully independent.  Checking the file system for duplicate names on a larger file server would take an unknown amount of time, and could create an unexpected delay. At this time, the Development team has chosen not to implement this check.
 
-## #908 Sample Scenario not converting Unit ID
-
-Two Sample Scenarios are provided with the application. These scenarios are provided to give users an example of how the program works. When installing the application for the first time, the Unit ID in table ScenarioCreator_unit does not get filled.  The Sample Scenario will run as expected, and create daily outputs within the database.  However, if users toggle on the Supplemental Output Files (Daily_states, Daily_exposures, Daily_events), the files will come out with no value in the ID field. 
- 
-Imports of Legacy scenarios, and replacement of population file do fill in the Unit ID.  User initiated work cases should not have a problem.
-
-Run the NPU.exe to update the application.
-
 ## #896 Unexpected visualization of results 
 When the scope of infection was such that all the map was included in a zone, the visualization produced a totally blue image and dropped the legend.
 
