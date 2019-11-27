@@ -39,7 +39,7 @@ All of these triggers can be set as “Restart only,” which become active only
 
 **Vaccination Global page** – Several settings act across all production types, and these parameters are on the vaccination global page. A priority of Vaccination can be set by dragging options into a preferred order for both the primary order and the secondary order. The vaccination capacity and the restart capacity are described by separate [Probability density functions](https://github.com/NAVADMC/ADSM/wiki/Probability-density-functions). Retrospective vaccination is a strategy that allows vaccination around units that were detected a specific number of days prior to vaccination trigger activation.
 
-Additional reading on the concepts being vaccination is available in these wiki topics:
+Additional reading on the concepts behind vaccination is available in these wiki topics:
 
 [Model Specification](https://github.com/NAVADMC/ADSM/wiki/Model-Specification).
 
