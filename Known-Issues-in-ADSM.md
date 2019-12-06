@@ -14,6 +14,21 @@ If you have a bug or concern, you are welcome to add an issue.  The Development 
 
 Immediate solution is ensure that you are not using the same file name (case matters) when doing a duplicate (Save As) on a file. Currently, the application doesn't check the file system for a file with the same name. ADSM was designed to be compatible with a a cloud server, therefore the application is purposefully independent.  Checking the file system for duplicate names on a larger file server would take an unknown amount of time, and could create an unexpected delay. At this time, the Development team has chosen not to implement this check.
 
+## #972 Caught a 500 error
+
+This problem appears in the command window. 
+
+### Problem Description
+
+The scenario validates and starts to run, but posts “Caught a 500 error!” in the command window. This error has only been observed one time by a user, and could not be replicated by the ADSM Development Team. Therefore, this solution is a theory and was not tested.
+
+The ADSM Development team suspects that the database file became corrupted as scenarios were transferred. 
+
+### Solution
+If the scenario file was working on another computer, try to make another copy to transfer. Or, users can also rebuild the scenario from scratch. 
+
+In future ADSM releases, the ADSM Development Team has enabled the application to show more detailed debug messages. These messages may give more insight into possible problems.  Debug messages are startling, and usually appear as a yellow screen. Users can corrupt their database files if the files are opened with a SQL editor and modifications are made to the database structure, such as deleting a table. This is why it is recommended to use SQL editors only for reading data and not for writing data.
+
 ## #896 Unexpected visualization of results 
 When the scope of infection was such that all the map was included in a zone, the visualization produced a totally blue image and dropped the legend.
 
