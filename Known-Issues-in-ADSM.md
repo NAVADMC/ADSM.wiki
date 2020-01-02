@@ -25,7 +25,7 @@ The name of the function appears multiple times, one time per each save. When us
 ### Solution
 This is a minor problem, and will only be addressed if we have funding. User can select any of the functions on the list, and it will be assigned to the parameter. After page refresh such as "Apply', the problem is resolved.
 
-## #986 "Database is locked" - appears different
+## #988 On Abort - command line errors 
 
 This problem appears in the command window. 
 
