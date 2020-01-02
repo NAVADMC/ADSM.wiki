@@ -14,6 +14,18 @@ If you have a bug or concern, you are welcome to add an issue.  The Development 
 
 Immediate solution is ensure that you are not using the same file name (case matters) when doing a duplicate (Save As) on a file. Currently, the application doesn't check the file system for a file with the same name. ADSM was designed to be compatible with a a cloud server, therefore the application is purposefully independent.  Checking the file system for duplicate names on a larger file server would take an unknown amount of time, and could create an unexpected delay. At this time, the Development team has chosen not to implement this check.
 
+## #968 Functions - not connecting or opening 
+
+This problem appears when creating a new relational function that requires using "overwrite" to add more values. 
+
+### Problem Description
+
+The name of the function appears multiple times, one time per each save. When user attempts to assign the function, these multiples are shown on the list.
+
+### Solution
+This is a minor problem, and will only be addressed if we have funding. User can select any of the functions on the list, and it will be assigned to the parameter. After page refresh such as "Apply', the problem is resolved.
+
+
 ## #972 Caught a 500 error
 
 This problem appears in the command window. 
