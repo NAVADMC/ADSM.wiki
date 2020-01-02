@@ -25,6 +25,20 @@ The name of the function appears multiple times, one time per each save. When us
 ### Solution
 This is a minor problem, and will only be addressed if we have funding. User can select any of the functions on the list, and it will be assigned to the parameter. After page refresh such as "Apply', the problem is resolved.
 
+## #986 "Database is locked" - appears different
+
+This problem appears in the command window. 
+
+### Problem Description
+
+When a user hits the abort button, the application will finish any running iterations and write the results to the database. The Command window will give a series of messages as it cancels each thread running an iteration. Recall that ADSM will use as many processors as are available on your machine, so this could be more than one message. The message ends with 
+
+**“BrokenPipeError: [WinError 232] The pipe is being closed”**
+
+### Solution
+
+This is not a bug. These messages are informational, as the user did request the scenario to stop. The application will finish writing completed iterations and return to Results Home.
+
 
 ## #972 Caught a 500 error
 
