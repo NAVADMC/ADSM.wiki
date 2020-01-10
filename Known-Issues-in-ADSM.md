@@ -18,11 +18,11 @@ Immediate solution is ensure that you are not using the same file name (case mat
 
 This problem appears when running ADSM from a portable drive (USB Flash drive) when both the application and the output (ADSM Workspace) are located on the portable drive.
 
-## Problem Description
+### Problem Description
 
 The application will start and works normally while inputting parameters in a scenario. The scenario will validate.  When you attempt to run the simulation, it will begin as expected.  However, the portable drive connection is not fast enough to keep up with the speed that operations are being executed in the simulation. The error message “sqlite3.OperationalError: database is locked” will show in the command window.
 
-## Solution
+### Solution
 Moving either the application (folder with ADSM) or the output (ADSM Workspace) to another drivewill allow the database to keep up with the pace of read/write for the simulation.  Either of these folders could be moved temporarily to the desktop while running your scenarios using copy and paste in File Explorer. 
 Once the simulation is complete, the folder could be moved back to the portable drive.  Both components (application and outputs) can easily be moved around between drives or PC’s. In the case of outputs, move the whole folder named with the scenario name back onto the portable drive using copy and paste in File Explorer.  In the Project Panel, be sure that the current workspace has the file path where you are expecting outputs to be saved. It is very easy to modify this file path using the “change” link provided.
 
