@@ -34,16 +34,22 @@ The Access Denied yellow screen appears when the application is not able to conn
 
 The application disappears and is replaced by a yellow and white screen.  The beginning of the error message says:
 AccessDenied at /setup/Scenario/1/
+
 (pid=4936)
+
 Request Method: GET
+
 Request URL: http://127.0.0.1:53340/setup/Scenario/1/
+
 Django Version: 1.8.2
+
 Exception Type: AccessDenied
+
 There are two reasons that access may be denied.
 
-1. If the user’s ADSM Workspace has been saved into a directory where the user does not have access permission.  For example, if the ADSM Workspace was placed in the program files by a Network Administrator, but the individual user does not have access to read/write to the program files.  .  The ADSM Workspace can now be placed on a portable drive if needed.
+1. If the user’s ADSM Workspace has been saved into a directory where the user does not have access permission.  For example, if the ADSM Workspace was placed in the program files by a Network Administrator, but the individual user does not have access to read/write to the program files. The ADSM Workspace can now be placed on a portable drive if needed.
 
-2)The database (.db) file has a connection to a SQL editor, such as MS Access or SQLite Studio that is outside of ADSM. This would happen if the user was using one of these SQL editors to access the database.
+2. The database (.db) file has a connection to a SQL editor, such as MS Access or SQLite Studio that is outside of ADSM. This would happen if the user was using one of these SQL editors to access the database.
 
 ### Solution
 
