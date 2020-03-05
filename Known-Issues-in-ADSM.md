@@ -26,6 +26,32 @@ The application will start and works normally while inputting parameters in a sc
 Moving either the application (folder with ADSM) or the output (ADSM Workspace) to another drivewill allow the database to keep up with the pace of read/write for the simulation.  Either of these folders could be moved temporarily to the desktop while running your scenarios using copy and paste in File Explorer. 
 Once the simulation is complete, the folder could be moved back to the portable drive.  Both components (application and outputs) can easily be moved around between drives or PC’s. In the case of outputs, move the whole folder named with the scenario name back onto the portable drive using copy and paste in File Explorer.  In the Project Panel, be sure that the current workspace has the file path where you are expecting outputs to be saved. It is very easy to modify this file path using the “change” link provided.
 
+## #946 Access Denied
+
+The Access Denied yellow screen appears when the application is not able to connect to the SQLite database.
+
+### Problem Description
+
+The application disappears and is replaced by a yellow and white screen.  The beginning of the error message says:
+AccessDenied at /setup/Scenario/1/
+(pid=4936)
+Request Method: GET
+Request URL: http://127.0.0.1:53340/setup/Scenario/1/
+Django Version: 1.8.2
+Exception Type: AccessDenied
+There are two reasons that access may be denied.
+
+1. If the user’s ADSM Workspace has been saved into a directory where the user does not have access permission.  For example, if the ADSM Workspace was placed in the program files by a Network Administrator, but the individual user does not have access to read/write to the program files.  .  The ADSM Workspace can now be placed on a portable drive if needed.
+
+2)The database (.db) file has a connection to a SQL editor, such as MS Access or SQLite Studio that is outside of ADSM. This would happen if the user was using one of these SQL editors to access the database.
+
+### Solution
+
+For Option 1, be sure that the ADSM Workspace is saved in a location that the user has access to.  The ADSM Workspace can now be placed on a portable drive if needed.
+
+For Option 2, close the connection if known. If not known, close all applications and restart. This should drop the connection.
+
+
 ## #968 Functions - multiple on list
 
 This problem appears when creating a new relational function that requires using "overwrite" to add more values. 
