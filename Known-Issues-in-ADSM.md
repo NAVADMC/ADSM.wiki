@@ -55,7 +55,7 @@ There are two reasons that access may be denied.
 
 For Option 1, be sure that the ADSM Workspace is saved in a location that the user has access to.  The ADSM Workspace can now be placed on a portable drive if needed.
 
-For Option 2, close the connection if known. If not known, close all applications and restart. This should drop the connection.
+For Option 2, close the conflicting connection if known. If not known, close all applications and restart. This should drop the connection.
 
 
 ## #968 Functions - multiple on list
