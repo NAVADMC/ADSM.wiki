@@ -57,6 +57,16 @@ For Option 1, be sure that the ADSM Workspace is saved in a location that the us
 
 For Option 2, close the conflicting connection if known. If not known, close all applications and restart. This should drop the connection.
 
+## # 954 Can't Delete population when I have results
+
+Replace population is not functional when results are present. 
+
+### Problem Description 
+When attempting to use the “Replace Population” when results are present, user is stuck in a continuous loop.  When “Replace Population” is selected, the confirmation message to delete the existing population is presented.  However, if delete is selected, no delete action happens.  User is returned to screen.
+
+###Solution
+
+Since there is a simple workaround (deleting results), a complex technical solution will not be implemented. To replace the population, select a different tab, such as Scenario Description.  The Apply button is red, with the text “Delete Results and apply changes”.  Press this button to delete results. After results are deleted, return to the Population tab is use the “Replace Population” button. Since there are no results, the process will complete as expected. 
 
 ## #968 Functions - multiple on list
 
