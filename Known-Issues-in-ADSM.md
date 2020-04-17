@@ -93,6 +93,19 @@ When a user hits the abort button, the application will finish any running itera
 
 This is not a bug. These messages are informational, as the user did request the scenario to stop. The application will finish writing completed iterations and return to Results Home.
 
+## #960 C engine out of memory
+
+This issue appears when the scope of the scenario is larger than the computer memory allocated to it
+
+### Problem Description
+
+The application will start and works normally while inputting and saving parameters in a scenario. The scenario will validate. When you attempt to run the simulation, it will begin as expected. At some point, when the memory has been overwhelmed, the simulation will stop.  Result Home will come up with partial scenario results.  A red box will be shown in the upper right corner notifying you of the issue. 
+
+### Solution
+
+A runaway outbreak has happened. The control measures applied are not controlling the outbreak.  Check your disease spread parameters to ensure they are within a reasonable range. For example Fixed/Mean baseline contact rate (in outgoing contacts/unit/day) may be high. Another example would be spread using a source and destination that is unrealistic. A large cow/calf farm might send out 10 shipments a day, but they are likely going to one specific destination, like a stocker farm and would not likely have contact with a large Swine nursery farm.
+
+Partial results may be available if you needed to examine a subset of results from what the simulation was attempting to model. It may be necessary to close the application (with the X) and restart.
 
 ## #972 Caught a 500 error
 
