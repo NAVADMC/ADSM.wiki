@@ -68,6 +68,17 @@ When attempting to use the “Replace Population” when results are present, us
 
 Since there is a simple workaround (deleting results), a complex technical solution will not be implemented. To replace the population, select a different tab, such as Scenario Description.  The Apply button is red, with the text “Delete Results and apply changes”.  Press this button to delete results. After results are deleted, return to the Population tab is use the “Replace Population” button. Since there are no results, the process will complete as expected. 
 
+## # 1000 Out of Disk Space
+
+### Problem Description 
+When a scenario fills up the available space while running a simulation on a user's PC, the application will finished writing the last iteration possible. It will then return to a results view and draw the map from the available iterations.
+
+The command window will show an error message that includes the text "database or disk is full" I also got a separate Windows error message saying my disk was full.
+
+### Solution
+
+This error is related specifically to the user's PC. To resolved this error, users should clean off files that are no longer needed, both with in ADSM Worksapce and also in other directories. Another option would be to run ADSM on a PC with more available disk space.
+
 ## #968 Functions - multiple on list
 
 This problem appears when creating a new relational function that requires using "overwrite" to add more values. 
