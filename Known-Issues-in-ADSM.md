@@ -108,11 +108,11 @@ This is not a bug. These messages are informational, as the user did request the
 
 Application was prompting for a save at an inappropriate state.
 
-## Problem Description
+### Problem Description
 
 When the scenario has been run, and results are present, the Save prompt was appearing.
 
-## Solution
+### Solution
 
 Change was made to place application in a “review” mode.  The Save prompt in the top right corner will not be visible when a user edits.  Any changes would require the user to press the red Delete Results and Apply Changes, to return to an editing mode.  The Save prompt will then appear as needed when changes are made.
 
