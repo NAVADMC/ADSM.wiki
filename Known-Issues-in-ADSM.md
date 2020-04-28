@@ -104,6 +104,18 @@ When a user hits the abort button, the application will finish any running itera
 
 This is not a bug. These messages are informational, as the user did request the scenario to stop. The application will finish writing completed iterations and return to Results Home.
 
+## #994 Incorrectly Prompting to Press Apply or No Save message
+
+Application was prompting for a save at an inappropriate state.
+
+## Problem Description
+
+When the scenario has been run, and results are present, the Save prompt was appearing.
+
+## Solution
+
+Change was made to place application in a “review” mode.  The Save prompt in the top right corner will not be visible when a user edits.  Any changes would require the user to press the red Delete Results and Apply Changes, to return to an editing mode.  The Save prompt will then appear as needed when changes are made.
+
 ## #960 C engine out of memory
 
 This issue appears when the scope of the scenario is larger than the computer memory allocated to it
