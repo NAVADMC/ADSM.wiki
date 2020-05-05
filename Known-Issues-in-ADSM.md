@@ -202,17 +202,27 @@ The simulation completes, and the hourglass is spinning waiting for the results 
 
 In this error case, the cmd window gives this error repeatedly:
    Waiting on population map
+
    Exception in thread population_map_thread:
+
    Traceback(most recent call last):
+
    File “X:\Python34\lib\threading_py”, line 929, in _bootstrap_inner
+
    File “Results\interactive_graphing.py”, line 180, in run
+
    File “Results\interactive_graphing.py”, line 174, in make_population_map_file
+
    File “Results\interactive_graphing.py”, line 130, in population_results_map
+
    File “Results\interactive_graphing.py”, line 138, in (listcom)
+
    File “Django\db\models\fields\related.py”, line 462, in _get_
+
    Django.db.models.fields.related.RelatedObjectDoesNotExist: Unit has no unitstats.
 
 ### Solution
+
 Return to Inputs, delete results and apply changes. Run the simulation again.
 
 
