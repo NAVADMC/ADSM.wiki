@@ -199,17 +199,18 @@ No map is drawn after a reasonable amount of time. This issue cannot be correcte
 ### Problem description
 
 The simulation completes, and the hourglass is spinning waiting for the results population map to paint. However, no map is drawn after reasonable amount of time. Please note that large populations do take a longer time to paint the map. The cmd window reports that it is calculating the population map when application is working.
+
 In this error case, the cmd window gives this error repeatedly:
-Waiting on population map
-Exception in thread population_map_thread:
-Traceback(most recent call last):
-File “X:\Python34\lib\threading_py”, line 929, in _bootstrap_inner
-File “Results\interactive_graphing.py”, line 180, in run
-File “Results\interactive_graphing.py”, line 174, in make_population_map_file
-File “Results\interactive_graphing.py”, line 130, in population_results_map
-File “Results\interactive_graphing.py”, line 138, in (listcom)
-File “Django\db\models\fields\related.py”, line 462, in _get_
-Django.db.models.fields.related.RelatedObjectDoesNotExist: Unit has no unitstats.
+   Waiting on population map
+   Exception in thread population_map_thread:
+   Traceback(most recent call last):
+   File “X:\Python34\lib\threading_py”, line 929, in _bootstrap_inner
+   File “Results\interactive_graphing.py”, line 180, in run
+   File “Results\interactive_graphing.py”, line 174, in make_population_map_file
+   File “Results\interactive_graphing.py”, line 130, in population_results_map
+   File “Results\interactive_graphing.py”, line 138, in (listcom)
+   File “Django\db\models\fields\related.py”, line 462, in _get_
+   Django.db.models.fields.related.RelatedObjectDoesNotExist: Unit has no unitstats.
 
 ### Solution
 Return to Inputs, delete results and apply changes. Run the simulation again.
