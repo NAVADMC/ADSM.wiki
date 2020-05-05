@@ -34,7 +34,7 @@ An example of New Exposures, regardless of contact method across all Production 
 
 ## Summary Population Heat Map 
 
-The grey box in the center displays a relational layout of the units included in the population file. The mouse scroll button allows magnification of the map. Resolution of the map is limited. On populations covering a large geographical area, scrolling may be limited and users may not see the details on the units.
+The grey box in the center displays a relational layout of the units included in the population file. The mouse scroll button allows magnification of the map. Within the application, resolution of the map is limited. On populations covering a large geographical area, scrolling may be limited and details may be difficult to see on the units. An output file named "population_map.png" is created in scenario/Supplemental Output Files/Map folder. This image file can be enlarged in a standard image file viewer to allow a more detailed view of the image.
 
 This image shows the population units as they are related to each other based on a coordinate system, but they are not georeferenced or projected for a GIS system. For example, the population of a Texas herd would show the shape of Texas, but there is not a true reference to any geospatial data layers of Texas. Any real feature that would disrupt disease spread (e.g. the ocean) is not considered by the application.
 
