@@ -172,7 +172,7 @@ When a user attempts to load a population file with the Excel format, an error m
 
 The discrete uniform distribution does not graph exactly as expected. The last point appears to drop, and drop off the graph.
 
-## 913 Failed to load URL http://127.0.0.1:8000/ with error (-102). This is currently in progress.
+## #913 Failed to load URL http://127.0.0.1:8000/ with error (-102). This is currently in progress.
 
 Update: This error is due to a non-English language setup.  If possible, create a VM with an English language setup and attempt to install.  The ADSM Dev Team is considering other options for international users. The following troubleshooting techniques are still valid for English language users.
 
