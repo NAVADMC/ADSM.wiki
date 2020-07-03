@@ -1,0 +1,111 @@
+# Output Definitions
+
+There are outputs in 2 places, a database and in extra "supplemental" files. Both are defined in this document.
+
+
+# Table Definitions within the SQLite database
+
+| Name | Short Name | Description | Variable Count |
+| --- | --- | --- | --- |
+| Results_DailyByProductionType | DailybyPT | By iteration, by day by production type output variables | 223 |
+| Results_DailyByZone |	DailybyZone | By iteration, by day by zone output variables | 8 |
+| Results_DailyByZoneandProductionType | dailybyZoneandPT | By iteration, by day by zone by production type output variables | 9 |
+| Results_DailyControls | DailyControls | By iteration, by day by production type output variables | 33 |
+| Results_UnitStats | UnitStats | A herd level summary of selected events | 6 |
+| Results_resultsversion | Version | Provides the version of ADSM that results were generated from | 3 |
+
+
+# Concepts
+
+* One iteration, or run, is one example of what could happen in a simulation.
+* Only one run may be needed. An example of this use case is to provide data for an emergency response exercise.
+* For an analytical question, many runs may be needed to simulate the inherent variability in biological systems.
+* The data dictionary has been organized to group similar fields together, and to present defintions in a more intuitive order.  The order of fields in the actual database is not intuitive.  
+* Comma-separated value (.csv) is a commonly used output method.
+
+
+# How do I find all the variables I see in the application in Results Home and in the graphs?
+
+* ADMS uses a SQLite database to store both input parameters and output variables.  Since SQLite is a relational database management system, it is necessary to use the correct tool to access the database.
+* A SQLite tool is built into the ADMS interface starting in version 3.5 and can be accessed in the SQL panel on the right side of the screen.
+* SQLite Studio is one example of a tool that can access a database. We cannot install that for you. Microsoft Access is another tool, but requires SQLite drivers to make a connection. We cannot install that for you.
+* R can access the SQLite database, but requires a meaningful SQL query to make sense of the data.
+* The SQLite file is in the ADSM workspace, withing the scenario folder, named with the scenario name and the extension .db
+* Example database queries are packaged in the ADSM workspace, in the directory called Example Database Queries.
+
+
+# Why does this require so many steps to get to the data?
+
+* ADSM needed a method to process the simulation and provide all output datasets as rapidly as possible.
+* ADSM also needs to work for both small examples and for large, complex examples.
+* Using the combination of SQLite files and CSV files, users can get many output variables at a daily level, plus more output variables at the herd level as quickly as possible.
+* Using SQL queries allows manipulation of large amouts of data. For example, the 223 variables in Results_DailybyPT that are returned by iteration, by day and by production type require some rearanging and sorting  just to get a basic understanding of the output. 
+* In addition, SQL can be used to join results to parameters, to provide a more user friendly output, such as a zone name or a production type name
+* If you would prefer to manipulate raw data, it is provided immediately after the iteration is run, in the settings/logs folder by iteration. These folders are overwritten on each run. This is NOT a recommended method of operation for a novice user.
+
+
+# How can I get a csv file?
+
+* A csv file can be exported using any of the query tools.  
+* It is much more effiecient to understand the data before dumping a big load of it out in  a csv file that requires manipulation with Excel.
+* Example Database Queries are provided in the ADSM Workspace to help users get started with SQL.
+
+
+# What are all these different software packages in this process?
+Every part in ADSM has a set of tasks that are organized to manage simulation and analysis efficiently.
+
+| Tool | Description |
+| --- | --- |
+| ADSM | A simulation engine that models the outbreak of animal disease. This software holds the logic. |
+| ADSM User Interface | Written in Python, Django with some javascript support, allows users to enter data in a user friendly format. Interacting with a simulation engine is a complex task. Most of us don't want to type out commands in a scripting language. The ADSM user interface assists with these commands. |
+| ADSM Database | SQLite relational database management system that stores data. The database enforces rules about the way each data table interacts with the other data tables.  Databases maintain integrity of data. |
+| SQLite Studio | A tool that allows you to connect to a SQLite database. It is possible to connect with SQLIte using a command line interface, none of us want to do that. |
+| MS Access | Another tool that can connect to a SQLIte database, if the correct drivers are installed. It allows a "query by example" interface. |
+| R | A widely used scientific analysis tool. Many pre-built routines are available to assist with data manipulation and analysis. |
+| SQL | Structured Query Language (SQL) is the programming language that allows a user to ask questions to the data in the database. It is a commonly used language to work with relational databases. |
+
+What is the difference between Results_DailyBy_XXXX files and the Supplemental files?
+| Results Type | Description |
+| --- | --- |
+| Results_dailybyXXXX | These files are tables in the database. They hold descriptions of what events happen by interation, by day across all herds. |
+| Supplemental csv | These files are output with a separate file for each iteration. They hold the detail by iteration, by day, by exact unit ID, making these files very large. |
+| Daily_events_X | Events include Detection, Tracing, Exam, Test, Vaccination, Destruction |
+| Daily Exposures | Exposures includes by herd exposure of direct and indirect contact. Airborne exposure is not included as it would be excessive data. The by day count shows the total airborne count. <br/> Infection is also included in this file, meaning that the exposure was adequate to cause an infection, but MAY NOT HAVE if the unit was in a protected state (naturally immune or vaccine immune) |
+| States_X | States indicates the non-susceptible disease status a unit is in. Susceptible are not included to reduce the file size. |
+
+
+# List of disease states
+
+| Transition State | Single Character Code | Numeric Code |
+|:----------------:|-----------------------|--------------|
+| Susceptible      | S                     | 0            |
+| Latent           | L                     | 1            |
+| Subclinical      | B                     | 2            |
+| Clinical         | C                     | 3            |
+| Naturally Immune | N                     | 4            |
+| Vaccine Immune   | V                     | 5            |
+| Destroyed        | D                     | 6            |
+
+
+# There are other tables in the SQLite database that start with ScenarioCreator_. What are those?
+
+* ScenarioCreator_ indicates that the table is holding input parameters for the model.
+* A data dictionary for the parameters is provide in a separate document.
+* Sometimes, the parameter tables are useful to join into queries to provide a user-friendly name. 
+* For example, the database stores the Zone as a numeric identifier.  It might be more useful for you to have the descriptive name that you gave the Zone in the user interface. ("Control Zone" vs 1)
+* The example queries packaged with the database show how to join in ScenarioCreator_ tables to get those user-friendly names.
+
+SELECT <br/>
+iteration, <br/>
+day, <br/>
+last_day, <br/>
+zone_id,     -- > not useful, use name instead <br/>
+z.name,      -- > gives us zone name <br/>
+zonearea, <br/>
+zoneperimeter, <br/>
+numSeparateAreas <br/>
+FROM  Results_dailybyzone r <br/>
+Join ScenarioCreator_zone z <br/>
+ on r.zone_id = z.id <br/>
+ORDER BY -- Allows organization of results <br/>
+1, 4, 2 <br/>
