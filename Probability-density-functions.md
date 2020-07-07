@@ -10,7 +10,7 @@ Naming of PDF parameters is inconsistent between reference guides.
 * The graphical displays in ADSM use the functions from [SciPy](http://docs.scipy.org/doc/scipy/reference/stats.html).
 
 The table below shows how the parameter names match up. In some cases, transformations are required.
-* When there is an expression in the “ADSM Database” column, the expression assumes we are taking the parameters from NAADSM XML and placing them into the database.
+* When there is an expression in the “ADSM Database” column, the expression assumes we are taking the parameters from NAADSM XML and placing them into the database when importing a NAADSM legacy scenario.
 * When there is an expression in the “SciPy” column, the expression assumes we are taking the parameters from the ADSM database and creating a SciPy object. SciPy uses a mix of positional and named arguments.
 
 PDF Type | NAADSM XML | ADSM Database | SciPy
