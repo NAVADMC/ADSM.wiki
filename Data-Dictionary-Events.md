@@ -13,16 +13,18 @@
 | Zone            | Description of the named zone that the unit was in during event, using user-defined zone names |
 
 ## Type Domain
+| Variable | Description |
+| --- | --- |
 | Detection   | Recognition of infected status by simulation                             |
-|-------------|--------------------------------------------------------------------------|
 | Vaccination | Vaccination event, cause by a trigger                                    |
 | Destruction | Depopulation event, caused by detection or user defined destruction ring |
 | Trace fwd   | Contact tracing event, in forward direction                              |
 | Trace back  | Contact tracing event, in backwards direction                            |
 
 ## Reason Domain
+| Variable | Description |
+| --- | --- |
 | Clin | Clinical exam                                                                          |
-|------|----------------------------------------------------------------------------------------|
 | Ring | Unit included in a user-defined radial ring which triggered event noted in Type column |
 | Test | Lab testing triggered detection                                                        |
 
