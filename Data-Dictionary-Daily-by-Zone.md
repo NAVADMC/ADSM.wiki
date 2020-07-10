@@ -1,3 +1,15 @@
+| Variable         | ShortDescription         | LongDescription                                                                              |
+|------------------|--------------------------|----------------------------------------------------------------------------------------------|
+| id               | Identifier               | Unique identifier of the record                                                              |
+| iteration        | Run                      | Number that indicates the run or iteration of the simulation                                 |
+| day              | Day within the iteration | Day of record                                                                                |
+| last_day         | Last Day Flag            | Boolean value indicating if this record is the last day of the iteration (1=True, 0 = False) |
+| zone_id          | Zone Identifier          | Unique idetifer of the zone, links to ScenarioCreator_Zone.id                                |
+| zoneArea         | Area of zone             | Area (in square kilometers) covered by the zone                                              |
+| zonePerimeter    | perimeter of zone        | Perimeter (in kilometers) of the zone                                                        |
+| numSeparateAreas | number of zones          | Number of separate zone foci on this day                                                     |
+
+
 # Find more information about the database
 + [Database Overview](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary---Database-Overview)
 + [Naming](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Naming)
