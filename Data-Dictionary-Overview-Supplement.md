@@ -1,12 +1,38 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi sit amet metus non velit porttitor vehicula. Sed malesuada imperdiet tortor, id maximus dui sagittis non. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Aenean laoreet dictum odio at ultricies. Praesent consequat lacus et ante faucibus vulputate gravida fermentum tortor. Cras et mi a nibh elementum feugiat. Fusce pulvinar orci a libero porta, a imperdiet arcu sagittis.
+# Table Definitions of Supplemental Files - outside the SQLite database
 
-Praesent porta odio erat, ut tincidunt libero posuere ullamcorper. Mauris eu velit tellus. Sed efficitur blandit elit vitae pulvinar. Nunc congue maximus arcu tempor fringilla. Morbi posuere felis et auctor pellentesque. Curabitur neque leo, accumsan non lorem molestie, placerat posuere nulla. In elit turpis, varius at lacinia eu, tempor ut elit. Praesent congue tincidunt scelerisque. Integer vulputate hendrerit diam, quis faucibus dolor tincidunt sed. Duis sit amet dapibus nunc, sit amet ultricies mi. Proin feugiat pellentesque sapien id luctus. Mauris gravida ac arcu nec ornare. Nullam suscipit suscipit massa eget vestibulum. Fusce lacinia nec ligula a venenatis. Nulla semper velit quis semper congue. Donec porta at tellus rutrum porta.
+| Name              | Short Name | Description                                                                                                                 | variable Count |
+|-------------------|------------|-----------------------------------------------------------------------------------------------------------------------------|----------------|
+| Daily_Exposures_X | Exposures  | By iteration, by day by unitid,  output variables describing the exposure network                                           | 14             |
+| Daily_Events_X    | events     | By iteration, by day, by unitid output variables describing the events that happen to a unit                                | 10             |
+| States_X          | states     | By iteration, by day, by unitid output variables describing the disease state of the unit (excluding the susceptible state) | 6              |
 
-Mauris turpis est, auctor quis erat sit amet, blandit lobortis lacus. Maecenas porttitor pretium felis id mollis. Vivamus posuere ante magna, sit amet posuere ex rhoncus at. Morbi lobortis neque sodales, pretium magna non, finibus odio. Morbi tempus sapien in odio semper, in dignissim nulla aliquam. Donec leo mi, dictum ut porttitor vitae, molestie sit amet nisi. Proin tristique tellus non tortor vulputate consectetur. In at porta nibh. Phasellus eget nisl porta, pellentesque urna sit amet, feugiat ligula. Donec quis nisi est. Aliquam sodales felis dui, sit amet suscipit lorem elementum quis. Nam vitae convallis augue, ut sollicitudin massa. Interdum et malesuada fames ac ante ipsum primis in faucibus. Aliquam tincidunt vel quam vitae commodo. Donec lacinia placerat condimentum. Ut ornare diam in mauris tempor viverra.
+**Map Output**
 
-In imperdiet varius sem vitae posuere. Nam dui ipsum, congue id dolor vitae, placerat hendrerit turpis. Quisque sit amet quam sit amet nisi fermentum venenatis fringilla vel metus. Sed porta vitae tortor quis laoreet. Mauris egestas tristique arcu in lobortis. Aenean vitae lacus purus. Suspendisse velit orci, placerat non nunc eu, lobortis tincidunt leo. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nam porttitor, turpis vitae vestibulum vehicula, sem elit euismod ligula, non imperdiet odio turpis ut lectus. Curabitur iaculis cursus dui, at porttitor mauris molestie et. Proin lacus massa, congue sed tortor vitae, malesuada congue nisl. Etiam at vehicula lorem. Praesent lacinia est nec eleifend congue. Quisque scelerisque pulvinar leo, eget lacinia leo imperdiet id. Curabitur a placerat justo.
+| weekly_gis_it_dayXXXX         | GIS_day  | Output variables for GIS mapping, includes .dbf, .shp and .shx for spatial data, descriptive of disease state on a weekly level. | 6 | it  = iteration, xxxx = week |
+|-------------------------------|----------|----------------------------------------------------------------------------------------------------------------------------------|---|------------------------------|
+| weekly_gis_it__zones_dayXXXX  | GIS_zone | Output variables for GIS mapping, includes .dbf, .shp and .shx for spatial data, descriptive of the zones on a weekly level.     | 2 | it  = iteration, xxxx = week |
 
-Donec aliquet velit sed velit dapibus, id lacinia velit viverra. Fusce et orci consectetur, congue dolor vel, lacinia nisl. Sed in mauris id nunc accumsan luctus. Quisque eu finibus nunc, cursus lobortis dolor. Integer cursus, ligula quis facilisis fringilla, augue tellus luctus lectus, in molestie nulla arcu a nulla. Etiam ligula augue, sagittis quis mollis nec, pretium id augue. Sed vestibulum feugiat aliquet. Nunc enim libero, varius sed sem nec, interdum auctor nibh. Nam porta mattis ante, sed gravida ante lacinia eu. Morbi sed sagittis ipsum, ut lobortis risus. In hac habitasse platea dictumst.
+# Concepts
++ One iteration, or run, is one example of what could happen in a simulation.  The X after the filename represents the iteration that output a given file.
++ Only one run may be needed. An example of this use case is to provide data for an emergency response exercise.
++ For an analytical question, many runs may be needed to simulate the inherent variability in biological systems.
++ Comma-separated value (.csv) is a commonly used output method.
++ A csv file is created for each iteration that is run.  If you run 50 iterations, you will get 50 files.
++ The Map Output process creates GIS files that may be used to do spatial analysis in a subfolder called “Map”. Only one of these file types, the .dbf, can be accessed like a data file.
+
+# Why does this output so many separate files?
+
+Each of these files is created as the iterations are running and output immediately.  This allows the model to move quickly and not be slowed down by writing big files back into the database.
+
+# How can I manage all these files?
+
++ There is a python script and an R code script that allows for combination of these files.
++ These scripts stamp the scenario name into the data so it can be preserved if you need to combine across multiple scenarios.
+
+# I want daily files for GIS work!
+
+The events, exposures and states files all have latitude and longitude by day. 
+
 
 # Find more information about the database
 + [Database Overview](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary---Database-Overview)
