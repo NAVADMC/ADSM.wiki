@@ -1,12 +1,65 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi sit amet metus non velit porttitor vehicula. Sed malesuada imperdiet tortor, id maximus dui sagittis non. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Aenean laoreet dictum odio at ultricies. Praesent consequat lacus et ante faucibus vulputate gravida fermentum tortor. Cras et mi a nibh elementum feugiat. Fusce pulvinar orci a libero porta, a imperdiet arcu sagittis.
-
-Praesent porta odio erat, ut tincidunt libero posuere ullamcorper. Mauris eu velit tellus. Sed efficitur blandit elit vitae pulvinar. Nunc congue maximus arcu tempor fringilla. Morbi posuere felis et auctor pellentesque. Curabitur neque leo, accumsan non lorem molestie, placerat posuere nulla. In elit turpis, varius at lacinia eu, tempor ut elit. Praesent congue tincidunt scelerisque. Integer vulputate hendrerit diam, quis faucibus dolor tincidunt sed. Duis sit amet dapibus nunc, sit amet ultricies mi. Proin feugiat pellentesque sapien id luctus. Mauris gravida ac arcu nec ornare. Nullam suscipit suscipit massa eget vestibulum. Fusce lacinia nec ligula a venenatis. Nulla semper velit quis semper congue. Donec porta at tellus rutrum porta.
-
-Mauris turpis est, auctor quis erat sit amet, blandit lobortis lacus. Maecenas porttitor pretium felis id mollis. Vivamus posuere ante magna, sit amet posuere ex rhoncus at. Morbi lobortis neque sodales, pretium magna non, finibus odio. Morbi tempus sapien in odio semper, in dignissim nulla aliquam. Donec leo mi, dictum ut porttitor vitae, molestie sit amet nisi. Proin tristique tellus non tortor vulputate consectetur. In at porta nibh. Phasellus eget nisl porta, pellentesque urna sit amet, feugiat ligula. Donec quis nisi est. Aliquam sodales felis dui, sit amet suscipit lorem elementum quis. Nam vitae convallis augue, ut sollicitudin massa. Interdum et malesuada fames ac ante ipsum primis in faucibus. Aliquam tincidunt vel quam vitae commodo. Donec lacinia placerat condimentum. Ut ornare diam in mauris tempor viverra.
-
-In imperdiet varius sem vitae posuere. Nam dui ipsum, congue id dolor vitae, placerat hendrerit turpis. Quisque sit amet quam sit amet nisi fermentum venenatis fringilla vel metus. Sed porta vitae tortor quis laoreet. Mauris egestas tristique arcu in lobortis. Aenean vitae lacus purus. Suspendisse velit orci, placerat non nunc eu, lobortis tincidunt leo. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nam porttitor, turpis vitae vestibulum vehicula, sem elit euismod ligula, non imperdiet odio turpis ut lectus. Curabitur iaculis cursus dui, at porttitor mauris molestie et. Proin lacus massa, congue sed tortor vitae, malesuada congue nisl. Etiam at vehicula lorem. Praesent lacinia est nec eleifend congue. Quisque scelerisque pulvinar leo, eget lacinia leo imperdiet id. Curabitur a placerat justo.
-
-Donec aliquet velit sed velit dapibus, id lacinia velit viverra. Fusce et orci consectetur, congue dolor vel, lacinia nisl. Sed in mauris id nunc accumsan luctus. Quisque eu finibus nunc, cursus lobortis dolor. Integer cursus, ligula quis facilisis fringilla, augue tellus luctus lectus, in molestie nulla arcu a nulla. Etiam ligula augue, sagittis quis mollis nec, pretium id augue. Sed vestibulum feugiat aliquet. Nunc enim libero, varius sed sem nec, interdum auctor nibh. Nam porta mattis ante, sed gravida ante lacinia eu. Morbi sed sagittis ipsum, ut lobortis risus. In hac habitasse platea dictumst.
+The output variables follow a naming scheme. The short variable names are made with these abbreviations:
+| Abbreviation | Event |
+| --- | --- |
+| tsd | Transition States Daily |
+| exp |	Exposure |
+| adq |	Adequate exposure |
+| inf |	Infection |
+| det |	Detection |
+| des |	Destruction |
+| vac |	Vaccination |
+| tr |	Tracing |
+| tst |	Test |
+| exm |	Exam |
+| --- | **Count by Grouping** |
+| n | new per day |
+| c | cumulative |
+| --- | **Level of count** |
+| U | Unit |
+| A | Animal |
+| --- | **Starting and ending events** |
+| first | First day of event |
+| last | Last day of event |
+| --- | **Disease State** |
+| Susc | Susceptible |
+| Lat |	Latent |
+| Subc | Subclinical |
+| Clin | Clinical |
+| NImm | Naturally Immune |
+| VImm | Vaccine Immune |
+| Dest | Destroyed |
+| --- | **Contact Method** |
+| dir | direct |
+| ind | indirect |
+| air | airborne |
+| --- | **Direction of trace** |
+| fwd | forward |
+| back | back |
+| --- | **Initially Infected** |
+| ini | Initial |
+| --- | **Method of Detection** |
+| Clin | Clinical Exam |
+| Test | Testing |
+| --- | **Destruction reason** |
+| det | Detection |
+| Ring | Ring (pre-emptive) |
+| DirFwd | Direct Forward Trace |
+| DirBack | Direct Back Trace |
+| IndFwd | Indirect Forward Trace |
+| IndBack | Indirect Back Trace |
+| --- | **Wait** |
+| w | Wait |
+| --- | **All Possible Count** |
+| p | possible |
+| --- | **Testing Outcome** |
+| TruePos | True positive |
+| FalsePos | False positive |
+| FalseNeg | False negative |
+| TrueNeg | True negative |
+| --- | **Other accumulations** |
+| Max | Maximum |
+| Avg | Average |
+| Time | Number of days |
 
 # Find more information about the database
 + [Naming](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Naming)
