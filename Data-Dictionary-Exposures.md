@@ -1,12 +1,34 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi sit amet metus non velit porttitor vehicula. Sed malesuada imperdiet tortor, id maximus dui sagittis non. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Aenean laoreet dictum odio at ultricies. Praesent consequat lacus et ante faucibus vulputate gravida fermentum tortor. Cras et mi a nibh elementum feugiat. Fusce pulvinar orci a libero porta, a imperdiet arcu sagittis.
+# Exposures
+| Variable          | Description                                                                                          |
+|-------------------|------------------------------------------------------------------------------------------------------|
+| Run               | Number that indicates the run or iteration of the simulation                                         |
+| Day               | Day within the iteration                                                                             |
+| Type              | Type of exposure that occurred                                                                       |
+| Reason            | Method of spread that caused exposure                                                                |
+| Source_ID         | Identifier of the source of exposure unit as provided in the unitID or herdID of the population file |
+| S_Production Type | Description of the source production type of the unit, using user-defined production type names      |
+| S_Lat             | Latitude of the source unit                                                                          |
+| S_Lon             | Longitude of the source unit                                                                         |
+| S_Zone            | Description of zone that the source unit was in during event, using user-defined zone names          |
+| Recipient_ID      | Identifier of the recipient unit as provided in the unitID or herdID of the population file          |
+| R_Production Type | Description of the recipient production type of the unit, using user-defined production type names   |
+| R_Lat             | Latitude of the recipient unit                                                                       |
+| R_Lon             | Longitude of the recipient unit                                                                      |
+| R_Zone            | Description of zone that the recipient unit was in during event, using user-defined zone names       |
 
-Praesent porta odio erat, ut tincidunt libero posuere ullamcorper. Mauris eu velit tellus. Sed efficitur blandit elit vitae pulvinar. Nunc congue maximus arcu tempor fringilla. Morbi posuere felis et auctor pellentesque. Curabitur neque leo, accumsan non lorem molestie, placerat posuere nulla. In elit turpis, varius at lacinia eu, tempor ut elit. Praesent congue tincidunt scelerisque. Integer vulputate hendrerit diam, quis faucibus dolor tincidunt sed. Duis sit amet dapibus nunc, sit amet ultricies mi. Proin feugiat pellentesque sapien id luctus. Mauris gravida ac arcu nec ornare. Nullam suscipit suscipit massa eget vestibulum. Fusce lacinia nec ligula a venenatis. Nulla semper velit quis semper congue. Donec porta at tellus rutrum porta.
+## Type Domain
+| Variable | Description |
+| --- | --- |
+| Exposure |	Exposures to disease |
+| Infection |	This field could better be described as Adequate Exposure to cause infection. Note that Adequate Exposure doesn’t automatically imply that infection happened.  Reasons in simulation that would prevent infection include units in any state that is not susceptible, such as already in an infected state or in one of the immune states.
 
-Mauris turpis est, auctor quis erat sit amet, blandit lobortis lacus. Maecenas porttitor pretium felis id mollis. Vivamus posuere ante magna, sit amet posuere ex rhoncus at. Morbi lobortis neque sodales, pretium magna non, finibus odio. Morbi tempus sapien in odio semper, in dignissim nulla aliquam. Donec leo mi, dictum ut porttitor vitae, molestie sit amet nisi. Proin tristique tellus non tortor vulputate consectetur. In at porta nibh. Phasellus eget nisl porta, pellentesque urna sit amet, feugiat ligula. Donec quis nisi est. Aliquam sodales felis dui, sit amet suscipit lorem elementum quis. Nam vitae convallis augue, ut sollicitudin massa. Interdum et malesuada fames ac ante ipsum primis in faucibus. Aliquam tincidunt vel quam vitae commodo. Donec lacinia placerat condimentum. Ut ornare diam in mauris tempor viverra.
-
-In imperdiet varius sem vitae posuere. Nam dui ipsum, congue id dolor vitae, placerat hendrerit turpis. Quisque sit amet quam sit amet nisi fermentum venenatis fringilla vel metus. Sed porta vitae tortor quis laoreet. Mauris egestas tristique arcu in lobortis. Aenean vitae lacus purus. Suspendisse velit orci, placerat non nunc eu, lobortis tincidunt leo. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nam porttitor, turpis vitae vestibulum vehicula, sem elit euismod ligula, non imperdiet odio turpis ut lectus. Curabitur iaculis cursus dui, at porttitor mauris molestie et. Proin lacus massa, congue sed tortor vitae, malesuada congue nisl. Etiam at vehicula lorem. Praesent lacinia est nec eleifend congue. Quisque scelerisque pulvinar leo, eget lacinia leo imperdiet id. Curabitur a placerat justo.
-
-Donec aliquet velit sed velit dapibus, id lacinia velit viverra. Fusce et orci consectetur, congue dolor vel, lacinia nisl. Sed in mauris id nunc accumsan luctus. Quisque eu finibus nunc, cursus lobortis dolor. Integer cursus, ligula quis facilisis fringilla, augue tellus luctus lectus, in molestie nulla arcu a nulla. Etiam ligula augue, sagittis quis mollis nec, pretium id augue. Sed vestibulum feugiat aliquet. Nunc enim libero, varius sed sem nec, interdum auctor nibh. Nam porta mattis ante, sed gravida ante lacinia eu. Morbi sed sagittis ipsum, ut lobortis risus. In hac habitasse platea dictumst.
+## Reason Domain 
+| Variable | Description |
+| --- | --- |
+| Ini | Initially infected unit(s)                                                                                                                                                                                                |
+| Dir | Direct contact                                                                                                                                                                                                            |
+| Ind | Indirect contact                                                                                                                                                                                                          |
+| Air | Airborne contact (only adequate exposures listed due to large volume). Airborne exposures are too numerous to capture each event.  A total count can be seen in the variables expcUAir, expcAAir, expnUAir, and expnAAir. |
 
 # Find more information about the database
 + [Database Overview](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary---Database-Overview)
