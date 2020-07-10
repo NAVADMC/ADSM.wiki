@@ -109,3 +109,16 @@ Join ScenarioCreator_zone z <br/>
  on r.zone_id = z.id <br/>
 ORDER BY -- Allows organization of results <br/>
 1, 4, 2 <br/>
+
+# Find more information about the database
++ [Naming](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Naming)
++ [Daily by PT](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Daily-by-PT)
++ [Daily by Zone and PT](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Daily-by-Zone-and-PT)
++ [Daily Controls](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Daily-Controls)
++ [Unit Stats](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Unit-Stats)
++ [Overview Supplement](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Overview-Supplement)
++ [Events](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Events)
++ [Exposures](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Exposures)
++ [States](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-States)
++ [GIS day](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-GIS-day)
++ [GIS zone](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-GIS-zone)
