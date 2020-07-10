@@ -12,7 +12,7 @@
 | Lon             | Longitude of the unit                                                                          |
 | Zone            | Description of the named zone that the unit was in during event, using user-defined zone names |
 
-# Type Domain
+## Type Domain
 | Detection   | Recognition of infected status by simulation                             |
 |-------------|--------------------------------------------------------------------------|
 | Vaccination | Vaccination event, cause by a trigger                                    |
@@ -20,7 +20,7 @@
 | Trace fwd   | Contact tracing event, in forward direction                              |
 | Trace back  | Contact tracing event, in backwards direction                            |
 
-# Reason Domain
+## Reason Domain
 | Clin | Clinical exam                                                                          |
 |------|----------------------------------------------------------------------------------------|
 | Ring | Unit included in a user-defined radial ring which triggered event noted in Type column |
