@@ -1,4 +1,4 @@
-ADSM has a command line option that executes multiple scenarios without intervention. For example, you could run 25 different scenarios and the batch process will upgrade, verify and execute all 25 scenarios without additional user intervention. Feedback will be provided through the ADSM command window and written into a log file. 
+ADSM has a command line option that executes multiple scenarios without intervention, called ADSM Auto Scenario Runner. For example, you could run 25 different scenarios and the batch process will upgrade, verify and execute all 25 scenarios without additional user intervention. Feedback will be provided through the ADSM command window and written into a log file. 
 
 _**Some notes about executing ADSM batch process:**_
 
