@@ -129,6 +129,6 @@ _Warning! Using the ADSM Auto Scenario Runner will delete existing Results and S
 
 ### --store-logs
 
-This argument allows you to save troubleshooting logs. A secondary form of outputs is created to support troubleshooting. These troubleshooting logs are also created by the ADSM application and are not usually accessed. These files are described in the wiki [[Logging/Troubleshooting]].
+This argument allows you to save troubleshooting logs, which are a secondary form of outputs is created to support troubleshooting. These troubleshooting logs are also created by the ADSM application and are not usually accessed. These files are described in the wiki [[Logging/Troubleshooting]].
 
 During a batch run, log files are created in a default location. An automatic output file of the raw data will be created in the ADSM install directory. Please note that this will be specific to your PC, and any examples provided are based on the ADSM Development Team test environment.  Logs have the complete output dataset in an unparsed format as it is created in the ADSM C Engine.  The data is written into the database in a parsed format that is much easier to understand and use.  Again, logs are only for troubleshooting to allow the ADSM Development Team to see raw output.
