@@ -2,7 +2,7 @@ ADSM has a command line option that executes multiple scenarios without interven
 
 _**Some notes about executing ADSM batch process:**_
 
-Closing the Command window with the X (upper right) will abort the process and close all work.
+Closing the Command window with the **X** (upper right) will abort the process and close all work.
 
 ADSM is designed to optimize the available processing resources on the computer where it is installed. If you have 4 processors available, ADSM will use the processors by threading an iteration to each processor.  If you have 96 processors, ADSM will use all 96 processors.
 
@@ -22,7 +22,8 @@ Scenarios should be parameterized using the ADSM interface. All settings on the 
 The Command window will provide real-time feedback as the batch process completes.
 
 In addition, the auto_output.txt log will be created to support a batch run.  This file will be created in your ADSM Application install directory, or as indicated in the _--output-path_ argument. This log file gives a high level overview of the status of each scenario in the batch run.
-Steps to run the batch process
+
+## Steps to run the batch process
 
 The batch process runs from the directory where ADSM is installed. This requires navigation to the correct directory where ADSM was installed on your PC. It is expected that users be able to navigate to their specific install location using MS DOS. The command window must stay open to allow the batch process to complete.
 
@@ -35,9 +36,10 @@ Additional arguments can be provided to customize the batch application. Note th
 > ADSM.exe --run-all-scenarios --exclude-scenarios "Sample Scenario" "Sample Scenario with Outputs" --output-path "E:\ADSM\2020-06-10_ADSM_Output"
 
 There are 3 groupings of arguments:
-	1.  Arguments to identify scenario files to run or exclude
-1. 	Arguments to redirect input source or process feedback output
-1. 	Arguments for other administrative actions
+
+1. Arguments to identify scenario files to run or exclude
+2. Arguments to redirect input source or process feedback output
+3. Arguments for other administrative actions
 
 Each argument will be discussed individually. 
 
@@ -122,5 +124,4 @@ This argument allows you to bypass the prompt about potentially losing unsaved w
 
 This argument allows you to save troubleshooting logs. A secondary form of outputs is created to support troubleshooting. These troubleshooting logs are also created by the ADSM application and are not usually accessed. These files are described in the wiki Logging Troubleshooting available in the wiki menu. [MAKE HYPERLINK]
 
-During a batch run, log files are created in a default location. An automatic output file of the raw data will be created in the ADSM install directory. Please note that this will be specific to your PC, and any examples provided are based on the ADSM Development Team test environment.   
-Logs have the complete output dataset in an unparsed format as it is created in the ADSM C Engine.  The data is written into the database in a parsed format that is much easier to understand and use.  Again, logs are only for troubleshooting to allow the ADSM Development Team to see raw output.
+During a batch run, log files are created in a default location. An automatic output file of the raw data will be created in the ADSM install directory. Please note that this will be specific to your PC, and any examples provided are based on the ADSM Development Team test environment.  Logs have the complete output dataset in an unparsed format as it is created in the ADSM C Engine.  The data is written into the database in a parsed format that is much easier to understand and use.  Again, logs are only for troubleshooting to allow the ADSM Development Team to see raw output.
