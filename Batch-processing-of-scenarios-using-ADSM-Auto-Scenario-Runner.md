@@ -107,7 +107,7 @@ This argument allows you to specify a path to customize the location of the outp
 
 ### --store-logs
 
-This argument specifies the storage/retention of the logs from each scenario. If not specified, the logs will be overwritten with each batch process run.
+This argument specifies the storage/retention of the logs from each scenario. If not specified, the logs not be created.
 
 ## Arguments for other administrative action
 
