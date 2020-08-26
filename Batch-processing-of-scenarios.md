@@ -120,7 +120,12 @@ This argument allows you to limit the iterations any single scenario can run. Fo
 
 ### --quiet 
 
-This argument allows you to bypass the prompt about potentially losing unsaved work. The default will prompt you once at the beginning of the batch process execution with a message that says “XXX”.
+This argument allows you to bypass the prompt about potentially losing unsaved work. The default will prompt you once at the beginning of the batch process execution with messages:
+
+_Warning! Using the ADSM Auto Scenario Runner will cause you to lose any unsaved work in the Scenario currently open in ADSM (activesession.db). Please make sure all current changes are saved back to your Scenario in the ADSM program._
+
+_Warning! Using the ADSM Auto Scenario Runner will delete existing Results and Supplemental Output files on all scenarios that are run._
+
 
 ### --store-logs
 
