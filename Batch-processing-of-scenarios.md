@@ -93,7 +93,8 @@ This argument allows you to specify a path to a custom workspace folder instead 
 Please note that the ADSM application will not recognize these scenarios in the ADSM Viewer. Recall that users choose the location of their managed workspace during ADSM installation.  The managed workspace location is shown at the top of the Project Panel for clarity.  Scenarios can easily be moved from the custom batch workspace defined by this argument back into the managed ADSM Workspace. It will be necessary to close and reopen ADSM for the application to recognize scenarios after a file move.
 
 * Scenarios in the specified path are run
-* Scenarios will NOT be recognized by the ADSM application, as they are outside the managed workspace. 
+* Files are saved into database in the specified path
+* Scenarios will NOT be recognized by the ADSM application, as they are outside the managed workspace 
 * Command line example:
 >  ADSM.exe --run-all-scenarios --workspace-path “C:\Users\MeSchoenbaum\Documents\ADSM Batch Test Workspace”
 
