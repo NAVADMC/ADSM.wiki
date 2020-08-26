@@ -31,34 +31,38 @@ An example of a simple batch command looks like:
 
 This command will run every scenario in the ADSM Workspace and put results into each scenario file in the ADSM Workspace.
 Additional arguments can be provided to customize the batch application. Note that each argument begins with the characters (--) or dash dash with no space before the argument. File names and path names are in double quotes. A more complex batch command could look like this:
-ADSM.exe --run-all-scenarios --exclude-scenarios "Sample Scenario" "Sample Scenario with Outputs" --output-path "E:\ADSM\2020-06-10_ADSM_Output"
+
+> ADSM.exe --run-all-scenarios --exclude-scenarios "Sample Scenario" "Sample Scenario with Outputs" --output-path "E:\ADSM\2020-06-10_ADSM_Output"
 
 There are 3 groupings of arguments:
-	1) Arguments to identify scenario files to run or exclude
-	2) Arguments to redirect input source or process feedback output
-	3) Arguments for other administrative actions
+	1.  Arguments to identify scenario files to run or exclude
+1. 	Arguments to redirect input source or process feedback output
+1. 	Arguments for other administrative actions
 
 Each argument will be discussed individually. 
 
-## ### Arguments to identify scenario files to run or exclude
+## Arguments to identify scenario files to run or exclude
 
 ### --run-all-scenarios
 This argument will automatically run all scenarios in your ADSM Workspace. A secondary argument can be used to exclude files.
 * All scenarios are run
 * Files are saved into regular database
-* Command line looks like this: ADSM.exe --run-all-scenarios
+* Command line looks like this: 
+> ADSM.exe --run-all-scenarios
 
 ### --run-scenarios
 This argument will run only a selected set of scenarios. The list of included scenario names to run follow the main command (--run-scenarios "Scenario 1" "Scenario 2"). There is no need to add the file extension .db on the scenario names.
 * Only scenarios listed in the command line are run
 * Files are saved into regular database
-* Command line looks like this ADSM.exe --run-scenarios “Sample Scenario”
+* Command line looks like this:
+> ADSM.exe --run-scenarios “Sample Scenario”
 
 ### --run-scenarios-list
 This argument will run only a set of scenarios that are listed in a file. Create a text file and list the scenario names to run (one per line in the file). There is no need to add the file extension .db on the scenario names.
 * Only scenarios listed in the named list file are run
 * Files are saved into regular database
-* Command line looks like this ADSM.exe --run-scenarios-list “C:/Users/MeSchoenbaum/Documents/ADSM Workspace/TestBatch.txt”
+* Command line looks like this:
+>  ADSM.exe --run-scenarios-list “C:/Users/MeSchoenbaum/Documents/ADSM Workspace/TestBatch.txt”
 
 Hint: If you cut and paste from the file explorer, change the back slash to forward slash.
 
@@ -67,13 +71,17 @@ Hint: If you cut and paste from the file explorer, change the back slash to forw
 This argument accepts a list of scenario names in your ADSM Workspace that will be exclude from running (--exclude-scenarios "Scenario 1" "Scenario 2"). There is no need to add the file extension .db on the scenario names.
 
 * Scenarios listed in the command line are NOT run
-* Command line looks like this ADSM.exe --exclude-scenarios “Sample Scenario”
+* Command line looks like this:
+> ADSM.exe --exclude-scenarios “Sample Scenario”
 
 ### --exclude-scenarios-list
+
 This argument is similar to the previous --exclude-scenarios, except that it reads the excluded file names from a file instead of having to type each filename into the command line. This would be helpful if you have a long list of files to exclude. Include the file name of a text file to exclude list from running. (one per line in the file). There is no need to add the file extension .db on the scenario names.
 * Scenarios listed in the file (one per line) are NOT executed
-* Command line looks like this ADSM.exe --run-all-scenarios --exclude-scenarios-list “C:/Users/MeSchoenbaum/Documents/ADSM Workspace/TestBatch.txt”
-Arguments to redirect input source or process feedback output
+* Command line looks like this:
+> ADSM.exe --run-all-scenarios --exclude-scenarios-list “C:/Users/MeSchoenbaum/Documents/ADSM Workspace/TestBatch.txt”
+
+## Arguments to redirect input source or process feedback output
 
 ### --workspace-path
 
@@ -83,14 +91,15 @@ Please note that the ADSM application will not recognize these scenarios in the 
 
 * Scenarios in the specified path are run
 * Scenarios will NOT be recognized by the ADSM application, as they are outside the managed workspace. 
-* Command line looks like this ADSM.exe --run-all-scenarios --workspace-path “C:\Users\MeSchoenbaum\Documents\ADSM Batch Test Workspace”
+* Command line looks like this:
+>  ADSM.exe --run-all-scenarios --workspace-path “C:\Users\MeSchoenbaum\Documents\ADSM Batch Test Workspace”
 
 --output-path
 
 This argument allows you to specify a path to customize the location of the output log and iteration logs. The default location for output is in the ADSM install directory. Note these are not model results, but instead are the feedback specifically from the batch process. Combining the - -output-path argument with the --workspace-path argument would support the concept of putting all the output results and logging files into a single directory location that could be easily zipped. 
 * This argument has nothing to do with scenario inputs or results datasets.  It only controls system feedback in log files.
-* Command line looks like this 
-ADSM.exe --run-all-scenarios – -output-path “C:\Users\MeSchoenbaum\Documents\ADSM Batch Test Workspace\AllBatchOutput”
+* Command line looks like this:
+> ADSM.exe --run-all-scenarios – -output-path “C:\Users\MeSchoenbaum\Documents\ADSM Batch Test Workspace\AllBatchOutput”
 
 ### --store-logs
 
@@ -102,8 +111,8 @@ This argument specifies the storage/retention of the logs from each scenario. If
 
 This argument allows you to limit the iterations any single scenario can run. For example, to test the batch process you may want to run a few iterations of each scenario without having to modify each scenario’s iteration count parameter. 
 * A limited number of iterations are run
-* Command line looks like this 
-ADSM.exe --run-all-scenarios –max-iterations 3
+* Command line looks like this: 
+> ADSM.exe --run-all-scenarios –max-iterations 3
 
 ### --quiet 
 
