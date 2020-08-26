@@ -53,7 +53,7 @@ This argument will automatically run all scenarios in your ADSM Workspace. A sec
 > ADSM.exe --run-all-scenarios
 
 ### --run-scenarios
-This argument will run only a selected set of scenarios. The list of included scenario names to run follow the main command (--run-scenarios "Scenario 1" "Scenario 2"). There is no need to add the file extension .db on the scenario names.
+This argument will run only a selected set of scenarios. The list of included scenario names to run follow the main command. There is no need to add the file extension .db on the scenario names.
 * Only scenarios listed in the command line are run
 * Files are saved into regular database
 * Command line example:
@@ -61,6 +61,7 @@ This argument will run only a selected set of scenarios. The list of included sc
 
 ### --run-scenarios-list
 This argument will run only a set of scenarios that are listed in a file. Create a text file and list the scenario names to run (one per line in the file). There is no need to add the file extension .db on the scenario names.
+
 * Only scenarios listed in the named list file are run
 * Files are saved into regular database
 * Command line example:
@@ -70,7 +71,7 @@ Hint: If you cut and paste from the file explorer, change the back slash to forw
 
 ### --exclude-scenarios
 
-This argument accepts a list of scenario names in your ADSM Workspace that will be exclude from running (--exclude-scenarios "Scenario 1" "Scenario 2"). There is no need to add the file extension .db on the scenario names.
+This argument accepts a list of scenario names in your ADSM Workspace that will be exclude from running. There is no need to add the file extension .db on the scenario names.
 
 * Scenarios listed in the command line are NOT run
 * Command line example:
