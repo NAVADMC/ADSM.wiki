@@ -71,7 +71,7 @@ Hint: If you cut and paste from the file explorer, change the back slash to forw
 
 ### --exclude-scenarios
 
-This argument accepts a list of scenario names in your ADSM Workspace that will be exclude from running. There is no need to add the file extension .db on the scenario names.
+This argument accepts a list of scenario names in your ADSM Workspace that will be excluded from running. There is no need to add the file extension .db on the scenario names.
 
 * Scenarios listed in the command line are NOT run
 * Command line example:
@@ -79,7 +79,7 @@ This argument accepts a list of scenario names in your ADSM Workspace that will 
 
 ### --exclude-scenarios-list
 
-This argument is similar to the previous --exclude-scenarios, except that it reads the excluded file names from a file instead of having to type each filename into the command line. This would be helpful if you have a long list of files to exclude. Include the file name of a text file to exclude list from running. (one per line in the file). There is no need to add the file extension .db on the scenario names.
+This argument is similar to the previous --exclude-scenarios, except that it reads the excluded file names from a file instead of having to type each filename into the command line. This would be helpful if you have a long list of files to exclude. Include the file name of a text file to exclude the list from running. (one per line in the file). There is no need to add the file extension .db on the scenario names.
 * Scenarios listed in the file (one per line) are NOT executed
 * Command line example:
 > ADSM.exe --run-all-scenarios --exclude-scenarios-list “C:/Users/MeSchoenbaum/Documents/ADSM Workspace/TestBatch.txt”
@@ -107,7 +107,7 @@ This argument allows you to specify a path to customize the location of the outp
 
 ### --store-logs
 
-This argument specifies the storage/retention of the logs from each scenario. If not specified, the logs not be created.
+This argument specifies the storage/retention of the logs from each scenario. If not specified, the logs will not be created.
 
 ## Arguments for other administrative action
 
@@ -129,6 +129,6 @@ _Warning! Using the ADSM Auto Scenario Runner will delete existing Results and S
 
 ### --store-logs
 
-This argument allows you to save troubleshooting logs, which are a secondary form of outputs is created to support troubleshooting. These troubleshooting logs are also created by the ADSM application and are not usually accessed. These files are described in the wiki [[Logging/Troubleshooting]].
+This argument allows you to save troubleshooting logs, which are a secondary form of outputs that are created to support troubleshooting. These troubleshooting logs are also created by the ADSM application and are not usually accessed. These files are described in the wiki [[Logging/Troubleshooting]].
 
 During a batch run, log files are created in a default location. An automatic output file of the raw data will be created in the ADSM install directory. Please note that this will be specific to your PC, and any examples provided are based on the ADSM Development Team test environment.  Logs have the complete output dataset in an unparsed format as it is created in the ADSM C Engine.  The data is written into the database in a parsed format that is much easier to understand and use.  Again, logs are only for troubleshooting to allow the ADSM Development Team to see raw output.
