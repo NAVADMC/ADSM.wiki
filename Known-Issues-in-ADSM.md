@@ -26,6 +26,24 @@ The application will start and works normally while inputting parameters in a sc
 Moving either the application (folder with ADSM) or the output (ADSM Workspace) to another drivewill allow the database to keep up with the pace of read/write for the simulation.  Either of these folders could be moved temporarily to the desktop while running your scenarios using copy and paste in File Explorer. 
 Once the simulation is complete, the folder could be moved back to the portable drive.  Both components (application and outputs) can easily be moved around between drives or PC’s. In the case of outputs, move the whole folder named with the scenario name back onto the portable drive using copy and paste in File Explorer.  In the Project Panel, be sure that the current workspace has the file path where you are expecting outputs to be saved. It is very easy to modify this file path using the “change” link provided.
 
+## #1020 Application in inconsistent state after error
+
+### Problem Description
+This issue happens when you have run the simulation and created Supplement Output Files, and left one of the output files open in another application, such as Excel. When you attempt to run the simulation again, the application is in an inconsistent state.  An error message is shown in the CMD window that is similar to:
+
+“Error ** : apparent-events-table-writer: Device or resource busy error when attempting to open file [lists files path]”
+
+Upon returning to the Input side, the “Delete and apply changes” seems to happen, but it does not reset all the results. The scenario appears to have results present, which is shown by leaving the action button in “Return to Input” and showing that green bar with simulation results. If you attempt to run, it will return you to the Result screen which shows the hourglass as if the application is starting to run. It will stay in this state indefinitely, unless you terminate it by closing with the X.
+
+### Solution
+This solution takes several steps, and you may have clicked around a few times trying to figure out what happened.  The CMD error is the clue, so be sure you have checked it.  
+
+First, ensure that the output file is no longer open in the other application. Next, navigate to the Supplemental Output File folder within your scenario in the ADSM Workspace.  Delete the whole Supplemental Output File folder. Close the application.  The CMD window may stay active, with the message “Attempting to close server”.  If this happens, close the CMD window with the X.
+
+Upon restart, the scenario should be reset and available as usual. Result should not be present, so you are free to change parameters and run again.
+
+
+
 ## #946 Access Denied
 
 The Access Denied yellow screen appears when the application is not able to connect to the SQLite database.
