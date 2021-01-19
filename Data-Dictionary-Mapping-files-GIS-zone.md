@@ -2,6 +2,8 @@
 |---------|--------------------------------------------------------------------------------------|
 | Name    | Description of zone that the unit was in during event, using user-defined zone names |
 
+All other fields are spatial fields that do not need specific definitions.
+
 # Find more information about the database
 + [Database Overview](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary---Database-Overview)
 + [Naming](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Naming)
