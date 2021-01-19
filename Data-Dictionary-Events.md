@@ -1,4 +1,4 @@
-# Events
+# Daily Events - Supplemental Output File
 | Variable        | Description                                                                                    |
 |-----------------|------------------------------------------------------------------------------------------------|
 | Run             | Number that indicates the run or iteration of the simulation                                   |
@@ -12,7 +12,7 @@
 | Lon             | Longitude of the unit                                                                          |
 | Zone            | Description of the named zone that the unit was in during event, using user-defined zone names |
 
-## Type Domain
+## Type Domain in Daily Events
 | Variable | Description |
 | --- | --- |
 | Detection   | Recognition of infected status by simulation                             |
@@ -21,7 +21,7 @@
 | Trace fwd   | Contact tracing event, in forward direction                              |
 | Trace back  | Contact tracing event, in backwards direction                            |
 
-## Reason Domain
+## Reason Domain in Daily Events
 | Variable | Description |
 | --- | --- |
 | Clin | Clinical exam                                                                          |
