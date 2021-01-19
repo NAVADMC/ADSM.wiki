@@ -1,4 +1,4 @@
-# States
+# Daily States- Supplemental Output File
 | Variable | Description                                                                       |
 |----------|-----------------------------------------------------------------------------------|
 | Run      | Number that indicates the run or iteration of the simulation                      |
@@ -8,7 +8,7 @@
 | Lat      | Latitude of the unit                                                              |
 | Lon      | Longitude of the unit                                                             |
 
-## Status Domain
+## Status Domain in ADSM
 | Variable   | Description    |
 |------------|----------------|
 | statusCode | definition     |
@@ -20,7 +20,7 @@
 | S          | Susceptible*   |
 | V          | Vaccine immune |
 
-*Note that Susceptible are not included in the states file to reduce file size.
+*Note that Susceptible are not included in the daily states file to reduce file size.
 
 # Find more information about the database
 + [Database Overview](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary---Database-Overview)
