@@ -1,4 +1,4 @@
-# Exposures
+# Daily Exposures- Supplemental Output File
 | Variable          | Description                                                                                          |
 |-------------------|------------------------------------------------------------------------------------------------------|
 | Run               | Number that indicates the run or iteration of the simulation                                         |
@@ -16,13 +16,13 @@
 | R_Lon             | Longitude of the recipient unit                                                                      |
 | R_Zone            | Description of zone that the recipient unit was in during event, using user-defined zone names       |
 
-## Type Domain
+## Type Domain for Daily Exposures
 | Variable | Description |
 | --- | --- |
 | Exposure |	Exposures to disease |
 | Infection |	This field could better be described as Adequate Exposure to cause infection. Note that Adequate Exposure doesn’t automatically imply that infection happened.  Reasons in simulation that would prevent infection include units in any state that is not susceptible, such as already in an infected state or in one of the immune states.
 
-## Reason Domain 
+## Reason Domain for Daily Exposures
 | Variable | Description |
 | --- | --- |
 | Ini | Initially infected unit(s)                                                                                                                                                                                                |
