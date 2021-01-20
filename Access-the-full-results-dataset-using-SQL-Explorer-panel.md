@@ -36,7 +36,7 @@ You can just write the simplest query (SELECT * from tablename), return all resu
 
 If your SQL statement is incorrect, you will get an error.  If your SQL statement is successful, the data will appear at the bottom on the screen.  It may be necessary to scroll down to see results window. A large database may have a slower reaction, so be patient.  Column names are listed at the top and can be sorted. If a column has the mortar board symbol, click to see descriptive statistics. 
 
-![Error](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/SQLExp_2.JPG)
+(https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/SQLExp_2.JPG)
 
 To export results, use the pull down on the Save and Run bottom, select an output type, such as CSV (comma separated value).  A navigation window will open, allowing you to save the file to your desired location.  The appropriate directory in the ADSM Workspace would be one place to keep all your query results organized. A message will confirm the successful export.
 
