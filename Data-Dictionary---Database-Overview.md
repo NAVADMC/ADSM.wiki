@@ -46,7 +46,7 @@ There are outputs in 2 formats, a database and in extra "supplemental" files. Bo
 
 ## How can I get a csv file?
 
-* A csv file can be exported using any of the query tools.  
+* A csv file can be exported using any of the query tools. [[Access the full results dataset using SQL Explorer panel]]  
 * It is much more efficient to understand the data before dumping a big load of it out in  a csv file that requires manipulation with Excel.
 * Example Database Queries are provided in the ADSM Workspace to help users get started with SQL.
 
