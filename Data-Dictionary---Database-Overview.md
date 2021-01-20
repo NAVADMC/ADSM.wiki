@@ -15,7 +15,7 @@ There are outputs in 2 formats, a database and in extra "supplemental" files. Bo
 | Results_resultsversion | Version | Provides the version of ADSM that results were generated from | 3 |
 
 
-# Concepts
+## Concepts
 
 * One iteration, or run, is one example of what could happen in a simulation.
 * Only one run may be needed, depending on the question you are attempting to answer. An example of this use case is to provide data for an emergency response exercise.
@@ -24,17 +24,17 @@ There are outputs in 2 formats, a database and in extra "supplemental" files. Bo
 * Comma-separated value (.csv) is a commonly used output method.
 
 
-# How do I find all the variables I see in the application in Results Home and in the graphs?
+## Where are the variables I see in the application in Results Home and in the graphs?
 
 * ADSM uses a SQLite database to store both input parameters and output variables.  Since SQLite is a relational database management system, it is necessary to use the correct tool to access the database.
-* A SQLite tool is built into the ADSM interface starting in version 3.5 and can be accessed in the SQL panel on the right side of the screen.
+* A SQLite tool (SQL Explorer) is built into the ADSM interface starting in version 3.5 and can be accessed in the SQL panel on the right side of the screen. [Access the full results dataset using SQL Explorer panel](https://github.com/NAVADMC/ADSM/wiki/Access-the-full-results-dataset-using-SQL-Explorer-panel) 
 * SQLite Studio is one example of a free tool that can access a SQLite database. Microsoft Access is another tool, but requires SQLite drivers to make a connection. We cannot install either of these tools for you, as they belong to third-party providers.
 * R can access the SQLite database, but requires a meaningful SQL query to make sense of the data.
 * The SQLite file is in the ADSM workspace, within the scenario folder, named with the scenario name and the extension ".db".
 * Example database queries are packaged in the ADSM workspace, in the directory called Example Database Queries.
 
 
-# Why does this require so many steps to get to the data?
+## Why does this require so many steps to get to the data?
 
 * ADSM needed a method to process the simulation and provide all output datasets as rapidly as possible.
 * ADSM also needs to work for both small examples and for large, complex examples.
@@ -44,14 +44,14 @@ There are outputs in 2 formats, a database and in extra "supplemental" files. Bo
 * If you would prefer to manipulate raw data, it is provided immediately after the iteration is run, in the settings/logs folder by iteration. These folders are overwritten on each run. This is NOT a recommended method of operation for a novice user.
 
 
-# How can I get a csv file?
+## How can I get a csv file?
 
 * A csv file can be exported using any of the query tools.  
 * It is much more efficient to understand the data before dumping a big load of it out in  a csv file that requires manipulation with Excel.
 * Example Database Queries are provided in the ADSM Workspace to help users get started with SQL.
 
 
-# What are all these different software packages in this process?
+## What are all these different software packages in this process?
 Every part in ADSM has a set of tasks that are organized to manage simulation and analysis efficiently.
 
 | Tool | Description |
@@ -75,7 +75,7 @@ Every part in ADSM has a set of tasks that are organized to manage simulation an
 | States_X | States indicates the non-susceptible disease status a unit is in. Susceptible are not included to reduce the file size. |
 
 
-# List of disease states
+## List of disease states
 
 | Transition State | Single Character Code | Numeric Code |
 |:----------------:|-----------------------|--------------|
@@ -88,7 +88,7 @@ Every part in ADSM has a set of tasks that are organized to manage simulation an
 | Destroyed        | D                     | 6            |
 
 
-# There are other tables in the SQLite database that start with ScenarioCreator_. What are those?
+## There are other tables in the SQLite database that start with ScenarioCreator_. What are those?
 
 * ScenarioCreator_ indicates that the table is holding input parameters for the model.
 * A data dictionary for the parameters is provide in a separate document.
@@ -111,7 +111,7 @@ Join ScenarioCreator_zone z <br/>
 ORDER BY -- Allows organization of results <br/>
 1, 4, 2 <br/>
 
-# Find more information about the database
+## Find more information about the database
 + [Database Overview](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary---Database-Overview)
 + [Naming](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Naming)
 + [Daily by PT](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Daily-by-PT)
