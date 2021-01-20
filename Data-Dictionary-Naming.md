@@ -56,7 +56,7 @@ The output variables follow a naming scheme. The short variable names are made w
 | FalsePos | False positive |
 | FalseNeg | False negative |
 | TrueNeg | True negative |
-| --- | **Other accumulations** |
+| --- | **Other aggregations** |
 | Max | Maximum |
 | Avg | Average |
 | Time | Number of days |
