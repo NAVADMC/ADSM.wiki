@@ -122,5 +122,5 @@ ORDER BY -- Allows organization of results <br/>
 + [Events](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Events)
 + [Exposures](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Exposures)
 + [States](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-States)
-+ [GIS day](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-GIS-day)
-+ [GIS zone](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-GIS-zone)
++ [GIS day](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Mapping-files-GIS-day)
++ [GIS zone](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Mapping-files-GIS-zone)
