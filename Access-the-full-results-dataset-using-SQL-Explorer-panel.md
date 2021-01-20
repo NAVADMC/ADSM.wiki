@@ -34,7 +34,7 @@ You can just write the simplest query (SELECT * from tablename), return all resu
 ### New Query
  The New Query functionality is where most users will start.  A title is required, and a description can be entered. The SQL window is where the SQL query is written. Toggle the Schema window on to assist with field names.  When you have completed your SQL statement, use the Save and Run button to execute the query.  
 
-If your SQL statement is incorrect, you will get an error.  If your SQL statement is successful, the data will appear at the bottom on the screen.  It may be necessary to scroll down to see results window. A large database may have a slower reaction, so be patient.  Column names are listed at the top and can be sorted. If a column has the mortar board symbol, click to see descriptive statistics. 
+If your SQL statement is incorrect, you will get an error as shown in the image where the typo "Results_Dailycontrol" was entered instead of "Results_Dailycontrols" .  If your SQL statement is successful, the data will appear at the bottom on the screen.  It may be necessary to scroll down to see results window. A large database may have a slower reaction, so be patient.  Column names are listed at the top and can be sorted. If a column has the mortar board symbol, click to see descriptive statistics. 
 
 ![SQL Explorer](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/SQLExp_2.JPG)
 
