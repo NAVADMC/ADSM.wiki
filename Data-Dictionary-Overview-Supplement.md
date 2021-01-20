@@ -1,6 +1,6 @@
-# Table Definitions of Supplemental Files - outside the SQLite database
+## Table Definitions of Supplemental Files - outside the SQLite database
 
-| Name              | Short Name | Description                                                                                                                 | variable Count |
+| File Name              | Short Name | Description                                                                                                                 | variable Count |
 |-------------------|------------|-----------------------------------------------------------------------------------------------------------------------------|----------------|
 | Daily_Exposures_X | Exposures  | By iteration, by day by unitid,  output variables describing the exposure network                                           | 14             |
 | Daily_Events_X    | events     | By iteration, by day, by unitid output variables describing the events that happen to a unit                                | 10             |
@@ -8,8 +8,9 @@
 
 **Map Output**
 
+| File Name | Short Name | Description                                                                                                                 | variable count |
+|-------------------|------------|-------------------|----------------|
 | weekly_gis_it_dayXXXX         | GIS_day  | Output variables for GIS mapping, includes .dbf, .shp and .shx for spatial data, descriptive of disease state on a weekly level. | 6 | it  = iteration, xxxx = week |
-|-------------------------------|----------|----------------------------------------------------------------------------------------------------------------------------------|---|------------------------------|
 | weekly_gis_it__zones_dayXXXX  | GIS_zone | Output variables for GIS mapping, includes .dbf, .shp and .shx for spatial data, descriptive of the zones on a weekly level.     | 2 | it  = iteration, xxxx = week |
 
 # Concepts
@@ -29,7 +30,7 @@ Each of these files is created as the iterations are running and output immediat
 + There is a python script and an R code script that allows for combination of these files.
 + These scripts stamp the scenario name into the data so it can be preserved if you need to combine across multiple scenarios.
 
-# I want daily files for GIS work!
+# I want daily files for GIS work, where can I find those?
 
 The events, exposures and states files all have latitude and longitude by day. 
 
