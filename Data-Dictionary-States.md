@@ -1,4 +1,4 @@
-# Daily States- Supplemental Output File
+# Daily States - Supplemental Output File
 | Variable | Description                                                                       |
 |----------|-----------------------------------------------------------------------------------|
 | Run      | Number that indicates the run or iteration of the simulation                      |
@@ -36,3 +36,4 @@
 + [States](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-States)
 + [GIS day](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Mapping-files-GIS-day)
 + [GIS zone](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Mapping-files-GIS-zone)
++ [Input Parameters](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Input-Parameters)
