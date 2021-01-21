@@ -3,7 +3,17 @@ These are all the parameter tables, named starting with ScenarioCreator_.
 Please note that it is not recommended to make changes to any of these tables unless you are using the ADSM application.
 It is useful to use these tables in queries where an assigned name would make more sense than a number
 For example, it is easier to understand the name "Control Zone" as compared to the identifier "2" in tables that may be linked.
-Additional Notes are at the bottom of the dictionary
+
+### What are all these fields?
+
+The inputs and outputs to ADSM are stored in a database.
+A database is organized in a certain way and allows rules to be applied to tables to reduce possible mistakes.
+For example, you can't assign disease spread to production types that don't exist.
+The production type must be on the production type table first, then you can assign to it to disease spread.
+This table structure allows flexibility where parameters blocks can be built, and reused many times if needed.
+Database structure is not something most people learn, so don't be frustrated if it doesn't make sense at first.
+Pre-written queries are provided in the Example Database Queries directory to show examples of how to connect tables.
+
 
 ## ScenarioCreator_airbornespread	
 
