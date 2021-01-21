@@ -550,4 +550,4 @@ ScenarioCreator_zoneeffectassignment assigns a given zone effect to both a zone 
 + [States](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-States)
 + [GIS day](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Mapping-files-GIS-day)
 + [GIS zone](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Mapping-files-GIS-zone)
-+ [GIS zone](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Input-Parameters)
++ [Input Parameters](https://github.com/NAVADMC/ADSM/wiki/Data-Dictionary-Input-Parameters)
