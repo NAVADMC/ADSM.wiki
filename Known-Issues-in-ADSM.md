@@ -51,7 +51,7 @@ The application will start and works normally while inputting parameters in a sc
 
 
 ### Solution
-Confirm that the value for the herd size is a whole number. 
+Confirm that the value for the herd size is a whole number. Replace the population with a new file if needed.
 
 
 ## #946 Access Denied
