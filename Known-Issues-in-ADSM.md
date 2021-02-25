@@ -42,6 +42,16 @@ First, ensure that the output file is no longer open in the other application. N
 
 Upon restart, the scenario should be reset and available as usual. Result should not be present, so you are free to change parameters and run again.
 
+## #1021 Disease Spread Assignments not available
+This problem appears when numbers with decimals have been used in the Population file, in herd size (unit size).
+
+### Problem Description
+
+The application will start and works normally while inputting parameters in a scenario.  The exception is on the Disease Spread tab.  At the bottom, there is a section for disease spread assignments.  This allows users to indicate the source production type and the destination production type for movements.  When decimal numbers are in the herd size, no production types will be visible, and therefore an assignment cannot happen.  The validation tab color will stay yellow.  If user attempts to validate scenario, an error indicating production type has not been assigned, and will not participate in the spread will be shown. 
+
+
+### Solution
+Confirm that the value for the herd size is a whole number. 
 
 
 ## #946 Access Denied
