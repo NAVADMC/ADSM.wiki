@@ -9,6 +9,16 @@ The Development Team works to set priorities on all work with input from our use
 If you have a bug or concern, you are welcome to add an issue.  The Development team needs to know what version you are working in, and the steps needed to reproduce the problem you are having. Please include those details in the issue. We will work on issues according to the level of our funding at a particular time.
 
 # List of Issues
+## #1025 Yellow Screen on Import – File not found
+
+### Problem Description
+
+A yellow screen error “FileNotFoundError…” will occur if there is an attempt to import either relational functions or probability density function if there is no file to import.
+
+### Solution
+
+Always move the function files that are intended to be imported into the correct place in the file structure. This file structure will be specific to your scenarios. Using the Sample Scenario as an example, within the ADSM Workspace/Sample Scenario, there is a folder named Imports. Copy and paste the function files (normally stored in ADSM Workspace/Exports/Exported Functions) into the Imports folder.  If you have just created a new scenario, a Save will be required to make the Imports folder appear.
+
 
 ## #810 File Save As causes overwrite of existing files 
 
