@@ -9,6 +9,16 @@ The Development Team works to set priorities on all work with input from our use
 If you have a bug or concern, you are welcome to add an issue.  The Development team needs to know what version you are working in, and the steps needed to reproduce the problem you are having. Please include those details in the issue. We will work on issues according to the level of our funding at a particular time.
 
 # List of Issues
+## #1026 Adding Spread – unexpected action
+
+### Problem Description
+
+When adding a new spread (e.g. direct spread), after hitting “Apply”, the screen refreshes and the just-added spread parameter does not show in the list.  At this time, the reason for this problem is unknown but has a work-around.
+
+### Solution
+
+Ensure that all required fields (indicated in yellow) are filled. Use the “Save Changes” in the upper right corner to ensure the database is updated.  Repeat the “+ New Direct Spread” to add the spread again. This second attempt has been producing the expected results of saving the spread to the list.
+
 ## #1025 Yellow Screen on Import – File not found
 
 ### Problem Description
