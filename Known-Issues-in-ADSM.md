@@ -9,6 +9,23 @@ The Development Team works to set priorities on all work with input from our use
 If you have a bug or concern, you are welcome to add an issue.  The Development team needs to know what version you are working in, and the steps needed to reproduce the problem you are having. Please include those details in the issue. We will work on issues according to the level of our funding at a particular time.
 
 # List of Issues
+
+## #1027  Failure to Validate – No error showing
+
+### Problem Description
+
+Parameters are assumed to be completed. Validate Scenario action button is clicked, and the following message returned:
+
+![NoValidateNoerrorshowing](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/NoValidateNoerrorshowing.png)
+
+Note that there is no critical error showing. Recall that the errors under Warning: are informational and will not stop the simulation from running. However, errors under the Critical Simulation error must be resolved. It was discovered that a field was not marked as required.  When this field is blank, it will cause the error.
+
+#33 Solution
+
+Ensure that the field “Days to Immunity”, under the vaccination section of the Control Protocol is filled. If you wish to have the minimal window to start immunity, a zero is an acceptable value in this field. 
+
+![FillImmunity](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/FillImmunity.png)
+
 ## #1026 Adding Spread – unexpected action
 
 ### Problem Description
