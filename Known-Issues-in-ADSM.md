@@ -25,8 +25,6 @@ Note that there is no critical error showing. Recall that the errors under Warni
 
 Ensure that the field “Days to Immunity”, under the vaccination section of the Control Protocol is filled. If you wish to have the minimal window to start immunity, a zero is an acceptable value in this field. 
 
-![Fill days to immunity](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/FillImmunity.png)
-
 ## #1026 Adding Spread – unexpected action
 
 ### Problem Description
