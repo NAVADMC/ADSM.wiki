@@ -16,7 +16,8 @@ If you have a bug or concern, you are welcome to add an issue.  The Development 
 
 Parameters are assumed to be completed. Validate Scenario action button is clicked, and the following message returned:
 
-![No Validate No Error showing](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/NoValidateNoerrorshowing.png)
+Critical Simulation Error:
+Correct the following error and try again: [blank - no error showing]
 
 Note that there is no critical error showing. Recall that the errors under Warning: are informational and will not stop the simulation from running. However, errors under the Critical Simulation error must be resolved. It was discovered that a field was not marked as required.  When this field is blank, it will cause the error.
 
