@@ -20,7 +20,7 @@ Parameters are assumed to be completed. Validate Scenario action button is click
 
 Note that there is no critical error showing. Recall that the errors under Warning: are informational and will not stop the simulation from running. However, errors under the Critical Simulation error must be resolved. It was discovered that a field was not marked as required.  When this field is blank, it will cause the error.
 
-#33 Solution
+### Solution
 
 Ensure that the field “Days to Immunity”, under the vaccination section of the Control Protocol is filled. If you wish to have the minimal window to start immunity, a zero is an acceptable value in this field. 
 
