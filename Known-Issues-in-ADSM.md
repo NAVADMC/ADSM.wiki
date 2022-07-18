@@ -16,7 +16,7 @@ If you have a bug or concern, you are welcome to add an issue.  The Development 
 
 Parameters are assumed to be completed. Validate Scenario action button is clicked, and the following message returned:
 
-![NoValidateNoerrorshowing](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/NoValidateNoerrorshowing.png)
+![No Validate No Error showing](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/NoValidateNoerrorshowing.png)
 
 Note that there is no critical error showing. Recall that the errors under Warning: are informational and will not stop the simulation from running. However, errors under the Critical Simulation error must be resolved. It was discovered that a field was not marked as required.  When this field is blank, it will cause the error.
 
@@ -24,7 +24,7 @@ Note that there is no critical error showing. Recall that the errors under Warni
 
 Ensure that the field “Days to Immunity”, under the vaccination section of the Control Protocol is filled. If you wish to have the minimal window to start immunity, a zero is an acceptable value in this field. 
 
-![FillImmunity](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/FillImmunity.png)
+![Fill days to immunity](https://raw.githubusercontent.com/NAVADMC/SpreadModel/gh-pages/images/FillImmunity.png)
 
 ## #1026 Adding Spread – unexpected action
 
