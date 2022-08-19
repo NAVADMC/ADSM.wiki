@@ -8,6 +8,10 @@ The Development Team works to set priorities on all work with input from our use
 
 If you have a bug or concern, you are welcome to add an issue.  The Development team needs to know what version you are working in, and the steps needed to reproduce the problem you are having. Please include those details in the issue. We will work on issues according to the level of our funding at a particular time.
 
+RED BOX ERROR
+
+A red box error occurs  to allow the simulation to stop without causing additional problems, such as a runaway memory issue on your PC.  There are several known reasons for the red box errors to happen, and likely other reasons that we have not documented.  The first step with a red box error is to switch over to the CMD (black screen) window and check for error messages. It may be possible to determine the problem from the error text. Several red box errors are documented in known bugs.
+
 # List of Issues
 
 ## #1027  Failure to Validate – No error showing
@@ -81,7 +85,7 @@ The application will start and works normally while inputting parameters in a sc
 Moving either the application (folder with ADSM) or the output (ADSM Workspace) to another drive will allow the database to keep up with the pace of read/write for the simulation.  Either of these folders could be moved temporarily to the desktop while running your scenarios using copy and paste in File Explorer. 
 Once the simulation is complete, the folder could be moved back to the portable drive.  Both components (application and outputs) can easily be moved around between drives or PC’s. In the case of outputs, move the whole folder named with the scenario name back onto the portable drive using copy and paste in File Explorer.  In the Project Panel, be sure that the current workspace has the file path where you are expecting outputs to be saved. It is very easy to modify this file path using the “change” link provided.
 
-## #1020 Application in inconsistent state after error
+## #1020 Application in inconsistent state after error - RED BOX ERROR
 
 ### Problem Description
 This issue happens when you have run the simulation and created Supplement Output Files, and left one of the output files open in another application, such as Excel. When you attempt to run the simulation again, the application is in an inconsistent state.  An error message is shown in the CMD window that is similar to:
@@ -210,7 +214,7 @@ When the scenario has been run, and results are present, the Save prompt was app
 
 Change was made to place application in a “review” mode.  The Save prompt in the top right corner will not be visible when a user edits.  Any changes would require the user to press the red Delete Results and Apply Changes, to return to an editing mode.  The Save prompt will then appear as needed when changes are made.
 
-## #960 C engine out of memory
+## #960 C engine out of memory - RED BOX ERROR
 
 This issue appears when the scope of the scenario is larger than the computer memory allocated to it
 
