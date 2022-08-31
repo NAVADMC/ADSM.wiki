@@ -92,7 +92,7 @@ This issue happens when you have run the simulation and created Supplement Outpu
 
 “Error ** : apparent-events-table-writer: Device or resource busy error when attempting to open file [lists files path]”
 
-Upon returning to the Input side, the “Delete and apply changes” seems to happen, but it does not reset all the results. The scenario appears to have results present, which is shown by leaving the action button in “Return to Input” and showing that green bar with simulation results. If you attempt to run, it will return you to the Result screen which shows the hourglass as if the application is starting to run. It will stay in this state indefinitely, unless you terminate it by closing with the X.
+In the example, the daily_events_x.csv table was open.  It could be possible to have daily_exposures_x.csv or daily_states.csv open instead of daily_events_x.csv. Upon returning to the Input side, the “Delete and apply changes” seems to happen, but it does not reset all the results. The scenario appears to have results present, which is shown by leaving the action button in “Return to Input” and showing that green bar with simulation results. If you attempt to run, it will return you to the Result screen which shows the hourglass as if the application is starting to run. It will stay in this state indefinitely, unless you terminate it by closing with the X.
 
 ### Solution
 This solution takes several steps, and you may have clicked around a few times trying to figure out what happened.  The CMD error is the clue, so be sure you have checked it.  
