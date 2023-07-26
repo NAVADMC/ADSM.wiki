@@ -33,6 +33,6 @@ To import points from a file, use the **Choose File** in the _rel_ editor window
                    100,  95
                    120, 100
 
-A properly formatted *.csv file for importing a relational function.
+This image shows a properly formatted *.csv file for importing a relational function.
 Note that the first row is a header row, which identifies the x and y columns.  (Columns shown here are evenly spaced to make them easier to read: uniform spacing is not required in the file to be imported.)
 
