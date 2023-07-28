@@ -14,15 +14,15 @@ A red box error occurs  to allow the simulation to stop without causing addition
 
 # List of Issues
 
-## #1031 Database disk image is malformed – Hard reset needed
+##  #1031 Database disk image is malformed – Hard reset needed
 
 A yellow screen with the message “DatabaseError at /app/Startup/ Database disk image is malformed” appears. The ADSM Development Team was not able to identify the steps needed to create this error.
 
-###Problem Description
+### Problem Description
 
 The User described attempting to switch between scenarios when this error appeared.  A yellow screen with the message “Database disk image is malformed” appears. The ADSM Development Team was not able to identify the steps needed to create this error.
 
-###Solution
+### Solution
 
 Close the yellow screen/program.  Navigate to the assigned ADSM Workspace.  Open the “Settings” folder.  Delete the file named “activeSession.db”.  Reopen ADMS, and application will open into a default scenario. 
 
