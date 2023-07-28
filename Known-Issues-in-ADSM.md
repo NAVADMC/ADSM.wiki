@@ -14,6 +14,30 @@ A red box error occurs  to allow the simulation to stop without causing addition
 
 # List of Issues
 
+## #1031 Database disk image is malformed – Hard reset needed
+
+A yellow screen with the message “DatabaseError at /app/Startup/ Database disk image is malformed” appears. The ADSM Development Team was not able to identify the steps needed to create this error.
+
+###Problem Description
+
+The User described attempting to switch between scenarios when this error appeared.  A yellow screen with the message “Database disk image is malformed” appears. The ADSM Development Team was not able to identify the steps needed to create this error.
+
+###Solution
+
+Close the yellow screen/program.  Navigate to the assigned ADSM Workspace.  Open the “Settings” folder.  Delete the file named “activeSession.db”.  Reopen ADMS, and application will open into a default scenario. 
+
+## #1032 Population file format not recognized
+
+Population file format was not recognized.
+
+### Problem Description
+
+When loading a population file, the error message “Error: This is not a valid Population file: Unrecognized csv header format! Please refer to the wiki for help.  This example happened when the user had followed the field order as shown on the Population screen for a previously uploaded Population file (Production type, Latitude, Longitude, Initial state, days in initial state, Days left in initial state, Initial Size, Unit id).
+
+### Solution
+
+Follow the field order as listed on the wiki page, which is (UnitID, ProductionType, UnitSize, Lat, Lon, Status, Daysinstate, Daysleftinstate).
+
 ## #1027  Failure to Validate – No error showing
 
 ### Problem Description
